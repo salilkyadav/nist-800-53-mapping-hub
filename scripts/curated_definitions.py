@@ -492,13 +492,13 @@ ISO_42001_2023_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
     ("A.9.2", "Operational processes for responsible AI usage", [
         ("pl-4", "equivalent-to", "high", "Rules of behavior define acceptable and responsible AI use."),
     ]),
-    ("A.9.3", "Defining intended purpose and boundaries of AI use", [
-        ("pt-3", "intersects-with", "high", "Purpose specification restricts processing to authorized objectives."),
-        ("pl-2", "intersects-with", "medium", "System security plan documents intended system purpose and boundaries."),
+    ("A.9.3", "Documented goals for responsible AI use", [
+        ("pm-1", "intersects-with", "medium", "Documenting organizational objectives for responsible AI use and the measures to achieve them parallels program-level policy and planning."),
+        ("pl-1", "intersects-with", "medium", "Policy and procedures governance supports defining and maintaining responsible-use objectives."),
     ]),
-    ("A.9.4", "Human oversight and intervention for AI decisions", [
-        ("ac-5", "intersects-with", "medium", "Separation of duties supports independent human review of automated actions."),
-        ("ir-4", "intersects-with", "medium", "Human override and incident intervention mitigate autonomous failures."),
+    ("A.9.4", "Operation in line with documented intended use", [
+        ("pl-2", "intersects-with", "medium", "Operating an AI system as documented, including its intended use, aligns with maintaining system plans that describe intended operation."),
+        ("pl-4", "intersects-with", "medium", "Rules of behavior guide operators, including any required human oversight, to use systems as intended."),
     ]),
     ("A.10.2", "Allocating AI accountability across third parties", [
         ("sa-9", "equivalent-to", "high", "External system services define shared security and governance responsibilities."),

@@ -6,7 +6,8 @@
       "version": "fedramp-3.0.0rc1-oscal-1.1.2",
       "last_modified": "2025-03-03T00:00:00Z",
       "retrieved_date": "2026-12-30",
-      "provenance_class": "official",
+      "provenance_class": "community-hosted",
+      "provenance_note": "FedRAMP Rev 5 baseline profile published by the OSCAL Foundation (OSCAL-Foundation/fedramp-resources), a community organization, not by FedRAMP/GSA. The control lists match the legacy FedRAMP Rev 5 Security Controls Baseline workbook (FedRAMP/docs-legacy, marked legacy on 2026-06-23). FedRAMP now publishes the Consolidated Rules for 2026 (FedRAMP/rules), whose Rev 5 control metadata omits CA-5.",
       "controls": [
         "ac-1",
         "ac-2",
@@ -172,7 +173,8 @@
       "version": "fedramp-3.0.0rc1-oscal-1.1.2",
       "last_modified": "2025-03-03T00:00:00Z",
       "retrieved_date": "2026-12-30",
-      "provenance_class": "official",
+      "provenance_class": "community-hosted",
+      "provenance_note": "FedRAMP Rev 5 baseline profile published by the OSCAL Foundation (OSCAL-Foundation/fedramp-resources), a community organization, not by FedRAMP/GSA. The control lists match the legacy FedRAMP Rev 5 Security Controls Baseline workbook (FedRAMP/docs-legacy, marked legacy on 2026-06-23). FedRAMP now publishes the Consolidated Rules for 2026 (FedRAMP/rules), whose Rev 5 control metadata omits CA-5.",
       "controls": [
         "ac-1",
         "ac-2",
@@ -505,7 +507,8 @@
       "version": "fedramp-3.0.0rc1-oscal-1.1.2",
       "last_modified": "2025-02-28T00:00:00Z",
       "retrieved_date": "2026-12-30",
-      "provenance_class": "official",
+      "provenance_class": "community-hosted",
+      "provenance_note": "FedRAMP Rev 5 baseline profile published by the OSCAL Foundation (OSCAL-Foundation/fedramp-resources), a community organization, not by FedRAMP/GSA. The control lists match the legacy FedRAMP Rev 5 Security Controls Baseline workbook (FedRAMP/docs-legacy, marked legacy on 2026-06-23). FedRAMP now publishes the Consolidated Rules for 2026 (FedRAMP/rules), whose Rev 5 control metadata omits CA-5.",
       "controls": [
         "ac-1",
         "ac-2",
@@ -925,7 +928,8 @@
       "version": "fedramp-3.0.0rc1-oscal-1.1.2",
       "last_modified": "2025-03-19T00:00:00Z",
       "retrieved_date": "2026-12-30",
-      "provenance_class": "official",
+      "provenance_class": "community-hosted",
+      "provenance_note": "FedRAMP Rev 5 baseline profile published by the OSCAL Foundation (OSCAL-Foundation/fedramp-resources), a community organization, not by FedRAMP/GSA. The control lists match the legacy FedRAMP Rev 5 Security Controls Baseline workbook (FedRAMP/docs-legacy, marked legacy on 2026-06-23). FedRAMP now publishes the Consolidated Rules for 2026 (FedRAMP/rules), whose Rev 5 control metadata omits CA-5.",
       "controls": [
         "ac-1",
         "ac-2",

@@ -570,42 +570,42 @@
     {
       "mapping_id": "iso42001-0056",
       "source_control_id": "A.9.3",
-      "source_control_title": "Defining intended purpose and boundaries of AI use",
-      "target_sp800_53_id": "pt-3",
+      "source_control_title": "Documented goals for responsible AI use",
+      "target_sp800_53_id": "pm-1",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "high",
-      "rationale": "Purpose specification restricts processing to authorized objectives."
+      "confidence": "medium",
+      "rationale": "Documenting organizational objectives for responsible AI use and the measures to achieve them parallels program-level policy and planning."
     },
     {
       "mapping_id": "iso42001-0057",
       "source_control_id": "A.9.3",
-      "source_control_title": "Defining intended purpose and boundaries of AI use",
-      "target_sp800_53_id": "pl-2",
+      "source_control_title": "Documented goals for responsible AI use",
+      "target_sp800_53_id": "pl-1",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "medium",
-      "rationale": "System security plan documents intended system purpose and boundaries."
+      "rationale": "Policy and procedures governance supports defining and maintaining responsible-use objectives."
     },
     {
       "mapping_id": "iso42001-0058",
       "source_control_id": "A.9.4",
-      "source_control_title": "Human oversight and intervention for AI decisions",
-      "target_sp800_53_id": "ac-5",
+      "source_control_title": "Operation in line with documented intended use",
+      "target_sp800_53_id": "pl-2",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "medium",
-      "rationale": "Separation of duties supports independent human review of automated actions."
+      "rationale": "Operating an AI system as documented, including its intended use, aligns with maintaining system plans that describe intended operation."
     },
     {
       "mapping_id": "iso42001-0059",
       "source_control_id": "A.9.4",
-      "source_control_title": "Human oversight and intervention for AI decisions",
-      "target_sp800_53_id": "ir-4",
+      "source_control_title": "Operation in line with documented intended use",
+      "target_sp800_53_id": "pl-4",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "medium",
-      "rationale": "Human override and incident intervention mitigate autonomous failures."
+      "rationale": "Rules of behavior guide operators, including any required human oversight, to use systems as intended."
     },
     {
       "mapping_id": "iso42001-0060",

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproducibly fetch all official primary-source NIST and FedRAMP artifacts into .sources/
+# Reproducibly fetch primary-source NIST artifacts and community-hosted FedRAMP Rev 5 OSCAL baseline profiles into .sources/
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"

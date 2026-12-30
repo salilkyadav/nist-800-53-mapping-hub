@@ -10,10 +10,10 @@ Built for enterprises, auditors, government bodies, and academic researchers who
 
 Most public compliance crosswalk spreadsheets mix official NIST mappings with unverified opinions, omit source versions, drift behind SP 800-53 updates, or copy copyrighted ISO text. This repository solves those problems with institutional rigor:
 
-- **Authoritative sources first:** Built directly from NIST SP 800-53 Rev 5 **Release 5.2.0** (`usnistgov/oscal-content`), NIST CPRT JSON exports, NIST CSRC workbooks, SP 800-53B baselines, and FedRAMP Rev 5 OSCAL baselines (`OSCAL-Foundation/fedramp-resources`).
+- **Authoritative sources first:** Built directly from NIST SP 800-53 Rev 5 **Release 5.2.0** (`usnistgov/oscal-content`), NIST CPRT JSON exports, NIST CSRC workbooks, and SP 800-53B baselines. The FedRAMP Rev 5 baseline control lists come from OSCAL profiles published by the OSCAL Foundation (`OSCAL-Foundation/fedramp-resources`), a community organization rather than FedRAMP itself; they match the legacy FedRAMP Rev 5 baseline workbook and are labelled `community-hosted`.
 - **Audit-grade provenance on every mapping:** Every record carries `source_document`, `source_version`, `source_url`, `retrieved_date`, OLIR/OSCAL `relationship` (`equivalent-to`, `subset-of`, `superset-of`, `intersects-with`), `confidence`, and `rationale`.
 - **Strict official vs. curated separation:** Official NIST mappings live in `data/mappings/official/`; author-curated crosswalks live in `data/mappings/curated/`; transitive two-hop mappings are computed at runtime and explicitly flagged `derived` with capped confidence.
-- **OSCAL v1.2.3 native:** All 7 framework crosswalks are exported as OSCAL v1.2.3 `mapping-collection` JSON documents and validated against the official NIST `oscal_mapping_schema.json`, alongside CSV, multi-sheet XLSX, Markdown, and a static HTML explorer (`docs/index.html`).
+- **OSCAL v1.2.3 native:** All 7 framework crosswalks are exported as OSCAL v1.2.3 `mapping-collection` JSON documents and validated against the official NIST `oscal_mapping_schema.json` and with NIST oscal-cli 3.2.0, alongside CSV, multi-sheet XLSX, Markdown, and a static HTML explorer (`docs/index.html`).
 - **Copyright clean:** NIST and FedRAMP data are U.S. Government public domain. ISO/IEC 27001:2022 and ISO/IEC 42001:2023 mappings use **control IDs and original functional paraphrases only** — zero copyrighted ISO text.
 
 ---
@@ -22,7 +22,7 @@ Most public compliance crosswalk spreadsheets mix official NIST mappings with un
 
 ### Hub Catalog & Version Diff
 - **NIST SP 800-53 Rev 5 (Release 5.2.0):** 20 families, 1,196 controls (1,014 active, 182 withdrawn) — Official NIST OSCAL Catalog
-- **NIST SP 800-53 Rev 4 -> Rev 5 Diff:** 1,189 official control comparison entries — Official NIST Comparison Workbook
+- **NIST SP 800-53 Rev 4 -> Rev 5 Diff:** 1,189 official control comparison entries — Official NIST Comparison Workbook (September 2020 Rev 5 vs Rev 4). Seven controls added in later Rev 5 releases (IA-13, IA-13(1), IA-13(2), IA-13(3), SA-15(13), SA-24, SI-2(7)) are not in this workbook.
 
 ### Control Crosswalks (1,900 Total Mappings)
 
@@ -36,9 +36,9 @@ Most public compliance crosswalk spreadsheets mix official NIST mappings with un
 | `iso42001-2023` | ISO/IEC 42001:2023 Annex A (all 38 controls) | 2023 | **Curated** | Control | 65 | Author-curated (IDs + paraphrases only) |
 | `ai-rmf-1.0` | NIST AI RMF 1.0 / AI 100-1 (all 72 subcategories) | 1.0 | **Curated** | Control | 144 | Official NIST AI RMF OSCAL IDs + curated mappings |
 
-### Official Baselines (8 Profiles)
-- **NIST SP 800-53B Rev 5:** `sp800-53b-low` (149), `sp800-53b-moderate` (287), `sp800-53b-high` (370), `sp800-53b-privacy` (96)
-- **FedRAMP Rev 5:** `fedramp-rev5-low` (156), `fedramp-rev5-moderate` (323), `fedramp-rev5-high` (410), `fedramp-rev5-li-saas` (156)
+### Baselines (8 Profiles)
+- **NIST SP 800-53B Rev 5 (official NIST):** `sp800-53b-low` (149), `sp800-53b-moderate` (287), `sp800-53b-high` (370), `sp800-53b-privacy` (96)
+- **FedRAMP Rev 5 (community-hosted OSCAL Foundation profiles, matching the legacy FedRAMP Rev 5 baseline workbook):** `fedramp-rev5-low` (156), `fedramp-rev5-moderate` (323), `fedramp-rev5-high` (410), `fedramp-rev5-li-saas` (156). FedRAMP now publishes the Consolidated Rules for 2026 ([FedRAMP/rules](https://github.com/FedRAMP/rules)); its Rev 5 control metadata (the `CTL` section) does not list CA-5, which these legacy lists include.
 
 > See [`docs/SOURCES_AND_GAPS.md`](docs/SOURCES_AND_GAPS.md) for every verified retrieval URL, version, and explicit documentation of unavailable legacy upstream files.
 
@@ -84,15 +84,20 @@ nist-map validate --strict
 
 ```text
 $ nist-map lookup AC-2 --no-family
-                       Mappings for AC-2 (7 found)
-┏━━━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┓
-┃ Framework     ┃ Source ID ┃ SP 800-53 ┃ Relationship    ┃ Provenance ┃ Confidence ┃
-┡━━━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━┩
-│ csf-1.1       │ PR.AC-1   │ AC-2      │ intersects-with │ official   │ high       │
-│ privacy-1.0   │ PR.AC-P1  │ AC-2      │ intersects-with │ official   │ high       │
-│ sp800-171r3   │ 03.01.01  │ AC-2      │ subset-of       │ official   │ high       │
-│ iso27001-2022 │ A.5.18    │ AC-2      │ equivalent-to   │ curated    │ high       │
-└───────────────┴───────────┴───────────┴─────────────────┴────────────┴────────────┘
+                       Mappings for AC-2 (9 found)                           
+┏━━━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━┓
+┃ Framework   ┃ Source ID ┃ SP 800-53 ┃ Relationship ┃ Provenance ┃ Confidence ┃
+┡━━━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━┩
+│ csf-1.1     │ PR.AC-4   │ AC-2      │ intersects-… │ official   │ high       │
+│ csf-1.1     │ DE.CM-3   │ AC-2      │ intersects-… │ official   │ high       │
+│ privacy-1.0 │ CT.DM-P1  │ AC-2      │ intersects-… │ official   │ high       │
+│ privacy-1.0 │ CT.DM-P2  │ AC-2      │ intersects-… │ official   │ high       │
+│ privacy-1.0 │ CT.DM-P3  │ AC-2      │ intersects-… │ official   │ high       │
+│ privacy-1.0 │ CT.DM-P4  │ AC-2      │ intersects-… │ official   │ high       │
+│ privacy-1.0 │ PR.AC-P4  │ AC-2      │ intersects-… │ official   │ high       │
+│ sp800-171r3 │ 03.01.01  │ AC-2      │ subset-of    │ official   │ high       │
+│ iso27001-2… │ A.5.18    │ AC-2      │ equivalent-… │ curated    │ high       │
+└─────────────┴───────────┴───────────┴──────────────┴────────────┴────────────┘
 ```
 
 ---
@@ -129,7 +134,7 @@ Pre-built artifacts are available under `data/exports/`:
 - [Reviewer QA Checklist](docs/QA_CHECKLIST.md)
 - [Verified Sources & Documented Gaps](docs/SOURCES_AND_GAPS.md)
 - [Contributing & Mapping Review Process](CONTRIBUTING.md)
-- [CI Workflows Setup (`docs/ci/`)](docs/ci/README.md)
+- [CI workflow](.github/workflows/ci.yml) and [optional GitHub Pages setup](docs/ci/README.md)
 - [Security & Data Integrity Policy](SECURITY.md)
 - [Citation Metadata](CITATION.cff)
 
@@ -149,4 +154,4 @@ Part of an open-source GRC and security-engineering suite maintained by [Salil K
 
 - **Code & Tooling:** Licensed under the [Apache License 2.0](LICENSE).
 - **Curated Mapping Data & Documentation:** Licensed under [CC BY 4.0](LICENSE-DATA).
-- **NIST & FedRAMP Derived Data:** U.S. Government works in the **Public Domain** (17 U.S.C. § 105).
+- **NIST & FedRAMP Derived Data:** U.S. Government works in the **Public Domain** (17 U.S.C. § 105). The FedRAMP baseline lists are U.S. Government data redistributed by the OSCAL Foundation.

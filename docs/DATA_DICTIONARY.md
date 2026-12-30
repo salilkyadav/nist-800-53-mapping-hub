@@ -41,3 +41,8 @@ Each framework file contains three top-level keys: `framework`, `provenance`, an
 
 Every framework is exported as a schema-valid OSCAL `mapping-collection` (`oscal-version: "1.2.3"`)
 with deterministic RFC 4122 UUIDv5 identifiers so diffs between releases are minimal and auditable.
+
+- Custom properties (`provenance-class`, `confidence`, `source-document`, `source-version`, `retrieved-date`, `data-license`, `target-granularity`) carry the namespace `https://github.com/salilkyadav/nist-800-53-mapping-hub/ns`, because OSCAL reserves un-namespaced property names.
+- The single `mapping` is emitted as an object rather than a one-item array, which OSCAL 1.2.3 permits and oscal-cli 3.2.0 requires.
+- SP 800-171 Rev 3 source `id-ref` values use the NIST OSCAL catalog control ids (for example `SP_800_171_03.01.01`); the canonical JSON and CSV keep the published requirement identifiers (`03.01.01`).
+- CSF 2.0 family-level targets use the family id (for example `ac`) with `target-granularity: control-family`. OSCAL mapping items only allow the types `control` and `statement`, so these references point at a family rather than a control.

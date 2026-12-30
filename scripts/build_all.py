@@ -140,8 +140,16 @@ def _extract_profile_ids(path: Path) -> list[str]:
     return ids
 
 
+FEDRAMP_PROVENANCE_NOTE = (
+    "FedRAMP Rev 5 baseline profile published by the OSCAL Foundation (OSCAL-Foundation/fedramp-resources), "
+    "a community organization, not by FedRAMP/GSA. The control lists match the legacy FedRAMP Rev 5 "
+    "Security Controls Baseline workbook (FedRAMP/docs-legacy, marked legacy on 2026-06-23). FedRAMP now "
+    "publishes the Consolidated Rules for 2026 (FedRAMP/rules), whose Rev 5 control metadata omits CA-5."
+)
+
+
 def build_baselines() -> None:
-    """Build SP 800-53B Rev 5 and FedRAMP Rev 5 baseline JSON files from official OSCAL profiles."""
+    """Build SP 800-53B Rev 5 (official NIST) and FedRAMP Rev 5 (community-hosted OSCAL Foundation) baseline JSON files."""
     sp53b = {}
     for lvl in ("LOW", "MODERATE", "HIGH", "PRIVACY"):
         p = SOURCES / f"oscal_sp800-53_rev5_{lvl}.json"
@@ -169,7 +177,8 @@ def build_baselines() -> None:
             "version": meta.get("version", "fedramp-rev5"),
             "last_modified": meta.get("last-modified", ""),
             "retrieved_date": RETRIEVED_DATE,
-            "provenance_class": "official",
+            "provenance_class": "community-hosted",
+            "provenance_note": FEDRAMP_PROVENANCE_NOTE,
             "controls": ids,
         }
     write_json(DATA / "catalog" / "fedramp-rev5-baselines.json", {"baselines": fed})
@@ -210,9 +219,11 @@ def build_version_diff() -> None:
             change_type = "withdrawn"
         elif substantive:
             change_type = "modified"
-        elif changed_elements:
+        elif changed_elements and changed_elements.strip().upper() != "N":
             change_type = "editorial"
         else:
+            # NIST legend: an "N" in the Changed Elements column marks a control unchanged from Rev 4
+            # (including controls previously withdrawn in Rev 4).
             change_type = "unchanged"
 
         entries.append(
@@ -578,7 +589,8 @@ def build_curated_mappings(controls_by_id: dict[str, dict[str, Any]]) -> None:
                 sub_id = sub["id"]
                 prose = ""
                 for part in sub.get("parts", []):
-                    if part.get("name") == "statement" and part.get("prose"):
+                    # In the NIST AI RMF OSCAL catalog the subcategory outcome text is the "overview" part.
+                    if part.get("name") == "overview" and part.get("prose"):
                         prose = " ".join(str(part["prose"]).split())
                         break
                 title = f"{sub['title']}: {prose[:140]}" if prose else sub["title"]

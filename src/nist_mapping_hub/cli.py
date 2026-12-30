@@ -235,7 +235,7 @@ def coverage(
 
 
 @main.command()
-@click.option("--change-type", default=None, help="Filter: new, modified, withdrawn, editorial.")
+@click.option("--change-type", default=None, help="Filter: new, modified, withdrawn, editorial, unchanged.")
 @click.option("--substantive-only", is_flag=True, help="Show only substantive (non-editorial) changes.")
 @click.option("--family", default=None, help="Filter by SP 800-53 family (e.g., ac, sr, pt).")
 @click.option("--control", default=None, help="Filter by specific control ID (e.g., AC-2).")

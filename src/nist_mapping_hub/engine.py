@@ -24,9 +24,28 @@ from .models import (
 )
 
 
+def _invert_relationship(rel: str) -> str:
+    """Invert a relationship's direction (target -> source becomes source -> target)."""
+    if rel == "subset-of":
+        return "superset-of"
+    if rel == "superset-of":
+        return "subset-of"
+    return rel
+
+
 def _derive_relationship(hop1: str, hop2: str) -> str:
-    """Conservatively combine two OLIR/OSCAL relationship types across a hub hop."""
+    """Conservatively combine two OLIR/OSCAL relationship types across a hub hop.
+
+    hop1 is read as ``A <hop1> H`` and hop2 as ``B <hop2> H``; the result describes ``A ? B``.
+    Because hop2 is recorded from B toward the hub, its direction is inverted before composing
+    (e.g., A equivalent-to H and B subset-of H yields A superset-of B).
+    """
+    hop2 = _invert_relationship(hop2)
     equiv = {"equivalent-to", "equal"}
+    if hop1 == "subset-of" and hop2 == "subset-of":
+        return "subset-of"
+    if hop1 == "superset-of" and hop2 == "superset-of":
+        return "superset-of"
     if hop1 in equiv and hop2 in equiv:
         return "equivalent-to"
     if hop1 in equiv and hop2 == "subset-of":

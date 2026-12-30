@@ -18,6 +18,10 @@ SP800_53_CATALOG_HREF = (
     "nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json"
 )
 NAMESPACE_UUID = uuid.UUID("7f3b9c10-8005-4352-a001-000000000001")
+# OSCAL reserves un-namespaced property names for its own vocabulary; custom properties must carry an ns.
+CUSTOM_PROP_NS = "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns"
+# Source catalogs whose OSCAL control ids differ from the published requirement identifiers.
+SOURCE_ID_PREFIX = {"sp800-171r3": "SP_800_171_"}
 
 
 def _unicode_pattern_validator(validator: Any, patrn: str, instance: Any, schema: Any) -> Any:
@@ -80,17 +84,19 @@ def build_oscal_mapping_collection(
             {"role-id": "author", "party-uuids": [maintainer_party_uuid]}
         )
 
+    def _prop(name: str, value: str) -> dict[str, Any]:
+        return {"name": name, "ns": CUSTOM_PROP_NS, "value": value}
+
+    id_prefix = SOURCE_ID_PREFIX.get(fw_id, "")
     maps: list[dict[str, Any]] = []
     for rec in records:
-        target_props = [
-            {"name": "target-granularity", "value": rec.target_granularity}
-        ]
+        target_props = [_prop("target-granularity", rec.target_granularity)]
         map_props = [
-            {"name": "provenance-class", "value": rec.provenance_class},
-            {"name": "confidence", "value": rec.confidence},
-            {"name": "source-document", "value": rec.source_document},
-            {"name": "source-version", "value": rec.source_version},
-            {"name": "retrieved-date", "value": rec.retrieved_date},
+            _prop("provenance-class", rec.provenance_class),
+            _prop("confidence", rec.confidence),
+            _prop("source-document", rec.source_document),
+            _prop("source-version", rec.source_version),
+            _prop("retrieved-date", rec.retrieved_date),
         ]
         maps.append(
             {
@@ -99,7 +105,7 @@ def build_oscal_mapping_collection(
                 "sources": [
                     {
                         "type": "control",
-                        "id-ref": rec.source_control_id,
+                        "id-ref": id_prefix + rec.source_control_id,
                         "remarks": rec.source_control_title,
                     }
                 ],
@@ -130,11 +136,11 @@ def build_oscal_mapping_collection(
                 "parties": parties,
                 "responsible-parties": responsible_parties,
                 "props": [
-                    {"name": "provenance-class", "value": provenance.provenance_class},
-                    {"name": "source-document", "value": provenance.source_document},
-                    {"name": "source-version", "value": provenance.source_version},
-                    {"name": "retrieved-date", "value": provenance.retrieved_date},
-                    {"name": "data-license", "value": provenance.license},
+                    _prop("provenance-class", provenance.provenance_class),
+                    _prop("source-document", provenance.source_document),
+                    _prop("source-version", provenance.source_version),
+                    _prop("retrieved-date", provenance.retrieved_date),
+                    _prop("data-license", provenance.license),
                 ],
                 "links": [
                     {"href": provenance.source_url, "rel": "reference"}
@@ -154,8 +160,9 @@ def build_oscal_mapping_collection(
                     f"to NIST SP 800-53 Rev 5.2.0. Authority: {provenance.authority}."
                 ),
             },
-            "mappings": [
-                {
+            # OSCAL 1.2.3 allows a single mapping as an object or a one-item array, but oscal-cli 3.2.0
+            # rejects a one-item array, so the single mapping is emitted as an object.
+            "mappings": {
                     "uuid": deterministic_uuid(f"mapping:{fw_id}:sp800-53r5"),
                     "source-resource": {
                         "type": "catalog",
@@ -166,8 +173,7 @@ def build_oscal_mapping_collection(
                         "href": SP800_53_CATALOG_HREF,
                     },
                     "maps": maps,
-                }
-            ],
+            },
         }
     }
     return doc
