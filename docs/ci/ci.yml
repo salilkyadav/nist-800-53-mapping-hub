@@ -1,0 +1,25 @@
+name: Validate & Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package and dev dependencies
+        run: pip install -e ".[dev]"
+      - name: Run strict data-integrity and OSCAL v1.2.3 schema validation
+        run: nist-map validate --strict
+      - name: Run pytest with coverage
+        run: pytest --cov=nist_mapping_hub --cov-report=term-missing

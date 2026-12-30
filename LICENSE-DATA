@@ -1,0 +1,36 @@
+# Mapping Data License — Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Salil Kumar Yadav
+
+## 1. Curated Mapping Data and Documentation
+
+All original author-curated mapping datasets (under `data/mappings/curated/`),
+mapping rationales, governance documentation, and generated crosswalk exports
+containing curated records are licensed under the
+**Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to:
+- **Share** — copy and redistribute the material in any medium or format
+- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially
+
+Under the following terms:
+- **Attribution** — You must give appropriate credit (see `CITATION.cff`), provide a link
+  to the license, and indicate if changes were made.
+
+## 2. NIST and U.S. Government Public-Domain Data
+
+All control catalogs, baselines, Rev 4 to Rev 5 comparison data, and official informative
+reference mappings derived from publications of the **National Institute of Standards and
+Technology (NIST)** and **FedRAMP** (including files under `data/catalog/` and
+`data/mappings/official/`) are works of the U.S. Federal Government and are in the
+**Public Domain** under 17 U.S.C. § 105.
+
+## 3. Third-Party Standards Copyright Notice (ISO/IEC)
+
+ISO/IEC 27001:2022 and ISO/IEC 42001:2023 are copyrighted standards of the International
+Organization for Standardization (ISO) and the International Electrotechnical Commission (IEC).
+This repository **does not reproduce any copyrighted ISO normative text or verbatim control
+descriptions**. Only control identifiers (e.g., `A.5.18`, `A.6.2.4`) and original,
+independently authored functional paraphrases are included.

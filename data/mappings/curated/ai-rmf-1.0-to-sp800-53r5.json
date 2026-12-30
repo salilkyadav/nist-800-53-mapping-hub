@@ -1,0 +1,1461 @@
+{
+  "framework": {
+    "id": "ai-rmf-1.0",
+    "name": "NIST AI Risk Management Framework (AI RMF 1.0 / AI 100-1)",
+    "version": "1.0",
+    "catalog_href": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/AI100-1/ver1/json/NIST_AI-RMF_v1_catalog.json"
+  },
+  "provenance": {
+    "source_document": "Author-Curated NIST AI RMF 1.0 (using official NIST OSCAL catalog IDs) to NIST SP 800-53 Rev 5.2.0 Crosswalk",
+    "source_version": "1.0.0",
+    "source_url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/AI100-1/ver1/json/NIST_AI-RMF_v1_catalog-min.json",
+    "retrieved_date": "2026-12-30",
+    "provenance_class": "curated",
+    "authority": "Salil Kumar Yadav (Curated over NIST Public-Domain Catalog)",
+    "license": "CC BY 4.0 (NIST AI RMF catalog text is Public Domain)",
+    "method": "human",
+    "matching_rationale": "functional"
+  },
+  "mappings": [
+    {
+      "mapping_id": "airmf-0001",
+      "source_control_id": "GOVERN_1.1",
+      "source_control_title": "GOVERN 1.1",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+    },
+    {
+      "mapping_id": "airmf-0002",
+      "source_control_id": "GOVERN_1.1",
+      "source_control_title": "GOVERN 1.1",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+    },
+    {
+      "mapping_id": "airmf-0003",
+      "source_control_id": "GOVERN_1.2",
+      "source_control_title": "GOVERN 1.2",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+    },
+    {
+      "mapping_id": "airmf-0004",
+      "source_control_id": "GOVERN_1.2",
+      "source_control_title": "GOVERN 1.2",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+    },
+    {
+      "mapping_id": "airmf-0005",
+      "source_control_id": "GOVERN_1.3",
+      "source_control_title": "GOVERN 1.3",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+    },
+    {
+      "mapping_id": "airmf-0006",
+      "source_control_id": "GOVERN_1.3",
+      "source_control_title": "GOVERN 1.3",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+    },
+    {
+      "mapping_id": "airmf-0007",
+      "source_control_id": "GOVERN_1.4",
+      "source_control_title": "GOVERN 1.4",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+    },
+    {
+      "mapping_id": "airmf-0008",
+      "source_control_id": "GOVERN_1.4",
+      "source_control_title": "GOVERN 1.4",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+    },
+    {
+      "mapping_id": "airmf-0009",
+      "source_control_id": "GOVERN_1.5",
+      "source_control_title": "GOVERN 1.5",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+    },
+    {
+      "mapping_id": "airmf-0010",
+      "source_control_id": "GOVERN_1.5",
+      "source_control_title": "GOVERN 1.5",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+    },
+    {
+      "mapping_id": "airmf-0011",
+      "source_control_id": "GOVERN_1.6",
+      "source_control_title": "GOVERN 1.6",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+    },
+    {
+      "mapping_id": "airmf-0012",
+      "source_control_id": "GOVERN_1.6",
+      "source_control_title": "GOVERN 1.6",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+    },
+    {
+      "mapping_id": "airmf-0013",
+      "source_control_id": "GOVERN_1.7",
+      "source_control_title": "GOVERN 1.7",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+    },
+    {
+      "mapping_id": "airmf-0014",
+      "source_control_id": "GOVERN_1.7",
+      "source_control_title": "GOVERN 1.7",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+    },
+    {
+      "mapping_id": "airmf-0015",
+      "source_control_id": "GOVERN_2.1",
+      "source_control_title": "GOVERN 2.1",
+      "target_sp800_53_id": "pm-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Accountability structures for AI risk parallel senior security leadership roles."
+    },
+    {
+      "mapping_id": "airmf-0016",
+      "source_control_id": "GOVERN_2.1",
+      "source_control_title": "GOVERN 2.1",
+      "target_sp800_53_id": "at-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Role-based training equips personnel for AI governance duties."
+    },
+    {
+      "mapping_id": "airmf-0017",
+      "source_control_id": "GOVERN_2.2",
+      "source_control_title": "GOVERN 2.2",
+      "target_sp800_53_id": "pm-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Accountability structures for AI risk parallel senior security leadership roles."
+    },
+    {
+      "mapping_id": "airmf-0018",
+      "source_control_id": "GOVERN_2.2",
+      "source_control_title": "GOVERN 2.2",
+      "target_sp800_53_id": "at-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Role-based training equips personnel for AI governance duties."
+    },
+    {
+      "mapping_id": "airmf-0019",
+      "source_control_id": "GOVERN_2.3",
+      "source_control_title": "GOVERN 2.3",
+      "target_sp800_53_id": "pm-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Accountability structures for AI risk parallel senior security leadership roles."
+    },
+    {
+      "mapping_id": "airmf-0020",
+      "source_control_id": "GOVERN_2.3",
+      "source_control_title": "GOVERN 2.3",
+      "target_sp800_53_id": "at-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Role-based training equips personnel for AI governance duties."
+    },
+    {
+      "mapping_id": "airmf-0021",
+      "source_control_id": "GOVERN_3.1",
+      "source_control_title": "GOVERN 3.1",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Risk management strategy incorporates diverse stakeholder perspectives."
+    },
+    {
+      "mapping_id": "airmf-0022",
+      "source_control_id": "GOVERN_3.1",
+      "source_control_title": "GOVERN 3.1",
+      "target_sp800_53_id": "ps-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Position risk designation supports clear role allocation."
+    },
+    {
+      "mapping_id": "airmf-0023",
+      "source_control_id": "GOVERN_3.2",
+      "source_control_title": "GOVERN 3.2",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Risk management strategy incorporates diverse stakeholder perspectives."
+    },
+    {
+      "mapping_id": "airmf-0024",
+      "source_control_id": "GOVERN_3.2",
+      "source_control_title": "GOVERN 3.2",
+      "target_sp800_53_id": "ps-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Position risk designation supports clear role allocation."
+    },
+    {
+      "mapping_id": "airmf-0025",
+      "source_control_id": "GOVERN_4.1",
+      "source_control_title": "GOVERN 4.1",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Organizational risk culture and critical-thinking practices align with risk strategy."
+    },
+    {
+      "mapping_id": "airmf-0026",
+      "source_control_id": "GOVERN_4.1",
+      "source_control_title": "GOVERN 4.1",
+      "target_sp800_53_id": "at-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Workforce awareness reinforces risk-informed practices."
+    },
+    {
+      "mapping_id": "airmf-0027",
+      "source_control_id": "GOVERN_4.2",
+      "source_control_title": "GOVERN 4.2",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Organizational risk culture and critical-thinking practices align with risk strategy."
+    },
+    {
+      "mapping_id": "airmf-0028",
+      "source_control_id": "GOVERN_4.2",
+      "source_control_title": "GOVERN 4.2",
+      "target_sp800_53_id": "at-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Workforce awareness reinforces risk-informed practices."
+    },
+    {
+      "mapping_id": "airmf-0029",
+      "source_control_id": "GOVERN_4.3",
+      "source_control_title": "GOVERN 4.3",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Organizational risk culture and critical-thinking practices align with risk strategy."
+    },
+    {
+      "mapping_id": "airmf-0030",
+      "source_control_id": "GOVERN_4.3",
+      "source_control_title": "GOVERN 4.3",
+      "target_sp800_53_id": "at-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Workforce awareness reinforces risk-informed practices."
+    },
+    {
+      "mapping_id": "airmf-0031",
+      "source_control_id": "GOVERN_5.1",
+      "source_control_title": "GOVERN 5.1",
+      "target_sp800_53_id": "pm-15",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "External stakeholder engagement aligns with security group and community liaison."
+    },
+    {
+      "mapping_id": "airmf-0032",
+      "source_control_id": "GOVERN_5.1",
+      "source_control_title": "GOVERN 5.1",
+      "target_sp800_53_id": "pt-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "External feedback and transparency align with privacy notice practices."
+    },
+    {
+      "mapping_id": "airmf-0033",
+      "source_control_id": "GOVERN_5.2",
+      "source_control_title": "GOVERN 5.2",
+      "target_sp800_53_id": "pm-15",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "External stakeholder engagement aligns with security group and community liaison."
+    },
+    {
+      "mapping_id": "airmf-0034",
+      "source_control_id": "GOVERN_5.2",
+      "source_control_title": "GOVERN 5.2",
+      "target_sp800_53_id": "pt-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "External feedback and transparency align with privacy notice practices."
+    },
+    {
+      "mapping_id": "airmf-0035",
+      "source_control_id": "GOVERN_6.1",
+      "source_control_title": "GOVERN 6.1",
+      "target_sp800_53_id": "sr-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Third-party AI software and data risk policies align with supply chain risk management."
+    },
+    {
+      "mapping_id": "airmf-0036",
+      "source_control_id": "GOVERN_6.1",
+      "source_control_title": "GOVERN 6.1",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "External system services govern third-party AI providers."
+    },
+    {
+      "mapping_id": "airmf-0037",
+      "source_control_id": "GOVERN_6.2",
+      "source_control_title": "GOVERN 6.2",
+      "target_sp800_53_id": "sr-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Third-party AI software and data risk policies align with supply chain risk management."
+    },
+    {
+      "mapping_id": "airmf-0038",
+      "source_control_id": "GOVERN_6.2",
+      "source_control_title": "GOVERN 6.2",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "External system services govern third-party AI providers."
+    },
+    {
+      "mapping_id": "airmf-0039",
+      "source_control_id": "MANAGE_1.1",
+      "source_control_title": "MANAGE 1.1",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Prioritizing and allocating resources to AI risks aligns with risk management strategy."
+    },
+    {
+      "mapping_id": "airmf-0040",
+      "source_control_id": "MANAGE_1.1",
+      "source_control_title": "MANAGE 1.1",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Risk response directly operationalizes risk treatment decisions."
+    },
+    {
+      "mapping_id": "airmf-0041",
+      "source_control_id": "MANAGE_1.2",
+      "source_control_title": "MANAGE 1.2",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Prioritizing and allocating resources to AI risks aligns with risk management strategy."
+    },
+    {
+      "mapping_id": "airmf-0042",
+      "source_control_id": "MANAGE_1.2",
+      "source_control_title": "MANAGE 1.2",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Risk response directly operationalizes risk treatment decisions."
+    },
+    {
+      "mapping_id": "airmf-0043",
+      "source_control_id": "MANAGE_1.3",
+      "source_control_title": "MANAGE 1.3",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Prioritizing and allocating resources to AI risks aligns with risk management strategy."
+    },
+    {
+      "mapping_id": "airmf-0044",
+      "source_control_id": "MANAGE_1.3",
+      "source_control_title": "MANAGE 1.3",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Risk response directly operationalizes risk treatment decisions."
+    },
+    {
+      "mapping_id": "airmf-0045",
+      "source_control_id": "MANAGE_1.4",
+      "source_control_title": "MANAGE 1.4",
+      "target_sp800_53_id": "pm-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Prioritizing and allocating resources to AI risks aligns with risk management strategy."
+    },
+    {
+      "mapping_id": "airmf-0046",
+      "source_control_id": "MANAGE_1.4",
+      "source_control_title": "MANAGE 1.4",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Risk response directly operationalizes risk treatment decisions."
+    },
+    {
+      "mapping_id": "airmf-0047",
+      "source_control_id": "MANAGE_2.1",
+      "source_control_title": "MANAGE 2.1",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Planning and executing risk mitigations aligns with risk response."
+    },
+    {
+      "mapping_id": "airmf-0048",
+      "source_control_id": "MANAGE_2.1",
+      "source_control_title": "MANAGE 2.1",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident handling provides mechanisms to suspend or remediate failing AI systems."
+    },
+    {
+      "mapping_id": "airmf-0049",
+      "source_control_id": "MANAGE_2.2",
+      "source_control_title": "MANAGE 2.2",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Planning and executing risk mitigations aligns with risk response."
+    },
+    {
+      "mapping_id": "airmf-0050",
+      "source_control_id": "MANAGE_2.2",
+      "source_control_title": "MANAGE 2.2",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident handling provides mechanisms to suspend or remediate failing AI systems."
+    },
+    {
+      "mapping_id": "airmf-0051",
+      "source_control_id": "MANAGE_2.3",
+      "source_control_title": "MANAGE 2.3",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Planning and executing risk mitigations aligns with risk response."
+    },
+    {
+      "mapping_id": "airmf-0052",
+      "source_control_id": "MANAGE_2.3",
+      "source_control_title": "MANAGE 2.3",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident handling provides mechanisms to suspend or remediate failing AI systems."
+    },
+    {
+      "mapping_id": "airmf-0053",
+      "source_control_id": "MANAGE_2.4",
+      "source_control_title": "MANAGE 2.4",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Planning and executing risk mitigations aligns with risk response."
+    },
+    {
+      "mapping_id": "airmf-0054",
+      "source_control_id": "MANAGE_2.4",
+      "source_control_title": "MANAGE 2.4",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident handling provides mechanisms to suspend or remediate failing AI systems."
+    },
+    {
+      "mapping_id": "airmf-0055",
+      "source_control_id": "MANAGE_3.1",
+      "source_control_title": "MANAGE 3.1",
+      "target_sp800_53_id": "sr-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Managing third-party AI entity risks aligns with supplier assessments."
+    },
+    {
+      "mapping_id": "airmf-0056",
+      "source_control_id": "MANAGE_3.1",
+      "source_control_title": "MANAGE 3.1",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "External system services govern ongoing third-party risk management."
+    },
+    {
+      "mapping_id": "airmf-0057",
+      "source_control_id": "MANAGE_3.2",
+      "source_control_title": "MANAGE 3.2",
+      "target_sp800_53_id": "sr-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Managing third-party AI entity risks aligns with supplier assessments."
+    },
+    {
+      "mapping_id": "airmf-0058",
+      "source_control_id": "MANAGE_3.2",
+      "source_control_title": "MANAGE 3.2",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "External system services govern ongoing third-party risk management."
+    },
+    {
+      "mapping_id": "airmf-0059",
+      "source_control_id": "MANAGE_4.1",
+      "source_control_title": "MANAGE 4.1",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Post-deployment risk treatment and feedback loops align with continuous monitoring."
+    },
+    {
+      "mapping_id": "airmf-0060",
+      "source_control_id": "MANAGE_4.1",
+      "source_control_title": "MANAGE 4.1",
+      "target_sp800_53_id": "ir-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident response plans govern communication and recovery from AI harms."
+    },
+    {
+      "mapping_id": "airmf-0061",
+      "source_control_id": "MANAGE_4.2",
+      "source_control_title": "MANAGE 4.2",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Post-deployment risk treatment and feedback loops align with continuous monitoring."
+    },
+    {
+      "mapping_id": "airmf-0062",
+      "source_control_id": "MANAGE_4.2",
+      "source_control_title": "MANAGE 4.2",
+      "target_sp800_53_id": "ir-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident response plans govern communication and recovery from AI harms."
+    },
+    {
+      "mapping_id": "airmf-0063",
+      "source_control_id": "MANAGE_4.3",
+      "source_control_title": "MANAGE 4.3",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Post-deployment risk treatment and feedback loops align with continuous monitoring."
+    },
+    {
+      "mapping_id": "airmf-0064",
+      "source_control_id": "MANAGE_4.3",
+      "source_control_title": "MANAGE 4.3",
+      "target_sp800_53_id": "ir-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident response plans govern communication and recovery from AI harms."
+    },
+    {
+      "mapping_id": "airmf-0065",
+      "source_control_id": "MAP_1.1",
+      "source_control_title": "MAP 1.1",
+      "target_sp800_53_id": "pl-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Establishing AI system context and intended purpose aligns with system security planning."
+    },
+    {
+      "mapping_id": "airmf-0066",
+      "source_control_id": "MAP_1.1",
+      "source_control_title": "MAP 1.1",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing system impact establishes risk context."
+    },
+    {
+      "mapping_id": "airmf-0067",
+      "source_control_id": "MAP_1.2",
+      "source_control_title": "MAP 1.2",
+      "target_sp800_53_id": "pl-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Establishing AI system context and intended purpose aligns with system security planning."
+    },
+    {
+      "mapping_id": "airmf-0068",
+      "source_control_id": "MAP_1.2",
+      "source_control_title": "MAP 1.2",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing system impact establishes risk context."
+    },
+    {
+      "mapping_id": "airmf-0069",
+      "source_control_id": "MAP_1.3",
+      "source_control_title": "MAP 1.3",
+      "target_sp800_53_id": "pl-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Establishing AI system context and intended purpose aligns with system security planning."
+    },
+    {
+      "mapping_id": "airmf-0070",
+      "source_control_id": "MAP_1.3",
+      "source_control_title": "MAP 1.3",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing system impact establishes risk context."
+    },
+    {
+      "mapping_id": "airmf-0071",
+      "source_control_id": "MAP_1.4",
+      "source_control_title": "MAP 1.4",
+      "target_sp800_53_id": "pl-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Establishing AI system context and intended purpose aligns with system security planning."
+    },
+    {
+      "mapping_id": "airmf-0072",
+      "source_control_id": "MAP_1.4",
+      "source_control_title": "MAP 1.4",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing system impact establishes risk context."
+    },
+    {
+      "mapping_id": "airmf-0073",
+      "source_control_id": "MAP_1.5",
+      "source_control_title": "MAP 1.5",
+      "target_sp800_53_id": "pl-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Establishing AI system context and intended purpose aligns with system security planning."
+    },
+    {
+      "mapping_id": "airmf-0074",
+      "source_control_id": "MAP_1.5",
+      "source_control_title": "MAP 1.5",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing system impact establishes risk context."
+    },
+    {
+      "mapping_id": "airmf-0075",
+      "source_control_id": "MAP_1.6",
+      "source_control_title": "MAP 1.6",
+      "target_sp800_53_id": "pl-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Establishing AI system context and intended purpose aligns with system security planning."
+    },
+    {
+      "mapping_id": "airmf-0076",
+      "source_control_id": "MAP_1.6",
+      "source_control_title": "MAP 1.6",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing system impact establishes risk context."
+    },
+    {
+      "mapping_id": "airmf-0077",
+      "source_control_id": "MAP_2.1",
+      "source_control_title": "MAP 2.1",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing AI system capabilities and constraints aligns with security categorization."
+    },
+    {
+      "mapping_id": "airmf-0078",
+      "source_control_id": "MAP_2.1",
+      "source_control_title": "MAP 2.1",
+      "target_sp800_53_id": "cm-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "System component inventory catalogs AI components and interfaces."
+    },
+    {
+      "mapping_id": "airmf-0079",
+      "source_control_id": "MAP_2.2",
+      "source_control_title": "MAP 2.2",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing AI system capabilities and constraints aligns with security categorization."
+    },
+    {
+      "mapping_id": "airmf-0080",
+      "source_control_id": "MAP_2.2",
+      "source_control_title": "MAP 2.2",
+      "target_sp800_53_id": "cm-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "System component inventory catalogs AI components and interfaces."
+    },
+    {
+      "mapping_id": "airmf-0081",
+      "source_control_id": "MAP_2.3",
+      "source_control_title": "MAP 2.3",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Categorizing AI system capabilities and constraints aligns with security categorization."
+    },
+    {
+      "mapping_id": "airmf-0082",
+      "source_control_id": "MAP_2.3",
+      "source_control_title": "MAP 2.3",
+      "target_sp800_53_id": "cm-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "System component inventory catalogs AI components and interfaces."
+    },
+    {
+      "mapping_id": "airmf-0083",
+      "source_control_id": "MAP_3.1",
+      "source_control_title": "MAP 3.1",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Identifying AI benefits, costs, and failure modes aligns with risk assessment."
+    },
+    {
+      "mapping_id": "airmf-0084",
+      "source_control_id": "MAP_3.1",
+      "source_control_title": "MAP 3.1",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Engineering principles evaluate operational trade-offs."
+    },
+    {
+      "mapping_id": "airmf-0085",
+      "source_control_id": "MAP_3.2",
+      "source_control_title": "MAP 3.2",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Identifying AI benefits, costs, and failure modes aligns with risk assessment."
+    },
+    {
+      "mapping_id": "airmf-0086",
+      "source_control_id": "MAP_3.2",
+      "source_control_title": "MAP 3.2",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Engineering principles evaluate operational trade-offs."
+    },
+    {
+      "mapping_id": "airmf-0087",
+      "source_control_id": "MAP_3.3",
+      "source_control_title": "MAP 3.3",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Identifying AI benefits, costs, and failure modes aligns with risk assessment."
+    },
+    {
+      "mapping_id": "airmf-0088",
+      "source_control_id": "MAP_3.3",
+      "source_control_title": "MAP 3.3",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Engineering principles evaluate operational trade-offs."
+    },
+    {
+      "mapping_id": "airmf-0089",
+      "source_control_id": "MAP_3.4",
+      "source_control_title": "MAP 3.4",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Identifying AI benefits, costs, and failure modes aligns with risk assessment."
+    },
+    {
+      "mapping_id": "airmf-0090",
+      "source_control_id": "MAP_3.4",
+      "source_control_title": "MAP 3.4",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Engineering principles evaluate operational trade-offs."
+    },
+    {
+      "mapping_id": "airmf-0091",
+      "source_control_id": "MAP_3.5",
+      "source_control_title": "MAP 3.5",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Identifying AI benefits, costs, and failure modes aligns with risk assessment."
+    },
+    {
+      "mapping_id": "airmf-0092",
+      "source_control_id": "MAP_3.5",
+      "source_control_title": "MAP 3.5",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Engineering principles evaluate operational trade-offs."
+    },
+    {
+      "mapping_id": "airmf-0093",
+      "source_control_id": "MAP_4.1",
+      "source_control_title": "MAP 4.1",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Mapping risks across third-party data and models aligns with risk assessment."
+    },
+    {
+      "mapping_id": "airmf-0094",
+      "source_control_id": "MAP_4.1",
+      "source_control_title": "MAP 4.1",
+      "target_sp800_53_id": "sr-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Supply chain controls identify third-party component risks."
+    },
+    {
+      "mapping_id": "airmf-0095",
+      "source_control_id": "MAP_4.2",
+      "source_control_title": "MAP 4.2",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Mapping risks across third-party data and models aligns with risk assessment."
+    },
+    {
+      "mapping_id": "airmf-0096",
+      "source_control_id": "MAP_4.2",
+      "source_control_title": "MAP 4.2",
+      "target_sp800_53_id": "sr-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Supply chain controls identify third-party component risks."
+    },
+    {
+      "mapping_id": "airmf-0097",
+      "source_control_id": "MAP_5.1",
+      "source_control_title": "MAP 5.1",
+      "target_sp800_53_id": "ra-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Characterizing impacts on individuals and groups aligns with privacy impact assessment."
+    },
+    {
+      "mapping_id": "airmf-0098",
+      "source_control_id": "MAP_5.1",
+      "source_control_title": "MAP 5.1",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Impact severity and likelihood analysis are core to RA-3."
+    },
+    {
+      "mapping_id": "airmf-0099",
+      "source_control_id": "MAP_5.2",
+      "source_control_title": "MAP 5.2",
+      "target_sp800_53_id": "ra-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Characterizing impacts on individuals and groups aligns with privacy impact assessment."
+    },
+    {
+      "mapping_id": "airmf-0100",
+      "source_control_id": "MAP_5.2",
+      "source_control_title": "MAP 5.2",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Impact severity and likelihood analysis are core to RA-3."
+    },
+    {
+      "mapping_id": "airmf-0101",
+      "source_control_id": "MEASURE_1.1",
+      "source_control_title": "MEASURE 1.1",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Defining and applying AI risk metrics aligns with continuous monitoring."
+    },
+    {
+      "mapping_id": "airmf-0102",
+      "source_control_id": "MEASURE_1.1",
+      "source_control_title": "MEASURE 1.1",
+      "target_sp800_53_id": "pm-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Measures of performance directly support quantitative risk tracking."
+    },
+    {
+      "mapping_id": "airmf-0103",
+      "source_control_id": "MEASURE_1.2",
+      "source_control_title": "MEASURE 1.2",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Defining and applying AI risk metrics aligns with continuous monitoring."
+    },
+    {
+      "mapping_id": "airmf-0104",
+      "source_control_id": "MEASURE_1.2",
+      "source_control_title": "MEASURE 1.2",
+      "target_sp800_53_id": "pm-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Measures of performance directly support quantitative risk tracking."
+    },
+    {
+      "mapping_id": "airmf-0105",
+      "source_control_id": "MEASURE_1.3",
+      "source_control_title": "MEASURE 1.3",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Defining and applying AI risk metrics aligns with continuous monitoring."
+    },
+    {
+      "mapping_id": "airmf-0106",
+      "source_control_id": "MEASURE_1.3",
+      "source_control_title": "MEASURE 1.3",
+      "target_sp800_53_id": "pm-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Measures of performance directly support quantitative risk tracking."
+    },
+    {
+      "mapping_id": "airmf-0107",
+      "source_control_id": "MEASURE_2.1",
+      "source_control_title": "MEASURE 2.1",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0108",
+      "source_control_id": "MEASURE_2.1",
+      "source_control_title": "MEASURE 2.1",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0109",
+      "source_control_id": "MEASURE_2.2",
+      "source_control_title": "MEASURE 2.2",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0110",
+      "source_control_id": "MEASURE_2.2",
+      "source_control_title": "MEASURE 2.2",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0111",
+      "source_control_id": "MEASURE_2.3",
+      "source_control_title": "MEASURE 2.3",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0112",
+      "source_control_id": "MEASURE_2.3",
+      "source_control_title": "MEASURE 2.3",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0113",
+      "source_control_id": "MEASURE_2.4",
+      "source_control_title": "MEASURE 2.4",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0114",
+      "source_control_id": "MEASURE_2.4",
+      "source_control_title": "MEASURE 2.4",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0115",
+      "source_control_id": "MEASURE_2.5",
+      "source_control_title": "MEASURE 2.5",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0116",
+      "source_control_id": "MEASURE_2.5",
+      "source_control_title": "MEASURE 2.5",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0117",
+      "source_control_id": "MEASURE_2.6",
+      "source_control_title": "MEASURE 2.6",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0118",
+      "source_control_id": "MEASURE_2.6",
+      "source_control_title": "MEASURE 2.6",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0119",
+      "source_control_id": "MEASURE_2.7",
+      "source_control_title": "MEASURE 2.7",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0120",
+      "source_control_id": "MEASURE_2.7",
+      "source_control_title": "MEASURE 2.7",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0121",
+      "source_control_id": "MEASURE_2.8",
+      "source_control_title": "MEASURE 2.8",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0122",
+      "source_control_id": "MEASURE_2.8",
+      "source_control_title": "MEASURE 2.8",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0123",
+      "source_control_id": "MEASURE_2.9",
+      "source_control_title": "MEASURE 2.9",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0124",
+      "source_control_id": "MEASURE_2.9",
+      "source_control_title": "MEASURE 2.9",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0125",
+      "source_control_id": "MEASURE_2.10",
+      "source_control_title": "MEASURE 2.10",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0126",
+      "source_control_id": "MEASURE_2.10",
+      "source_control_title": "MEASURE 2.10",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0127",
+      "source_control_id": "MEASURE_2.11",
+      "source_control_title": "MEASURE 2.11",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0128",
+      "source_control_id": "MEASURE_2.11",
+      "source_control_title": "MEASURE 2.11",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0129",
+      "source_control_id": "MEASURE_2.12",
+      "source_control_title": "MEASURE 2.12",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0130",
+      "source_control_id": "MEASURE_2.12",
+      "source_control_title": "MEASURE 2.12",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0131",
+      "source_control_id": "MEASURE_2.13",
+      "source_control_title": "MEASURE 2.13",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+    },
+    {
+      "mapping_id": "airmf-0132",
+      "source_control_id": "MEASURE_2.13",
+      "source_control_title": "MEASURE 2.13",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Independent control assessments validate trustworthiness claims."
+    },
+    {
+      "mapping_id": "airmf-0133",
+      "source_control_id": "MEASURE_3.1",
+      "source_control_title": "MEASURE 3.1",
+      "target_sp800_53_id": "si-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Tracking emerging and post-deployment AI risks aligns with system monitoring."
+    },
+    {
+      "mapping_id": "airmf-0134",
+      "source_control_id": "MEASURE_3.1",
+      "source_control_title": "MEASURE 3.1",
+      "target_sp800_53_id": "ra-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Ongoing vulnerability monitoring detects newly emerging flaws."
+    },
+    {
+      "mapping_id": "airmf-0135",
+      "source_control_id": "MEASURE_3.2",
+      "source_control_title": "MEASURE 3.2",
+      "target_sp800_53_id": "si-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Tracking emerging and post-deployment AI risks aligns with system monitoring."
+    },
+    {
+      "mapping_id": "airmf-0136",
+      "source_control_id": "MEASURE_3.2",
+      "source_control_title": "MEASURE 3.2",
+      "target_sp800_53_id": "ra-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Ongoing vulnerability monitoring detects newly emerging flaws."
+    },
+    {
+      "mapping_id": "airmf-0137",
+      "source_control_id": "MEASURE_3.3",
+      "source_control_title": "MEASURE 3.3",
+      "target_sp800_53_id": "si-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Tracking emerging and post-deployment AI risks aligns with system monitoring."
+    },
+    {
+      "mapping_id": "airmf-0138",
+      "source_control_id": "MEASURE_3.3",
+      "source_control_title": "MEASURE 3.3",
+      "target_sp800_53_id": "ra-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Ongoing vulnerability monitoring detects newly emerging flaws."
+    },
+    {
+      "mapping_id": "airmf-0139",
+      "source_control_id": "MEASURE_4.1",
+      "source_control_title": "MEASURE 4.1",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Evaluating measurement effectiveness feeds continuous monitoring improvements."
+    },
+    {
+      "mapping_id": "airmf-0140",
+      "source_control_id": "MEASURE_4.1",
+      "source_control_title": "MEASURE 4.1",
+      "target_sp800_53_id": "pm-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Reviewing performance measures ensures metrics remain decision-useful."
+    },
+    {
+      "mapping_id": "airmf-0141",
+      "source_control_id": "MEASURE_4.2",
+      "source_control_title": "MEASURE 4.2",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Evaluating measurement effectiveness feeds continuous monitoring improvements."
+    },
+    {
+      "mapping_id": "airmf-0142",
+      "source_control_id": "MEASURE_4.2",
+      "source_control_title": "MEASURE 4.2",
+      "target_sp800_53_id": "pm-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Reviewing performance measures ensures metrics remain decision-useful."
+    },
+    {
+      "mapping_id": "airmf-0143",
+      "source_control_id": "MEASURE_4.3",
+      "source_control_title": "MEASURE 4.3",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Evaluating measurement effectiveness feeds continuous monitoring improvements."
+    },
+    {
+      "mapping_id": "airmf-0144",
+      "source_control_id": "MEASURE_4.3",
+      "source_control_title": "MEASURE 4.3",
+      "target_sp800_53_id": "pm-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Reviewing performance measures ensures metrics remain decision-useful."
+    }
+  ]
+}

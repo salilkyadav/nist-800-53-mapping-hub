@@ -1,0 +1,41 @@
+name: Mapping Dispute
+description: Challenge or propose a correction to an existing control mapping, relationship type, or rationale.
+title: "[Dispute]: "
+labels: ["mapping-dispute", "triage"]
+body:
+  - type: input
+    id: mapping_id
+    attributes:
+      label: Mapping ID or Control Pair
+      description: e.g., iso27001-0035 or A.5.18 -> AC-2
+      placeholder: "iso27001-0035 (A.5.18 -> AC-2)"
+    validations:
+      required: true
+  - type: dropdown
+    id: provenance_class
+    attributes:
+      label: Dataset Provenance Class
+      options:
+        - curated
+        - official (upstream NIST/FedRAMP discrepancy)
+    validations:
+      required: true
+  - type: dropdown
+    id: proposed_relationship
+    attributes:
+      label: Proposed OLIR/OSCAL Relationship
+      options:
+        - equivalent-to
+        - subset-of
+        - superset-of
+        - intersects-with
+        - no-relationship (remove mapping)
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Authoritative Rationale & Evidence
+      description: Explain why the mapping should change, citing public-domain NIST clauses or functional objectives (do NOT paste copyrighted ISO text).
+    validations:
+      required: true

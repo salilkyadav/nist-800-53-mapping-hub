@@ -1,0 +1,1661 @@
+{
+  "framework": {
+    "id": "iso27001-2022",
+    "name": "ISO/IEC 27001:2022 Annex A",
+    "version": "2022",
+    "catalog_href": "https://www.iso.org/standard/27001"
+  },
+  "provenance": {
+    "source_document": "Author-Curated ISO/IEC 27001:2022 Annex A to NIST SP 800-53 Rev 5.2.0 Crosswalk (control IDs + original paraphrases only; no ISO text)",
+    "source_version": "1.0.0",
+    "source_url": "https://github.com/salilkyadav/nist-800-53-mapping-hub",
+    "retrieved_date": "2026-12-30",
+    "provenance_class": "curated",
+    "authority": "Salil Kumar Yadav (Community/Author-Curated)",
+    "license": "CC BY 4.0",
+    "method": "human",
+    "matching_rationale": "functional"
+  },
+  "mappings": [
+    {
+      "mapping_id": "iso27001-0001",
+      "source_control_id": "A.5.1",
+      "source_control_title": "Security governance policies and periodic review",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Both require management-approved, documented, and periodically reviewed security policies."
+    },
+    {
+      "mapping_id": "iso27001-0002",
+      "source_control_id": "A.5.1",
+      "source_control_title": "Security governance policies and periodic review",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Organization-wide security program policy aligns with ISMS policy governance."
+    },
+    {
+      "mapping_id": "iso27001-0003",
+      "source_control_id": "A.5.2",
+      "source_control_title": "Defined security roles and accountability",
+      "target_sp800_53_id": "pm-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Assigning senior security leadership is a core element of defined security roles."
+    },
+    {
+      "mapping_id": "iso27001-0004",
+      "source_control_id": "A.5.2",
+      "source_control_title": "Defined security roles and accountability",
+      "target_sp800_53_id": "ps-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Position risk designation supports allocating security responsibilities."
+    },
+    {
+      "mapping_id": "iso27001-0005",
+      "source_control_id": "A.5.3",
+      "source_control_title": "Separation of conflicting duties",
+      "target_sp800_53_id": "ac-5",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Direct functional alignment on separating incompatible duties to prevent fraud and abuse."
+    },
+    {
+      "mapping_id": "iso27001-0006",
+      "source_control_id": "A.5.4",
+      "source_control_title": "Executive support for security compliance",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Management commitment and program governance align with executive responsibility."
+    },
+    {
+      "mapping_id": "iso27001-0007",
+      "source_control_id": "A.5.4",
+      "source_control_title": "Executive support for security compliance",
+      "target_sp800_53_id": "pl-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Enforcing rules of behavior operationalizes management expectations."
+    },
+    {
+      "mapping_id": "iso27001-0008",
+      "source_control_id": "A.5.5",
+      "source_control_title": "Liaison with regulatory and law-enforcement authorities",
+      "target_sp800_53_id": "pm-15",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Maintaining external security group contacts supports regulatory and authority liaison."
+    },
+    {
+      "mapping_id": "iso27001-0009",
+      "source_control_id": "A.5.5",
+      "source_control_title": "Liaison with regulatory and law-enforcement authorities",
+      "target_sp800_53_id": "ir-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "medium",
+      "rationale": "Incident reporting to external authorities operationalizes authority contact."
+    },
+    {
+      "mapping_id": "iso27001-0010",
+      "source_control_id": "A.5.6",
+      "source_control_title": "Engagement with security forums and peer groups",
+      "target_sp800_53_id": "pm-15",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Both require maintaining active contact with security groups and associations."
+    },
+    {
+      "mapping_id": "iso27001-0011",
+      "source_control_id": "A.5.7",
+      "source_control_title": "Collection and analysis of threat intelligence",
+      "target_sp800_53_id": "pm-16",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Direct functional alignment on establishing a threat awareness and intelligence program."
+    },
+    {
+      "mapping_id": "iso27001-0012",
+      "source_control_id": "A.5.7",
+      "source_control_title": "Collection and analysis of threat intelligence",
+      "target_sp800_53_id": "ra-10",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Threat hunting complements proactive threat intelligence analysis."
+    },
+    {
+      "mapping_id": "iso27001-0013",
+      "source_control_id": "A.5.8",
+      "source_control_title": "Security integration within project lifecycle",
+      "target_sp800_53_id": "sa-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Integrating security across system development and project lifecycles."
+    },
+    {
+      "mapping_id": "iso27001-0014",
+      "source_control_id": "A.5.8",
+      "source_control_title": "Security integration within project lifecycle",
+      "target_sp800_53_id": "pm-32",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Purposing and project-level risk consideration align with project security."
+    },
+    {
+      "mapping_id": "iso27001-0015",
+      "source_control_id": "A.5.9",
+      "source_control_title": "Inventory of information and supporting assets",
+      "target_sp800_53_id": "cm-8",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Direct alignment on maintaining an accurate, current system component and asset inventory."
+    },
+    {
+      "mapping_id": "iso27001-0016",
+      "source_control_id": "A.5.9",
+      "source_control_title": "Inventory of information and supporting assets",
+      "target_sp800_53_id": "pm-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Organization-wide system inventory complements component-level asset tracking."
+    },
+    {
+      "mapping_id": "iso27001-0017",
+      "source_control_id": "A.5.10",
+      "source_control_title": "Acceptable use rules for assets and data",
+      "target_sp800_53_id": "pl-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Rules of behavior directly address acceptable use of organizational systems and assets."
+    },
+    {
+      "mapping_id": "iso27001-0018",
+      "source_control_id": "A.5.11",
+      "source_control_title": "Reclaiming organizational assets upon departure",
+      "target_sp800_53_id": "ps-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Personnel termination requires retrieving security-related organizational property."
+    },
+    {
+      "mapping_id": "iso27001-0019",
+      "source_control_id": "A.5.11",
+      "source_control_title": "Reclaiming organizational assets upon departure",
+      "target_sp800_53_id": "ps-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "medium",
+      "rationale": "Personnel transfer also requires reviewing and reclaiming reassigned assets."
+    },
+    {
+      "mapping_id": "iso27001-0020",
+      "source_control_id": "A.5.12",
+      "source_control_title": "Data sensitivity classification scheme",
+      "target_sp800_53_id": "ra-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Security categorization aligns with classifying information by sensitivity and impact."
+    },
+    {
+      "mapping_id": "iso27001-0021",
+      "source_control_id": "A.5.12",
+      "source_control_title": "Data sensitivity classification scheme",
+      "target_sp800_53_id": "mp-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Media marking relies on the underlying classification scheme."
+    },
+    {
+      "mapping_id": "iso27001-0022",
+      "source_control_id": "A.5.13",
+      "source_control_title": "Sensitivity marking and labeling of information",
+      "target_sp800_53_id": "mp-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Media marking directly implements information labeling requirements."
+    },
+    {
+      "mapping_id": "iso27001-0023",
+      "source_control_id": "A.5.13",
+      "source_control_title": "Sensitivity marking and labeling of information",
+      "target_sp800_53_id": "ac-16",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Security and privacy attributes enforce logical labeling of data objects."
+    },
+    {
+      "mapping_id": "iso27001-0024",
+      "source_control_id": "A.5.14",
+      "source_control_title": "Safeguards for internal and external data exchange",
+      "target_sp800_53_id": "sc-8",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Transmission confidentiality and integrity protect electronic information transfers."
+    },
+    {
+      "mapping_id": "iso27001-0025",
+      "source_control_id": "A.5.14",
+      "source_control_title": "Safeguards for internal and external data exchange",
+      "target_sp800_53_id": "ca-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Information exchange agreements govern inter-organizational data transfers."
+    },
+    {
+      "mapping_id": "iso27001-0026",
+      "source_control_id": "A.5.15",
+      "source_control_title": "Access control policy and authorization rules",
+      "target_sp800_53_id": "ac-1",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Access control policy and procedures establish authorization governance."
+    },
+    {
+      "mapping_id": "iso27001-0027",
+      "source_control_id": "A.5.15",
+      "source_control_title": "Access control policy and authorization rules",
+      "target_sp800_53_id": "ac-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Access enforcement implements logical access rules."
+    },
+    {
+      "mapping_id": "iso27001-0028",
+      "source_control_id": "A.5.16",
+      "source_control_title": "End-to-end digital identity lifecycle",
+      "target_sp800_53_id": "ia-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Identification and authentication policy governs identity lifecycle."
+    },
+    {
+      "mapping_id": "iso27001-0029",
+      "source_control_id": "A.5.16",
+      "source_control_title": "End-to-end digital identity lifecycle",
+      "target_sp800_53_id": "ia-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Identifier management directly covers issuing, managing, and retiring identities."
+    },
+    {
+      "mapping_id": "iso27001-0030",
+      "source_control_id": "A.5.17",
+      "source_control_title": "Handling of credentials and authentication secrets",
+      "target_sp800_53_id": "ia-5",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Authenticator management directly governs secret creation, protection, and rotation."
+    },
+    {
+      "mapping_id": "iso27001-0031",
+      "source_control_id": "A.5.18",
+      "source_control_title": "Provisioning, review, and revocation of access rights",
+      "target_sp800_53_id": "ac-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Account management covers provisioning, periodic review, modification, and revocation."
+    },
+    {
+      "mapping_id": "iso27001-0032",
+      "source_control_id": "A.5.19",
+      "source_control_title": "Third-party supplier security risk governance",
+      "target_sp800_53_id": "sr-1",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Supply chain risk management policy establishes supplier security governance."
+    },
+    {
+      "mapping_id": "iso27001-0033",
+      "source_control_id": "A.5.19",
+      "source_control_title": "Third-party supplier security risk governance",
+      "target_sp800_53_id": "sr-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Supply chain risk management plan operationalizes supplier risk controls."
+    },
+    {
+      "mapping_id": "iso27001-0034",
+      "source_control_id": "A.5.20",
+      "source_control_title": "Security clauses in supplier contracts",
+      "target_sp800_53_id": "sa-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Acquisition process embeds security requirements into supplier contracts."
+    },
+    {
+      "mapping_id": "iso27001-0035",
+      "source_control_id": "A.5.20",
+      "source_control_title": "Security clauses in supplier contracts",
+      "target_sp800_53_id": "sr-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Supply chain controls enforce contractual security obligations."
+    },
+    {
+      "mapping_id": "iso27001-0036",
+      "source_control_id": "A.5.21",
+      "source_control_title": "Managing risk across ICT supply chains",
+      "target_sp800_53_id": "sr-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Supply chain controls and processes directly manage ICT supply chain risk."
+    },
+    {
+      "mapping_id": "iso27001-0037",
+      "source_control_id": "A.5.21",
+      "source_control_title": "Managing risk across ICT supply chains",
+      "target_sp800_53_id": "sr-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Supplier assessments and reviews validate ICT supply chain posture."
+    },
+    {
+      "mapping_id": "iso27001-0038",
+      "source_control_id": "A.5.22",
+      "source_control_title": "Ongoing oversight and change control for suppliers",
+      "target_sp800_53_id": "sr-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Periodic supplier assessments monitor third-party security performance."
+    },
+    {
+      "mapping_id": "iso27001-0039",
+      "source_control_id": "A.5.22",
+      "source_control_title": "Ongoing oversight and change control for suppliers",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "External system services require continuous compliance monitoring."
+    },
+    {
+      "mapping_id": "iso27001-0040",
+      "source_control_id": "A.5.23",
+      "source_control_title": "Security governance for cloud service adoption",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "External system services directly govern cloud service provider security."
+    },
+    {
+      "mapping_id": "iso27001-0041",
+      "source_control_id": "A.5.23",
+      "source_control_title": "Security governance for cloud service adoption",
+      "target_sp800_53_id": "cm-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Baseline configuration governs secure cloud configuration and exit."
+    },
+    {
+      "mapping_id": "iso27001-0042",
+      "source_control_id": "A.5.24",
+      "source_control_title": "Incident response readiness and role assignment",
+      "target_sp800_53_id": "ir-1",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Incident response policy and procedures establish response governance."
+    },
+    {
+      "mapping_id": "iso27001-0043",
+      "source_control_id": "A.5.24",
+      "source_control_title": "Incident response readiness and role assignment",
+      "target_sp800_53_id": "ir-8",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Incident response plan defines roles, escalation, and procedures."
+    },
+    {
+      "mapping_id": "iso27001-0044",
+      "source_control_id": "A.5.25",
+      "source_control_title": "Triage and classification of security events",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Incident handling includes event triage, analysis, and classification."
+    },
+    {
+      "mapping_id": "iso27001-0045",
+      "source_control_id": "A.5.25",
+      "source_control_title": "Triage and classification of security events",
+      "target_sp800_53_id": "ir-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Incident monitoring supports classifying and tracking security events."
+    },
+    {
+      "mapping_id": "iso27001-0046",
+      "source_control_id": "A.5.26",
+      "source_control_title": "Containment and recovery from security incidents",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Incident handling directly governs containment, eradication, and recovery."
+    },
+    {
+      "mapping_id": "iso27001-0047",
+      "source_control_id": "A.5.27",
+      "source_control_title": "Post-incident lessons learned and improvement",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Post-incident review and feedback loop are integral to IR-4."
+    },
+    {
+      "mapping_id": "iso27001-0048",
+      "source_control_id": "A.5.27",
+      "source_control_title": "Post-incident lessons learned and improvement",
+      "target_sp800_53_id": "ir-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Updating the incident response plan incorporates lessons learned."
+    },
+    {
+      "mapping_id": "iso27001-0049",
+      "source_control_id": "A.5.28",
+      "source_control_title": "Forensic evidence preservation and chain of custody",
+      "target_sp800_53_id": "au-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Protecting audit information preserves forensic integrity."
+    },
+    {
+      "mapping_id": "iso27001-0050",
+      "source_control_id": "A.5.28",
+      "source_control_title": "Forensic evidence preservation and chain of custody",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "medium",
+      "rationale": "Evidence collection during incident handling supports legal admissibility."
+    },
+    {
+      "mapping_id": "iso27001-0051",
+      "source_control_id": "A.5.29",
+      "source_control_title": "Maintaining security posture during operational disruption",
+      "target_sp800_53_id": "cp-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Contingency plan preserves security controls during disruptions."
+    },
+    {
+      "mapping_id": "iso27001-0052",
+      "source_control_id": "A.5.29",
+      "source_control_title": "Maintaining security posture during operational disruption",
+      "target_sp800_53_id": "cp-10",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "System recovery restores systems to a known secure state."
+    },
+    {
+      "mapping_id": "iso27001-0053",
+      "source_control_id": "A.5.30",
+      "source_control_title": "IT resilience and recovery readiness for continuity",
+      "target_sp800_53_id": "cp-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Contingency planning establishes RTO/RPO and IT continuity readiness."
+    },
+    {
+      "mapping_id": "iso27001-0054",
+      "source_control_id": "A.5.30",
+      "source_control_title": "IT resilience and recovery readiness for continuity",
+      "target_sp800_53_id": "cp-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Contingency plan testing validates ICT continuity readiness."
+    },
+    {
+      "mapping_id": "iso27001-0055",
+      "source_control_id": "A.5.31",
+      "source_control_title": "Tracking legal, regulatory, and contractual duties",
+      "target_sp800_53_id": "pm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Security program plan incorporates statutory and regulatory obligations."
+    },
+    {
+      "mapping_id": "iso27001-0056",
+      "source_control_id": "A.5.31",
+      "source_control_title": "Tracking legal, regulatory, and contractual duties",
+      "target_sp800_53_id": "pt-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Privacy policy addresses legal and regulatory data protection duties."
+    },
+    {
+      "mapping_id": "iso27001-0057",
+      "source_control_id": "A.5.32",
+      "source_control_title": "Software licensing and intellectual property compliance",
+      "target_sp800_53_id": "cm-10",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Software usage restrictions directly enforce IP and licensing compliance."
+    },
+    {
+      "mapping_id": "iso27001-0058",
+      "source_control_id": "A.5.33",
+      "source_control_title": "Integrity and retention of business records",
+      "target_sp800_53_id": "au-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Audit record retention protects evidentiary logs."
+    },
+    {
+      "mapping_id": "iso27001-0059",
+      "source_control_id": "A.5.33",
+      "source_control_title": "Integrity and retention of business records",
+      "target_sp800_53_id": "si-12",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Information management and retention govern business record lifecycle."
+    },
+    {
+      "mapping_id": "iso27001-0060",
+      "source_control_id": "A.5.34",
+      "source_control_title": "Personal data protection and privacy compliance",
+      "target_sp800_53_id": "pt-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Authority to process PII enforces lawful personal data handling."
+    },
+    {
+      "mapping_id": "iso27001-0061",
+      "source_control_id": "A.5.34",
+      "source_control_title": "Personal data protection and privacy compliance",
+      "target_sp800_53_id": "pt-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "PII processing purposes align with privacy compliance obligations."
+    },
+    {
+      "mapping_id": "iso27001-0062",
+      "source_control_id": "A.5.35",
+      "source_control_title": "Independent assessment of security program",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Control assessments require periodic independent review of security controls."
+    },
+    {
+      "mapping_id": "iso27001-0063",
+      "source_control_id": "A.5.36",
+      "source_control_title": "Verification of adherence to security policies",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Continuous monitoring verifies ongoing compliance with policies and standards."
+    },
+    {
+      "mapping_id": "iso27001-0064",
+      "source_control_id": "A.5.36",
+      "source_control_title": "Verification of adherence to security policies",
+      "target_sp800_53_id": "pm-14",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Testing, training, and monitoring verify policy adherence."
+    },
+    {
+      "mapping_id": "iso27001-0065",
+      "source_control_id": "A.5.37",
+      "source_control_title": "Documented IT operating procedures",
+      "target_sp800_53_id": "cm-1",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Configuration management procedures document operational IT processes."
+    },
+    {
+      "mapping_id": "iso27001-0066",
+      "source_control_id": "A.5.37",
+      "source_control_title": "Documented IT operating procedures",
+      "target_sp800_53_id": "sa-5",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "System documentation requires maintaining current administrator and operational procedures."
+    },
+    {
+      "mapping_id": "iso27001-0067",
+      "source_control_id": "A.6.1",
+      "source_control_title": "Pre-employment background verification",
+      "target_sp800_53_id": "ps-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Personnel screening directly maps to pre-employment background checks."
+    },
+    {
+      "mapping_id": "iso27001-0068",
+      "source_control_id": "A.6.2",
+      "source_control_title": "Security obligations in employment contracts",
+      "target_sp800_53_id": "ps-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Access agreements formalize employee security and confidentiality duties."
+    },
+    {
+      "mapping_id": "iso27001-0069",
+      "source_control_id": "A.6.3",
+      "source_control_title": "Ongoing security awareness and role training",
+      "target_sp800_53_id": "at-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Literacy training and awareness cover general workforce security education."
+    },
+    {
+      "mapping_id": "iso27001-0070",
+      "source_control_id": "A.6.3",
+      "source_control_title": "Ongoing security awareness and role training",
+      "target_sp800_53_id": "at-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Role-based training addresses specialized security responsibilities."
+    },
+    {
+      "mapping_id": "iso27001-0071",
+      "source_control_id": "A.6.4",
+      "source_control_title": "Sanctions process for security policy violations",
+      "target_sp800_53_id": "ps-8",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Personnel sanctions directly implement disciplinary processes for violations."
+    },
+    {
+      "mapping_id": "iso27001-0072",
+      "source_control_id": "A.6.5",
+      "source_control_title": "Post-employment confidentiality and offboarding duties",
+      "target_sp800_53_id": "ps-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Personnel termination enforces exit interviews and continuing obligations."
+    },
+    {
+      "mapping_id": "iso27001-0073",
+      "source_control_id": "A.6.5",
+      "source_control_title": "Post-employment confidentiality and offboarding duties",
+      "target_sp800_53_id": "ps-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Access agreements define post-employment non-disclosure duties."
+    },
+    {
+      "mapping_id": "iso27001-0074",
+      "source_control_id": "A.6.6",
+      "source_control_title": "Non-disclosure and confidentiality agreements",
+      "target_sp800_53_id": "ps-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Access agreements directly cover NDAs and confidentiality commitments."
+    },
+    {
+      "mapping_id": "iso27001-0075",
+      "source_control_id": "A.6.7",
+      "source_control_title": "Security controls for remote and hybrid work",
+      "target_sp800_53_id": "ac-17",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Remote access controls govern telework and remote connections."
+    },
+    {
+      "mapping_id": "iso27001-0076",
+      "source_control_id": "A.6.7",
+      "source_control_title": "Security controls for remote and hybrid work",
+      "target_sp800_53_id": "ac-19",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Access control for mobile devices protects remote endpoints."
+    },
+    {
+      "mapping_id": "iso27001-0077",
+      "source_control_id": "A.6.8",
+      "source_control_title": "Workforce channel for reporting security events",
+      "target_sp800_53_id": "ir-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Incident reporting requires personnel to promptly report suspected events."
+    },
+    {
+      "mapping_id": "iso27001-0078",
+      "source_control_id": "A.7.1",
+      "source_control_title": "Physical boundary barriers and perimeter controls",
+      "target_sp800_53_id": "pe-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Physical access control establishes secure facility perimeters."
+    },
+    {
+      "mapping_id": "iso27001-0079",
+      "source_control_id": "A.7.2",
+      "source_control_title": "Controlled physical entry and visitor management",
+      "target_sp800_53_id": "pe-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Physical access authorizations govern entry credentials."
+    },
+    {
+      "mapping_id": "iso27001-0080",
+      "source_control_id": "A.7.2",
+      "source_control_title": "Controlled physical entry and visitor management",
+      "target_sp800_53_id": "pe-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Physical access control enforces badge entry and visitor escorting."
+    },
+    {
+      "mapping_id": "iso27001-0081",
+      "source_control_id": "A.7.3",
+      "source_control_title": "Physical security for offices and server rooms",
+      "target_sp800_53_id": "pe-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Physical access control protects restricted rooms and computing areas."
+    },
+    {
+      "mapping_id": "iso27001-0082",
+      "source_control_id": "A.7.3",
+      "source_control_title": "Physical security for offices and server rooms",
+      "target_sp800_53_id": "pe-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Access control for output devices protects sensitive areas."
+    },
+    {
+      "mapping_id": "iso27001-0083",
+      "source_control_id": "A.7.4",
+      "source_control_title": "Continuous physical intrusion monitoring",
+      "target_sp800_53_id": "pe-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Monitoring physical access directly maps to surveillance and intrusion detection."
+    },
+    {
+      "mapping_id": "iso27001-0084",
+      "source_control_id": "A.7.5",
+      "source_control_title": "Protection against environmental and natural hazards",
+      "target_sp800_53_id": "pe-13",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Fire protection addresses a primary physical threat."
+    },
+    {
+      "mapping_id": "iso27001-0085",
+      "source_control_id": "A.7.5",
+      "source_control_title": "Protection against environmental and natural hazards",
+      "target_sp800_53_id": "pe-15",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Water damage protection addresses environmental hazards."
+    },
+    {
+      "mapping_id": "iso27001-0086",
+      "source_control_id": "A.7.6",
+      "source_control_title": "Operating rules inside restricted physical areas",
+      "target_sp800_53_id": "pe-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Physical access controls govern behavior in restricted zones."
+    },
+    {
+      "mapping_id": "iso27001-0087",
+      "source_control_id": "A.7.6",
+      "source_control_title": "Operating rules inside restricted physical areas",
+      "target_sp800_53_id": "pe-18",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Location of system components minimizes exposure in secure zones."
+    },
+    {
+      "mapping_id": "iso27001-0088",
+      "source_control_id": "A.7.7",
+      "source_control_title": "Clean desk and automatic screen-lock practices",
+      "target_sp800_53_id": "ac-11",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Device lock enforces automatic screen locking on unattended workstations."
+    },
+    {
+      "mapping_id": "iso27001-0089",
+      "source_control_id": "A.7.7",
+      "source_control_title": "Clean desk and automatic screen-lock practices",
+      "target_sp800_53_id": "mp-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Media storage protects physical documents left on desks."
+    },
+    {
+      "mapping_id": "iso27001-0090",
+      "source_control_id": "A.7.8",
+      "source_control_title": "Safe siting and physical hardening of hardware",
+      "target_sp800_53_id": "pe-18",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Location of system components protects equipment from environmental and viewing risks."
+    },
+    {
+      "mapping_id": "iso27001-0091",
+      "source_control_id": "A.7.9",
+      "source_control_title": "Safeguarding equipment used outside premises",
+      "target_sp800_53_id": "pe-17",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Alternate work site controls protect off-premises equipment."
+    },
+    {
+      "mapping_id": "iso27001-0092",
+      "source_control_id": "A.7.9",
+      "source_control_title": "Safeguarding equipment used outside premises",
+      "target_sp800_53_id": "mp-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Media transport protects portable devices and storage outside facilities."
+    },
+    {
+      "mapping_id": "iso27001-0093",
+      "source_control_id": "A.7.10",
+      "source_control_title": "Lifecycle handling and disposal of storage media",
+      "target_sp800_53_id": "mp-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Media access restricts handling of removable storage."
+    },
+    {
+      "mapping_id": "iso27001-0094",
+      "source_control_id": "A.7.10",
+      "source_control_title": "Lifecycle handling and disposal of storage media",
+      "target_sp800_53_id": "mp-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Media sanitization governs secure disposal and reuse of storage media."
+    },
+    {
+      "mapping_id": "iso27001-0095",
+      "source_control_id": "A.7.11",
+      "source_control_title": "Resilient power, HVAC, and facility utilities",
+      "target_sp800_53_id": "pe-9",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Power equipment and cabling protect electrical utilities."
+    },
+    {
+      "mapping_id": "iso27001-0096",
+      "source_control_id": "A.7.11",
+      "source_control_title": "Resilient power, HVAC, and facility utilities",
+      "target_sp800_53_id": "pe-11",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Emergency power provides continuity during outages."
+    },
+    {
+      "mapping_id": "iso27001-0097",
+      "source_control_id": "A.7.11",
+      "source_control_title": "Resilient power, HVAC, and facility utilities",
+      "target_sp800_53_id": "pe-14",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Environmental controls regulate temperature and humidity."
+    },
+    {
+      "mapping_id": "iso27001-0098",
+      "source_control_id": "A.7.12",
+      "source_control_title": "Physical protection of power and network cabling",
+      "target_sp800_53_id": "pe-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Access control for transmission directly protects network cabling."
+    },
+    {
+      "mapping_id": "iso27001-0099",
+      "source_control_id": "A.7.12",
+      "source_control_title": "Physical protection of power and network cabling",
+      "target_sp800_53_id": "pe-9",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Power equipment and cabling protect power distribution lines."
+    },
+    {
+      "mapping_id": "iso27001-0100",
+      "source_control_id": "A.7.13",
+      "source_control_title": "Preventive and controlled hardware maintenance",
+      "target_sp800_53_id": "ma-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Controlled maintenance governs authorized hardware servicing."
+    },
+    {
+      "mapping_id": "iso27001-0101",
+      "source_control_id": "A.7.13",
+      "source_control_title": "Preventive and controlled hardware maintenance",
+      "target_sp800_53_id": "ma-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Maintenance personnel controls vet and supervise technicians."
+    },
+    {
+      "mapping_id": "iso27001-0102",
+      "source_control_id": "A.7.14",
+      "source_control_title": "Sanitization prior to equipment disposal or reuse",
+      "target_sp800_53_id": "mp-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Media sanitization ensures data cannot be recovered before disposal or reuse."
+    },
+    {
+      "mapping_id": "iso27001-0103",
+      "source_control_id": "A.8.1",
+      "source_control_title": "Hardening and protection of user endpoints",
+      "target_sp800_53_id": "ac-19",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Mobile device access control governs endpoint protection."
+    },
+    {
+      "mapping_id": "iso27001-0104",
+      "source_control_id": "A.8.1",
+      "source_control_title": "Hardening and protection of user endpoints",
+      "target_sp800_53_id": "cm-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Configuration settings harden user endpoint devices."
+    },
+    {
+      "mapping_id": "iso27001-0105",
+      "source_control_id": "A.8.2",
+      "source_control_title": "Restricted allocation and oversight of admin privileges",
+      "target_sp800_53_id": "ac-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Least privilege directly restricts and audits privileged access."
+    },
+    {
+      "mapping_id": "iso27001-0106",
+      "source_control_id": "A.8.3",
+      "source_control_title": "Enforcement of logical data access restrictions",
+      "target_sp800_53_id": "ac-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Access enforcement restricts information access per policy."
+    },
+    {
+      "mapping_id": "iso27001-0107",
+      "source_control_id": "A.8.4",
+      "source_control_title": "Access control for source code repositories",
+      "target_sp800_53_id": "cm-5",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Access restrictions for change protect source code and build artifacts."
+    },
+    {
+      "mapping_id": "iso27001-0108",
+      "source_control_id": "A.8.5",
+      "source_control_title": "Strong authentication mechanisms and MFA",
+      "target_sp800_53_id": "ia-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Identification and authentication (organizational users) mandates strong/MFA login."
+    },
+    {
+      "mapping_id": "iso27001-0109",
+      "source_control_id": "A.8.6",
+      "source_control_title": "Resource capacity monitoring and forecasting",
+      "target_sp800_53_id": "sc-5",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Denial-of-service protection includes capacity resilience."
+    },
+    {
+      "mapping_id": "iso27001-0110",
+      "source_control_id": "A.8.6",
+      "source_control_title": "Resource capacity monitoring and forecasting",
+      "target_sp800_53_id": "cp-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Contingency planning incorporates resource capacity requirements."
+    },
+    {
+      "mapping_id": "iso27001-0111",
+      "source_control_id": "A.8.7",
+      "source_control_title": "Anti-malware detection and endpoint defense",
+      "target_sp800_53_id": "si-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Malicious code protection directly implements anti-malware controls."
+    },
+    {
+      "mapping_id": "iso27001-0112",
+      "source_control_id": "A.8.8",
+      "source_control_title": "Vulnerability scanning and timely patch remediation",
+      "target_sp800_53_id": "ra-5",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Vulnerability monitoring and scanning identifies technical flaws."
+    },
+    {
+      "mapping_id": "iso27001-0113",
+      "source_control_id": "A.8.8",
+      "source_control_title": "Vulnerability scanning and timely patch remediation",
+      "target_sp800_53_id": "si-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Flaw remediation ensures timely patching of identified vulnerabilities."
+    },
+    {
+      "mapping_id": "iso27001-0114",
+      "source_control_id": "A.8.9",
+      "source_control_title": "Baseline configuration management and drift control",
+      "target_sp800_53_id": "cm-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Baseline configuration establishes standard secure builds."
+    },
+    {
+      "mapping_id": "iso27001-0115",
+      "source_control_id": "A.8.9",
+      "source_control_title": "Baseline configuration management and drift control",
+      "target_sp800_53_id": "cm-6",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Configuration settings enforce hardened parameters."
+    },
+    {
+      "mapping_id": "iso27001-0116",
+      "source_control_id": "A.8.10",
+      "source_control_title": "Timely deletion of unneeded personal and business data",
+      "target_sp800_53_id": "si-12",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Information management and retention enforce secure deletion when no longer needed."
+    },
+    {
+      "mapping_id": "iso27001-0117",
+      "source_control_id": "A.8.10",
+      "source_control_title": "Timely deletion of unneeded personal and business data",
+      "target_sp800_53_id": "mp-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Media sanitization destroys residual data on storage."
+    },
+    {
+      "mapping_id": "iso27001-0118",
+      "source_control_id": "A.8.11",
+      "source_control_title": "Data anonymization, pseudonymization, and masking",
+      "target_sp800_53_id": "sc-28",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Protection of information at rest complements obfuscation."
+    },
+    {
+      "mapping_id": "iso27001-0119",
+      "source_control_id": "A.8.11",
+      "source_control_title": "Data anonymization, pseudonymization, and masking",
+      "target_sp800_53_id": "si-19",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "De-identification directly implements masking and pseudonymization techniques."
+    },
+    {
+      "mapping_id": "iso27001-0120",
+      "source_control_id": "A.8.12",
+      "source_control_title": "Data loss prevention and exfiltration safeguards",
+      "target_sp800_53_id": "sc-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Boundary protection monitors and blocks unauthorized outbound transfers."
+    },
+    {
+      "mapping_id": "iso27001-0121",
+      "source_control_id": "A.8.12",
+      "source_control_title": "Data loss prevention and exfiltration safeguards",
+      "target_sp800_53_id": "ac-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Information flow enforcement prevents unauthorized data exfiltration."
+    },
+    {
+      "mapping_id": "iso27001-0122",
+      "source_control_id": "A.8.13",
+      "source_control_title": "Automated backup and periodic restore testing",
+      "target_sp800_53_id": "cp-9",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "System backup directly covers backup creation, protection, and restore testing."
+    },
+    {
+      "mapping_id": "iso27001-0123",
+      "source_control_id": "A.8.14",
+      "source_control_title": "High availability and architectural redundancy",
+      "target_sp800_53_id": "cp-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Alternate processing site supports geographic redundancy."
+    },
+    {
+      "mapping_id": "iso27001-0124",
+      "source_control_id": "A.8.14",
+      "source_control_title": "High availability and architectural redundancy",
+      "target_sp800_53_id": "sc-36",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Distributed processing and storage enhance availability."
+    },
+    {
+      "mapping_id": "iso27001-0125",
+      "source_control_id": "A.8.14",
+      "source_control_title": "High availability and architectural redundancy",
+      "target_sp800_53_id": "cp-10",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Recovery mechanisms rely on redundant infrastructure."
+    },
+    {
+      "mapping_id": "iso27001-0126",
+      "source_control_id": "A.8.15",
+      "source_control_title": "Security event logging and log integrity",
+      "target_sp800_53_id": "au-2",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Event logging defines auditable security events."
+    },
+    {
+      "mapping_id": "iso27001-0127",
+      "source_control_id": "A.8.15",
+      "source_control_title": "Security event logging and log integrity",
+      "target_sp800_53_id": "au-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Content of audit records specifies required log fields."
+    },
+    {
+      "mapping_id": "iso27001-0128",
+      "source_control_id": "A.8.15",
+      "source_control_title": "Security event logging and log integrity",
+      "target_sp800_53_id": "au-9",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Protection of audit information preserves log integrity."
+    },
+    {
+      "mapping_id": "iso27001-0129",
+      "source_control_id": "A.8.16",
+      "source_control_title": "Continuous security monitoring and anomaly detection",
+      "target_sp800_53_id": "si-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "System monitoring directly covers anomalous behavior detection and alerting."
+    },
+    {
+      "mapping_id": "iso27001-0130",
+      "source_control_id": "A.8.16",
+      "source_control_title": "Continuous security monitoring and anomaly detection",
+      "target_sp800_53_id": "au-6",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Audit record review and analysis operationalize monitoring."
+    },
+    {
+      "mapping_id": "iso27001-0131",
+      "source_control_id": "A.8.17",
+      "source_control_title": "Synchronized authoritative time sources",
+      "target_sp800_53_id": "au-8",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Time stamps directly require synchronized internal system clocks."
+    },
+    {
+      "mapping_id": "iso27001-0132",
+      "source_control_id": "A.8.18",
+      "source_control_title": "Restrictions on powerful administrative utilities",
+      "target_sp800_53_id": "ac-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Least privilege restricts execution of privileged system utilities."
+    },
+    {
+      "mapping_id": "iso27001-0133",
+      "source_control_id": "A.8.18",
+      "source_control_title": "Restrictions on powerful administrative utilities",
+      "target_sp800_53_id": "cm-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Least functionality disables or restricts unnecessary system tools."
+    },
+    {
+      "mapping_id": "iso27001-0134",
+      "source_control_id": "A.8.19",
+      "source_control_title": "Controlled software installation on production hosts",
+      "target_sp800_53_id": "cm-7",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Least functionality and allowlisting control installed software."
+    },
+    {
+      "mapping_id": "iso27001-0135",
+      "source_control_id": "A.8.19",
+      "source_control_title": "Controlled software installation on production hosts",
+      "target_sp800_53_id": "cm-11",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "User-installed software controls govern unauthorized installations."
+    },
+    {
+      "mapping_id": "iso27001-0136",
+      "source_control_id": "A.8.20",
+      "source_control_title": "Network perimeter defense and traffic control",
+      "target_sp800_53_id": "sc-7",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Boundary protection directly secures network perimeters and traffic flows."
+    },
+    {
+      "mapping_id": "iso27001-0137",
+      "source_control_id": "A.8.21",
+      "source_control_title": "Security requirements for network transport services",
+      "target_sp800_53_id": "sc-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Boundary protection enforces security on network services."
+    },
+    {
+      "mapping_id": "iso27001-0138",
+      "source_control_id": "A.8.21",
+      "source_control_title": "Security requirements for network transport services",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "External system services govern managed network service SLAs."
+    },
+    {
+      "mapping_id": "iso27001-0139",
+      "source_control_id": "A.8.22",
+      "source_control_title": "Network segmentation and zone isolation",
+      "target_sp800_53_id": "sc-7",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Boundary protection implements subnetworks and zone isolation."
+    },
+    {
+      "mapping_id": "iso27001-0140",
+      "source_control_id": "A.8.22",
+      "source_control_title": "Network segmentation and zone isolation",
+      "target_sp800_53_id": "ac-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Information flow enforcement controls inter-segment traffic."
+    },
+    {
+      "mapping_id": "iso27001-0141",
+      "source_control_id": "A.8.23",
+      "source_control_title": "Outbound web content filtering and DNS protection",
+      "target_sp800_53_id": "sc-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Boundary protection includes outbound proxy and web filtering."
+    },
+    {
+      "mapping_id": "iso27001-0142",
+      "source_control_id": "A.8.24",
+      "source_control_title": "Cryptographic policy and key lifecycle management",
+      "target_sp800_53_id": "sc-12",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Cryptographic key establishment and management govern key lifecycle."
+    },
+    {
+      "mapping_id": "iso27001-0143",
+      "source_control_id": "A.8.24",
+      "source_control_title": "Cryptographic policy and key lifecycle management",
+      "target_sp800_53_id": "sc-13",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Cryptographic protection mandates validated cryptographic algorithms."
+    },
+    {
+      "mapping_id": "iso27001-0144",
+      "source_control_id": "A.8.25",
+      "source_control_title": "Secure software development lifecycle governance",
+      "target_sp800_53_id": "sa-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "System development life cycle integrates security into engineering."
+    },
+    {
+      "mapping_id": "iso27001-0145",
+      "source_control_id": "A.8.25",
+      "source_control_title": "Secure software development lifecycle governance",
+      "target_sp800_53_id": "sa-15",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Development process, standards, and tools enforce secure SDLC."
+    },
+    {
+      "mapping_id": "iso27001-0146",
+      "source_control_id": "A.8.26",
+      "source_control_title": "Security requirements for custom and acquired apps",
+      "target_sp800_53_id": "sa-4",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Acquisition process defines explicit application security requirements."
+    },
+    {
+      "mapping_id": "iso27001-0147",
+      "source_control_id": "A.8.26",
+      "source_control_title": "Security requirements for custom and acquired apps",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Security and privacy engineering principles guide app requirements."
+    },
+    {
+      "mapping_id": "iso27001-0148",
+      "source_control_id": "A.8.27",
+      "source_control_title": "Secure system architecture and design principles",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Security and privacy engineering principles directly govern secure architecture."
+    },
+    {
+      "mapping_id": "iso27001-0149",
+      "source_control_id": "A.8.27",
+      "source_control_title": "Secure system architecture and design principles",
+      "target_sp800_53_id": "pl-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Security and privacy architectures align enterprise design."
+    },
+    {
+      "mapping_id": "iso27001-0150",
+      "source_control_id": "A.8.28",
+      "source_control_title": "Secure coding standards and static code review",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Developer testing and evaluation include SAST and code review."
+    },
+    {
+      "mapping_id": "iso27001-0151",
+      "source_control_id": "A.8.28",
+      "source_control_title": "Secure coding standards and static code review",
+      "target_sp800_53_id": "sa-15",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Development standards require secure coding practices."
+    },
+    {
+      "mapping_id": "iso27001-0152",
+      "source_control_id": "A.8.29",
+      "source_control_title": "Security testing prior to production release",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Developer testing and evaluation mandate pre-release security testing."
+    },
+    {
+      "mapping_id": "iso27001-0153",
+      "source_control_id": "A.8.29",
+      "source_control_title": "Security testing prior to production release",
+      "target_sp800_53_id": "ca-8",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Penetration testing validates security posture of high-risk releases."
+    },
+    {
+      "mapping_id": "iso27001-0154",
+      "source_control_id": "A.8.30",
+      "source_control_title": "Oversight of outsourced software development",
+      "target_sp800_53_id": "sa-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Acquisition process sets security terms for outsourced developers."
+    },
+    {
+      "mapping_id": "iso27001-0155",
+      "source_control_id": "A.8.30",
+      "source_control_title": "Oversight of outsourced software development",
+      "target_sp800_53_id": "sa-15",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Development process standards apply to external development teams."
+    },
+    {
+      "mapping_id": "iso27001-0156",
+      "source_control_id": "A.8.31",
+      "source_control_title": "Isolation of dev, test, and production environments",
+      "target_sp800_53_id": "cm-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Impact analyses evaluate changes before promoting to production."
+    },
+    {
+      "mapping_id": "iso27001-0157",
+      "source_control_id": "A.8.31",
+      "source_control_title": "Isolation of dev, test, and production environments",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Testing in isolated non-production environments prevents prod exposure."
+    },
+    {
+      "mapping_id": "iso27001-0158",
+      "source_control_id": "A.8.31",
+      "source_control_title": "Isolation of dev, test, and production environments",
+      "target_sp800_53_id": "sc-7",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Boundary protection enforces network isolation between environments."
+    },
+    {
+      "mapping_id": "iso27001-0159",
+      "source_control_id": "A.8.32",
+      "source_control_title": "Formal change management and approval workflow",
+      "target_sp800_53_id": "cm-3",
+      "target_granularity": "control",
+      "relationship": "equivalent-to",
+      "confidence": "high",
+      "rationale": "Configuration change control directly implements formal change management."
+    },
+    {
+      "mapping_id": "iso27001-0160",
+      "source_control_id": "A.8.32",
+      "source_control_title": "Formal change management and approval workflow",
+      "target_sp800_53_id": "cm-4",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "high",
+      "rationale": "Impact analyses assess security effects prior to change approval."
+    },
+    {
+      "mapping_id": "iso27001-0161",
+      "source_control_id": "A.8.33",
+      "source_control_title": "Protection and sanitization of test datasets",
+      "target_sp800_53_id": "sa-11",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Developer testing requires controlled, non-sensitive test data."
+    },
+    {
+      "mapping_id": "iso27001-0162",
+      "source_control_id": "A.8.33",
+      "source_control_title": "Protection and sanitization of test datasets",
+      "target_sp800_53_id": "si-19",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "De-identification sanitizes production data before test use."
+    },
+    {
+      "mapping_id": "iso27001-0163",
+      "source_control_id": "A.8.34",
+      "source_control_title": "Minimizing operational disruption during system audits",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Control assessments require scoping and coordinating audit activities safely."
+    },
+    {
+      "mapping_id": "iso27001-0164",
+      "source_control_id": "A.8.34",
+      "source_control_title": "Minimizing operational disruption during system audits",
+      "target_sp800_53_id": "cm-3",
+      "target_granularity": "control",
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Change control governs read-only or scheduled audit access to production."
+    }
+  ]
+}

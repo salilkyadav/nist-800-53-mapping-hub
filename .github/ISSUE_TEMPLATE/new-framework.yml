@@ -1,0 +1,35 @@
+name: New Framework Crosswalk
+description: Request or propose a new external framework crosswalk to NIST SP 800-53 Rev 5.
+title: "[Framework]: "
+labels: ["enhancement", "new-framework"]
+body:
+  - type: input
+    id: framework_name
+    attributes:
+      label: Framework Name and Version
+      placeholder: "e.g., CIS Controls v8.1"
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Authoritative Primary Source URL
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Source Availability
+      options:
+        - Official machine-readable mapping exists (JSON/CSV/XLSX/OSCAL)
+        - Official mapping is PDF-only or unavailable (requires curated crosswalk)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: License, Copyright & Scope Notes
+      description: Confirm licensing compatibility and whether verbatim control text is permitted or must be paraphrased.
+    validations:
+      required: true

@@ -1,0 +1,4621 @@
+{
+  "metadata": {
+    "title": "NIST Special Publication 800-53 Revision 4: Security and Privacy Controls for Federal Information Systems and Organizations",
+    "version": "2015-01-22",
+    "source_url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev4/json/NIST_SP-800-53_rev4_catalog-min.json",
+    "retrieved_date": "2026-12-30",
+    "license": "Public Domain (U.S. Government / NIST)"
+  },
+  "controls": [
+    {
+      "id": "ac-1",
+      "title": "Access Control Policy and Procedures",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2",
+      "title": "Account Management",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.1",
+      "title": "Automated System Account Management",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.2",
+      "title": "Removal of Temporary / Emergency Accounts",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.3",
+      "title": "Disable Inactive Accounts",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.4",
+      "title": "Automated Audit Actions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.5",
+      "title": "Inactivity Logout",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.6",
+      "title": "Dynamic Privilege Management",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.7",
+      "title": "Role-based Schemes",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.8",
+      "title": "Dynamic Account Creation",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.9",
+      "title": "Restrictions On Use of Shared / Group Accounts",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.10",
+      "title": "Shared / Group Account Credential Termination",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.11",
+      "title": "Usage Conditions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.12",
+      "title": "Account Monitoring / Atypical Usage",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-2.13",
+      "title": "Disable Accounts for High-risk Individuals",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3",
+      "title": "Access Enforcement",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.1",
+      "title": "Restricted Access to Privileged Functions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.2",
+      "title": "Dual Authorization",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.3",
+      "title": "Mandatory Access Control",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.4",
+      "title": "Discretionary Access Control",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.5",
+      "title": "Security-relevant Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.6",
+      "title": "Protection of User and System Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.7",
+      "title": "Role-based Access Control",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.8",
+      "title": "Revocation of Access Authorizations",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.9",
+      "title": "Controlled Release",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-3.10",
+      "title": "Audited Override of Access Control Mechanisms",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4",
+      "title": "Information Flow Enforcement",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.1",
+      "title": "Object Security Attributes",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.2",
+      "title": "Processing Domains",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.3",
+      "title": "Dynamic Information Flow Control",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.4",
+      "title": "Content Check Encrypted Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.5",
+      "title": "Embedded Data Types",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.6",
+      "title": "Metadata",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.7",
+      "title": "One-way Flow Mechanisms",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.8",
+      "title": "Security Policy Filters",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.9",
+      "title": "Human Reviews",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.10",
+      "title": "Enable / Disable Security Policy Filters",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.11",
+      "title": "Configuration of Security Policy Filters",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.12",
+      "title": "Data Type Identifiers",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.13",
+      "title": "Decomposition into Policy-relevant Subcomponents",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.14",
+      "title": "Security Policy Filter Constraints",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.15",
+      "title": "Detection of Unsanctioned Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.16",
+      "title": "Information Transfers On Interconnected Systems",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.17",
+      "title": "Domain Authentication",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.18",
+      "title": "Security Attribute Binding",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.19",
+      "title": "Validation of Metadata",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.20",
+      "title": "Approved Solutions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.21",
+      "title": "Physical / Logical Separation of Information Flows",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-4.22",
+      "title": "Access Only",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-5",
+      "title": "Separation of Duties",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6",
+      "title": "Least Privilege",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.1",
+      "title": "Authorize Access to Security Functions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.2",
+      "title": "Non-privileged Access for Nonsecurity Functions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.3",
+      "title": "Network Access to Privileged Commands",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.4",
+      "title": "Separate Processing Domains",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.5",
+      "title": "Privileged Accounts",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.6",
+      "title": "Privileged Access by Non-organizational Users",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.7",
+      "title": "Review of User Privileges",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.8",
+      "title": "Privilege Levels for Code Execution",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.9",
+      "title": "Auditing Use of Privileged Functions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-6.10",
+      "title": "Prohibit Non-privileged Users from Executing Privileged Functions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-7",
+      "title": "Unsuccessful Logon Attempts",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-7.1",
+      "title": "Automatic Account Lock",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-7.2",
+      "title": "Purge / Wipe Mobile Device",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-8",
+      "title": "System Use Notification",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-9",
+      "title": "Previous Logon (access) Notification",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-9.1",
+      "title": "Unsuccessful Logons",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-9.2",
+      "title": "Successful / Unsuccessful Logons",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-9.3",
+      "title": "Notification of Account Changes",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-9.4",
+      "title": "Additional Logon Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-10",
+      "title": "Concurrent Session Control",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-11",
+      "title": "Session Lock",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-11.1",
+      "title": "Pattern-hiding Displays",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-12",
+      "title": "Session Termination",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-12.1",
+      "title": "User-initiated Logouts / Message Displays",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-13",
+      "title": "Supervision and Review - Access Control",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-14",
+      "title": "Permitted Actions Without Identification or Authentication",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-14.1",
+      "title": "Necessary Uses",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-15",
+      "title": "Automated Marking",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16",
+      "title": "Security Attributes",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.1",
+      "title": "Dynamic Attribute Association",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.2",
+      "title": "Attribute Value Changes by Authorized Individuals",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.3",
+      "title": "Maintenance of Attribute Associations by Information System",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.4",
+      "title": "Association of Attributes by Authorized Individuals",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.5",
+      "title": "Attribute Displays for Output Devices",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.6",
+      "title": "Maintenance of Attribute Association by Organization",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.7",
+      "title": "Consistent Attribute Interpretation",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.8",
+      "title": "Association Techniques / Technologies",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.9",
+      "title": "Attribute Reassignment",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-16.10",
+      "title": "Attribute Configuration by Authorized Individuals",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17",
+      "title": "Remote Access",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.1",
+      "title": "Automated Monitoring / Control",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.2",
+      "title": "Protection of Confidentiality / Integrity Using Encryption",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.3",
+      "title": "Managed Access Control Points",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.4",
+      "title": "Privileged Commands / Access",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.5",
+      "title": "Monitoring for Unauthorized Connections",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.6",
+      "title": "Protection of Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.7",
+      "title": "Additional Protection for Security Function Access",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.8",
+      "title": "Disable Nonsecure Network Protocols",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-17.9",
+      "title": "Disconnect / Disable Access",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-18",
+      "title": "Wireless Access",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-18.1",
+      "title": "Authentication and Encryption",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-18.2",
+      "title": "Monitoring Unauthorized Connections",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-18.3",
+      "title": "Disable Wireless Networking",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-18.4",
+      "title": "Restrict Configurations by Users",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-18.5",
+      "title": "Antennas / Transmission Power Levels",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-19",
+      "title": "Access Control for Mobile Devices",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-19.1",
+      "title": "Use of Writable / Portable Storage Devices",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-19.2",
+      "title": "Use of Personally Owned Portable Storage Devices",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-19.3",
+      "title": "Use of Portable Storage Devices with No Identifiable Owner",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-19.4",
+      "title": "Restrictions for Classified Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-19.5",
+      "title": "Full Device / Container-based Encryption",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-20",
+      "title": "Use of External Information Systems",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-20.1",
+      "title": "Limits On Authorized Use",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-20.2",
+      "title": "Portable Storage Devices",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-20.3",
+      "title": "Non-organizationally Owned Systems / Components / Devices",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-20.4",
+      "title": "Network Accessible Storage Devices",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-21",
+      "title": "Information Sharing",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-21.1",
+      "title": "Automated Decision Support",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-21.2",
+      "title": "Information Search and Retrieval",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-22",
+      "title": "Publicly Accessible Content",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-23",
+      "title": "Data Mining Protection",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-24",
+      "title": "Access Control Decisions",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-24.1",
+      "title": "Transmit Access Authorization Information",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-24.2",
+      "title": "No User or Process Identity",
+      "family_id": "ac"
+    },
+    {
+      "id": "ac-25",
+      "title": "Reference Monitor",
+      "family_id": "ac"
+    },
+    {
+      "id": "at-1",
+      "title": "Security Awareness and Training Policy and Procedures",
+      "family_id": "at"
+    },
+    {
+      "id": "at-2",
+      "title": "Security Awareness Training",
+      "family_id": "at"
+    },
+    {
+      "id": "at-2.1",
+      "title": "Practical Exercises",
+      "family_id": "at"
+    },
+    {
+      "id": "at-2.2",
+      "title": "Insider Threat",
+      "family_id": "at"
+    },
+    {
+      "id": "at-3",
+      "title": "Role-based Security Training",
+      "family_id": "at"
+    },
+    {
+      "id": "at-3.1",
+      "title": "Environmental Controls",
+      "family_id": "at"
+    },
+    {
+      "id": "at-3.2",
+      "title": "Physical Security Controls",
+      "family_id": "at"
+    },
+    {
+      "id": "at-3.3",
+      "title": "Practical Exercises",
+      "family_id": "at"
+    },
+    {
+      "id": "at-3.4",
+      "title": "Suspicious Communications and Anomalous System Behavior",
+      "family_id": "at"
+    },
+    {
+      "id": "at-4",
+      "title": "Security Training Records",
+      "family_id": "at"
+    },
+    {
+      "id": "at-5",
+      "title": "Contacts with Security Groups and Associations",
+      "family_id": "at"
+    },
+    {
+      "id": "au-1",
+      "title": "Audit and Accountability Policy and Procedures",
+      "family_id": "au"
+    },
+    {
+      "id": "au-2",
+      "title": "Audit Events",
+      "family_id": "au"
+    },
+    {
+      "id": "au-2.1",
+      "title": "Compilation of Audit Records from Multiple Sources",
+      "family_id": "au"
+    },
+    {
+      "id": "au-2.2",
+      "title": "Selection of Audit Events by Component",
+      "family_id": "au"
+    },
+    {
+      "id": "au-2.3",
+      "title": "Reviews and Updates",
+      "family_id": "au"
+    },
+    {
+      "id": "au-2.4",
+      "title": "Privileged Functions",
+      "family_id": "au"
+    },
+    {
+      "id": "au-3",
+      "title": "Content of Audit Records",
+      "family_id": "au"
+    },
+    {
+      "id": "au-3.1",
+      "title": "Additional Audit Information",
+      "family_id": "au"
+    },
+    {
+      "id": "au-3.2",
+      "title": "Centralized Management of Planned Audit Record Content",
+      "family_id": "au"
+    },
+    {
+      "id": "au-4",
+      "title": "Audit Storage Capacity",
+      "family_id": "au"
+    },
+    {
+      "id": "au-4.1",
+      "title": "Transfer to Alternate Storage",
+      "family_id": "au"
+    },
+    {
+      "id": "au-5",
+      "title": "Response to Audit Processing Failures",
+      "family_id": "au"
+    },
+    {
+      "id": "au-5.1",
+      "title": "Audit Storage Capacity",
+      "family_id": "au"
+    },
+    {
+      "id": "au-5.2",
+      "title": "Real-time Alerts",
+      "family_id": "au"
+    },
+    {
+      "id": "au-5.3",
+      "title": "Configurable Traffic Volume Thresholds",
+      "family_id": "au"
+    },
+    {
+      "id": "au-5.4",
+      "title": "Shutdown On Failure",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6",
+      "title": "Audit Review, Analysis, and Reporting",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.1",
+      "title": "Process Integration",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.2",
+      "title": "Automated Security Alerts",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.3",
+      "title": "Correlate Audit Repositories",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.4",
+      "title": "Central Review and Analysis",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.5",
+      "title": "Integration / Scanning and Monitoring Capabilities",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.6",
+      "title": "Correlation with Physical Monitoring",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.7",
+      "title": "Permitted Actions",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.8",
+      "title": "Full Text Analysis of Privileged Commands",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.9",
+      "title": "Correlation with Information from Nontechnical Sources",
+      "family_id": "au"
+    },
+    {
+      "id": "au-6.10",
+      "title": "Audit Level Adjustment",
+      "family_id": "au"
+    },
+    {
+      "id": "au-7",
+      "title": "Audit Reduction and Report Generation",
+      "family_id": "au"
+    },
+    {
+      "id": "au-7.1",
+      "title": "Automatic Processing",
+      "family_id": "au"
+    },
+    {
+      "id": "au-7.2",
+      "title": "Automatic Sort and Search",
+      "family_id": "au"
+    },
+    {
+      "id": "au-8",
+      "title": "Time Stamps",
+      "family_id": "au"
+    },
+    {
+      "id": "au-8.1",
+      "title": "Synchronization with Authoritative Time Source",
+      "family_id": "au"
+    },
+    {
+      "id": "au-8.2",
+      "title": "Secondary Authoritative Time Source",
+      "family_id": "au"
+    },
+    {
+      "id": "au-9",
+      "title": "Protection of Audit Information",
+      "family_id": "au"
+    },
+    {
+      "id": "au-9.1",
+      "title": "Hardware Write-once Media",
+      "family_id": "au"
+    },
+    {
+      "id": "au-9.2",
+      "title": "Audit Backup On Separate Physical Systems / Components",
+      "family_id": "au"
+    },
+    {
+      "id": "au-9.3",
+      "title": "Cryptographic Protection",
+      "family_id": "au"
+    },
+    {
+      "id": "au-9.4",
+      "title": "Access by Subset of Privileged Users",
+      "family_id": "au"
+    },
+    {
+      "id": "au-9.5",
+      "title": "Dual Authorization",
+      "family_id": "au"
+    },
+    {
+      "id": "au-9.6",
+      "title": "Read Only Access",
+      "family_id": "au"
+    },
+    {
+      "id": "au-10",
+      "title": "Non-repudiation",
+      "family_id": "au"
+    },
+    {
+      "id": "au-10.1",
+      "title": "Association of Identities",
+      "family_id": "au"
+    },
+    {
+      "id": "au-10.2",
+      "title": "Validate Binding of Information Producer Identity",
+      "family_id": "au"
+    },
+    {
+      "id": "au-10.3",
+      "title": "Chain of Custody",
+      "family_id": "au"
+    },
+    {
+      "id": "au-10.4",
+      "title": "Validate Binding of Information Reviewer Identity",
+      "family_id": "au"
+    },
+    {
+      "id": "au-10.5",
+      "title": "Digital Signatures",
+      "family_id": "au"
+    },
+    {
+      "id": "au-11",
+      "title": "Audit Record Retention",
+      "family_id": "au"
+    },
+    {
+      "id": "au-11.1",
+      "title": "Long-term Retrieval Capability",
+      "family_id": "au"
+    },
+    {
+      "id": "au-12",
+      "title": "Audit Generation",
+      "family_id": "au"
+    },
+    {
+      "id": "au-12.1",
+      "title": "System-wide / Time-correlated Audit Trail",
+      "family_id": "au"
+    },
+    {
+      "id": "au-12.2",
+      "title": "Standardized Formats",
+      "family_id": "au"
+    },
+    {
+      "id": "au-12.3",
+      "title": "Changes by Authorized Individuals",
+      "family_id": "au"
+    },
+    {
+      "id": "au-13",
+      "title": "Monitoring for Information Disclosure",
+      "family_id": "au"
+    },
+    {
+      "id": "au-13.1",
+      "title": "Use of Automated Tools",
+      "family_id": "au"
+    },
+    {
+      "id": "au-13.2",
+      "title": "Review of Monitored Sites",
+      "family_id": "au"
+    },
+    {
+      "id": "au-14",
+      "title": "Session Audit",
+      "family_id": "au"
+    },
+    {
+      "id": "au-14.1",
+      "title": "System Start-up",
+      "family_id": "au"
+    },
+    {
+      "id": "au-14.2",
+      "title": "Capture/record and Log Content",
+      "family_id": "au"
+    },
+    {
+      "id": "au-14.3",
+      "title": "Remote Viewing / Listening",
+      "family_id": "au"
+    },
+    {
+      "id": "au-15",
+      "title": "Alternate Audit Capability",
+      "family_id": "au"
+    },
+    {
+      "id": "au-16",
+      "title": "Cross-organizational Auditing",
+      "family_id": "au"
+    },
+    {
+      "id": "au-16.1",
+      "title": "Identity Preservation",
+      "family_id": "au"
+    },
+    {
+      "id": "au-16.2",
+      "title": "Sharing of Audit Information",
+      "family_id": "au"
+    },
+    {
+      "id": "ca-1",
+      "title": "Security Assessment and Authorization Policy and Procedures",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-2",
+      "title": "Security Assessments",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-2.1",
+      "title": "Independent Assessors",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-2.2",
+      "title": "Specialized Assessments",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-2.3",
+      "title": "External Organizations",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-3",
+      "title": "System Interconnections",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-3.1",
+      "title": "Unclassified National Security System Connections",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-3.2",
+      "title": "Classified National Security System Connections",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-3.3",
+      "title": "Unclassified Non-national Security System Connections",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-3.4",
+      "title": "Connections to Public Networks",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-3.5",
+      "title": "Restrictions On External System Connections",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-4",
+      "title": "Security Certification",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-5",
+      "title": "Plan of Action and Milestones",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-5.1",
+      "title": "Automation Support for Accuracy / Currency",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-6",
+      "title": "Security Authorization",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-7",
+      "title": "Continuous Monitoring",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-7.1",
+      "title": "Independent Assessment",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-7.2",
+      "title": "Types of Assessments",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-7.3",
+      "title": "Trend Analyses",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-8",
+      "title": "Penetration Testing",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-8.1",
+      "title": "Independent Penetration Agent or Team",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-8.2",
+      "title": "Red Team Exercises",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-9",
+      "title": "Internal System Connections",
+      "family_id": "ca"
+    },
+    {
+      "id": "ca-9.1",
+      "title": "Security Compliance Checks",
+      "family_id": "ca"
+    },
+    {
+      "id": "cm-1",
+      "title": "Configuration Management Policy and Procedures",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2",
+      "title": "Baseline Configuration",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2.1",
+      "title": "Reviews and Updates",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2.2",
+      "title": "Automation Support for Accuracy / Currency",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2.3",
+      "title": "Retention of Previous Configurations",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2.4",
+      "title": "Unauthorized Software",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2.5",
+      "title": "Authorized Software",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2.6",
+      "title": "Development and Test Environments",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-2.7",
+      "title": "Configure Systems, Components, or Devices for High-risk Areas",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-3",
+      "title": "Configuration Change Control",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-3.1",
+      "title": "Automated Document / Notification / Prohibition of Changes",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-3.2",
+      "title": "Test / Validate / Document Changes",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-3.3",
+      "title": "Automated Change Implementation",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-3.4",
+      "title": "Security Representative",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-3.5",
+      "title": "Automated Security Response",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-3.6",
+      "title": "Cryptography Management",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-4",
+      "title": "Security Impact Analysis",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-4.1",
+      "title": "Separate Test Environments",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-4.2",
+      "title": "Verification of Security Functions",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5",
+      "title": "Access Restrictions for Change",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5.1",
+      "title": "Automated Access Enforcement / Auditing",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5.2",
+      "title": "Review System Changes",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5.3",
+      "title": "Signed Components",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5.4",
+      "title": "Dual Authorization",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5.5",
+      "title": "Limit Production / Operational Privileges",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5.6",
+      "title": "Limit Library Privileges",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-5.7",
+      "title": "Automatic Implementation of Security Safeguards",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-6",
+      "title": "Configuration Settings",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-6.1",
+      "title": "Automated Central Management / Application / Verification",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-6.2",
+      "title": "Respond to Unauthorized Changes",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-6.3",
+      "title": "Unauthorized Change Detection",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-6.4",
+      "title": "Conformance Demonstration",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-7",
+      "title": "Least Functionality",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-7.1",
+      "title": "Periodic Review",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-7.2",
+      "title": "Prevent Program Execution",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-7.3",
+      "title": "Registration Compliance",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-7.4",
+      "title": "Unauthorized Software / Blacklisting",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-7.5",
+      "title": "Authorized Software / Whitelisting",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8",
+      "title": "Information System Component Inventory",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.1",
+      "title": "Updates During Installations / Removals",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.2",
+      "title": "Automated Maintenance",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.3",
+      "title": "Automated Unauthorized Component Detection",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.4",
+      "title": "Accountability Information",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.5",
+      "title": "No Duplicate Accounting of Components",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.6",
+      "title": "Assessed Configurations / Approved Deviations",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.7",
+      "title": "Centralized Repository",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.8",
+      "title": "Automated Location Tracking",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-8.9",
+      "title": "Assignment of Components to Systems",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-9",
+      "title": "Configuration Management Plan",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-9.1",
+      "title": "Assignment of Responsibility",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-10",
+      "title": "Software Usage Restrictions",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-10.1",
+      "title": "Open Source Software",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-11",
+      "title": "User-installed Software",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-11.1",
+      "title": "Alerts for Unauthorized Installations",
+      "family_id": "cm"
+    },
+    {
+      "id": "cm-11.2",
+      "title": "Prohibit Installation Without Privileged Status",
+      "family_id": "cm"
+    },
+    {
+      "id": "cp-1",
+      "title": "Contingency Planning Policy and Procedures",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2",
+      "title": "Contingency Plan",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.1",
+      "title": "Coordinate with Related Plans",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.2",
+      "title": "Capacity Planning",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.3",
+      "title": "Resume Essential Missions / Business Functions",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.4",
+      "title": "Resume All Missions / Business Functions",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.5",
+      "title": "Continue Essential Missions / Business Functions",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.6",
+      "title": "Alternate Processing / Storage Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.7",
+      "title": "Coordinate with External Service Providers",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-2.8",
+      "title": "Identify Critical Assets",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-3",
+      "title": "Contingency Training",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-3.1",
+      "title": "Simulated Events",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-3.2",
+      "title": "Automated Training Environments",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-4",
+      "title": "Contingency Plan Testing",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-4.1",
+      "title": "Coordinate with Related Plans",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-4.2",
+      "title": "Alternate Processing Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-4.3",
+      "title": "Automated Testing",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-4.4",
+      "title": "Full Recovery / Reconstitution",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-5",
+      "title": "Contingency Plan Update",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-6",
+      "title": "Alternate Storage Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-6.1",
+      "title": "Separation from Primary Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-6.2",
+      "title": "Recovery Time / Point Objectives",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-6.3",
+      "title": "Accessibility",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-7",
+      "title": "Alternate Processing Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-7.1",
+      "title": "Separation from Primary Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-7.2",
+      "title": "Accessibility",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-7.3",
+      "title": "Priority of Service",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-7.4",
+      "title": "Preparation for Use",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-7.5",
+      "title": "Equivalent Information Security Safeguards",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-7.6",
+      "title": "Inability to Return to Primary Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-8",
+      "title": "Telecommunications Services",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-8.1",
+      "title": "Priority of Service Provisions",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-8.2",
+      "title": "Single Points of Failure",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-8.3",
+      "title": "Separation of Primary / Alternate Providers",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-8.4",
+      "title": "Provider Contingency Plan",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-8.5",
+      "title": "Alternate Telecommunication Service Testing",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9",
+      "title": "Information System Backup",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9.1",
+      "title": "Testing for Reliability / Integrity",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9.2",
+      "title": "Test Restoration Using Sampling",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9.3",
+      "title": "Separate Storage for Critical Information",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9.4",
+      "title": "Protection from Unauthorized Modification",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9.5",
+      "title": "Transfer to Alternate Storage Site",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9.6",
+      "title": "Redundant Secondary System",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-9.7",
+      "title": "Dual Authorization",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-10",
+      "title": "Information System Recovery and Reconstitution",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-10.1",
+      "title": "Contingency Plan Testing",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-10.2",
+      "title": "Transaction Recovery",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-10.3",
+      "title": "Compensating Security Controls",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-10.4",
+      "title": "Restore Within Time Period",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-10.5",
+      "title": "Failover Capability",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-10.6",
+      "title": "Component Protection",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-11",
+      "title": "Alternate Communications Protocols",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-12",
+      "title": "Safe Mode",
+      "family_id": "cp"
+    },
+    {
+      "id": "cp-13",
+      "title": "Alternative Security Mechanisms",
+      "family_id": "cp"
+    },
+    {
+      "id": "ia-1",
+      "title": "Identification and Authentication Policy and Procedures",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2",
+      "title": "Identification and Authentication (organizational Users)",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.1",
+      "title": "Network Access to Privileged Accounts",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.2",
+      "title": "Network Access to Non-privileged Accounts",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.3",
+      "title": "Local Access to Privileged Accounts",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.4",
+      "title": "Local Access to Non-privileged Accounts",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.5",
+      "title": "Group Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.6",
+      "title": "Network Access to Privileged Accounts - Separate Device",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.7",
+      "title": "Network Access to Non-privileged Accounts - Separate Device",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.8",
+      "title": "Network Access to Privileged Accounts - Replay Resistant",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.9",
+      "title": "Network Access to Non-privileged Accounts - Replay Resistant",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.10",
+      "title": "Single Sign-on",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.11",
+      "title": "Remote Access - Separate Device",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.12",
+      "title": "Acceptance of PIV Credentials",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-2.13",
+      "title": "Out-of-band Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-3",
+      "title": "Device Identification and Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-3.1",
+      "title": "Cryptographic Bidirectional Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-3.2",
+      "title": "Cryptographic Bidirectional Network Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-3.3",
+      "title": "Dynamic Address Allocation",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-3.4",
+      "title": "Device Attestation",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4",
+      "title": "Identifier Management",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4.1",
+      "title": "Prohibit Account Identifiers as Public Identifiers",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4.2",
+      "title": "Supervisor Authorization",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4.3",
+      "title": "Multiple Forms of Certification",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4.4",
+      "title": "Identify User Status",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4.5",
+      "title": "Dynamic Management",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4.6",
+      "title": "Cross-organization Management",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-4.7",
+      "title": "In-person Registration",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5",
+      "title": "Authenticator Management",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.1",
+      "title": "Password-based Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.2",
+      "title": "Pki-based Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.3",
+      "title": "In-person or Trusted Third-party Registration",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.4",
+      "title": "Automated Support for Password Strength Determination",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.5",
+      "title": "Change Authenticators Prior to Delivery",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.6",
+      "title": "Protection of Authenticators",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.7",
+      "title": "No Embedded Unencrypted Static Authenticators",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.8",
+      "title": "Multiple Information System Accounts",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.9",
+      "title": "Cross-organization Credential Management",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.10",
+      "title": "Dynamic Credential Association",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.11",
+      "title": "Hardware Token-based Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.12",
+      "title": "Biometric-based Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.13",
+      "title": "Expiration of Cached Authenticators",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.14",
+      "title": "Managing Content of PKI Trust Stores",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-5.15",
+      "title": "Ficam-approved Products and Services",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-6",
+      "title": "Authenticator Feedback",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-7",
+      "title": "Cryptographic Module Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-8",
+      "title": "Identification and Authentication (non-organizational Users)",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-8.1",
+      "title": "Acceptance of PIV Credentials from Other Agencies",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-8.2",
+      "title": "Acceptance of Third-party Credentials",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-8.3",
+      "title": "Use of Ficam-approved Products",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-8.4",
+      "title": "Use of Ficam-issued Profiles",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-8.5",
+      "title": "Acceptance of PIV-I Credentials",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-9",
+      "title": "Service Identification and Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-9.1",
+      "title": "Information Exchange",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-9.2",
+      "title": "Transmission of Decisions",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-10",
+      "title": "Adaptive Identification and Authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ia-11",
+      "title": "Re-authentication",
+      "family_id": "ia"
+    },
+    {
+      "id": "ir-1",
+      "title": "Incident Response Policy and Procedures",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-2",
+      "title": "Incident Response Training",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-2.1",
+      "title": "Simulated Events",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-2.2",
+      "title": "Automated Training Environments",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-3",
+      "title": "Incident Response Testing",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-3.1",
+      "title": "Automated Testing",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-3.2",
+      "title": "Coordination with Related Plans",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4",
+      "title": "Incident Handling",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.1",
+      "title": "Automated Incident Handling Processes",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.2",
+      "title": "Dynamic Reconfiguration",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.3",
+      "title": "Continuity of Operations",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.4",
+      "title": "Information Correlation",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.5",
+      "title": "Automatic Disabling of Information System",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.6",
+      "title": "Insider Threats - Specific Capabilities",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.7",
+      "title": "Insider Threats - Intra-organization Coordination",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.8",
+      "title": "Correlation with External Organizations",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.9",
+      "title": "Dynamic Response Capability",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-4.10",
+      "title": "Supply Chain Coordination",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-5",
+      "title": "Incident Monitoring",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-5.1",
+      "title": "Automated Tracking / Data Collection / Analysis",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-6",
+      "title": "Incident Reporting",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-6.1",
+      "title": "Automated Reporting",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-6.2",
+      "title": "Vulnerabilities Related to Incidents",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-6.3",
+      "title": "Coordination with Supply Chain",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-7",
+      "title": "Incident Response Assistance",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-7.1",
+      "title": "Automation Support for Availability of Information / Support",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-7.2",
+      "title": "Coordination with External Providers",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-8",
+      "title": "Incident Response Plan",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-9",
+      "title": "Information Spillage Response",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-9.1",
+      "title": "Responsible Personnel",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-9.2",
+      "title": "Training",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-9.3",
+      "title": "Post-spill Operations",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-9.4",
+      "title": "Exposure to Unauthorized Personnel",
+      "family_id": "ir"
+    },
+    {
+      "id": "ir-10",
+      "title": "Integrated Information Security Analysis Team",
+      "family_id": "ir"
+    },
+    {
+      "id": "ma-1",
+      "title": "System Maintenance Policy and Procedures",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-2",
+      "title": "Controlled Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-2.1",
+      "title": "Record Content",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-2.2",
+      "title": "Automated Maintenance Activities",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-3",
+      "title": "Maintenance Tools",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-3.1",
+      "title": "Inspect Tools",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-3.2",
+      "title": "Inspect Media",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-3.3",
+      "title": "Prevent Unauthorized Removal",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-3.4",
+      "title": "Restricted Tool Use",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4",
+      "title": "Nonlocal Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4.1",
+      "title": "Auditing and Review",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4.2",
+      "title": "Document Nonlocal Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4.3",
+      "title": "Comparable Security / Sanitization",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4.4",
+      "title": "Authentication / Separation of Maintenance Sessions",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4.5",
+      "title": "Approvals and Notifications",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4.6",
+      "title": "Cryptographic Protection",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-4.7",
+      "title": "Remote Disconnect Verification",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-5",
+      "title": "Maintenance Personnel",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-5.1",
+      "title": "Individuals Without Appropriate Access",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-5.2",
+      "title": "Security Clearances for Classified Systems",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-5.3",
+      "title": "Citizenship Requirements for Classified Systems",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-5.4",
+      "title": "Foreign Nationals",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-5.5",
+      "title": "Nonsystem-related Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-6",
+      "title": "Timely Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-6.1",
+      "title": "Preventive Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-6.2",
+      "title": "Predictive Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "ma-6.3",
+      "title": "Automated Support for Predictive Maintenance",
+      "family_id": "ma"
+    },
+    {
+      "id": "mp-1",
+      "title": "Media Protection Policy and Procedures",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-2",
+      "title": "Media Access",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-2.1",
+      "title": "Automated Restricted Access",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-2.2",
+      "title": "Cryptographic Protection",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-3",
+      "title": "Media Marking",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-4",
+      "title": "Media Storage",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-4.1",
+      "title": "Cryptographic Protection",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-4.2",
+      "title": "Automated Restricted Access",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-5",
+      "title": "Media Transport",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-5.1",
+      "title": "Protection Outside of Controlled Areas",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-5.2",
+      "title": "Documentation of Activities",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-5.3",
+      "title": "Custodians",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-5.4",
+      "title": "Cryptographic Protection",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6",
+      "title": "Media Sanitization",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.1",
+      "title": "Review / Approve / Track / Document / Verify",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.2",
+      "title": "Equipment Testing",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.3",
+      "title": "Nondestructive Techniques",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.4",
+      "title": "Controlled Unclassified Information",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.5",
+      "title": "Classified Information",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.6",
+      "title": "Media Destruction",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.7",
+      "title": "Dual Authorization",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-6.8",
+      "title": "Remote Purging / Wiping of Information",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-7",
+      "title": "Media Use",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-7.1",
+      "title": "Prohibit Use Without Owner",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-7.2",
+      "title": "Prohibit Use of Sanitization-resistant Media",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-8",
+      "title": "Media Downgrading",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-8.1",
+      "title": "Documentation of Process",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-8.2",
+      "title": "Equipment Testing",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-8.3",
+      "title": "Controlled Unclassified Information",
+      "family_id": "mp"
+    },
+    {
+      "id": "mp-8.4",
+      "title": "Classified Information",
+      "family_id": "mp"
+    },
+    {
+      "id": "pe-1",
+      "title": "Physical and Environmental Protection Policy and Procedures",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-2",
+      "title": "Physical Access Authorizations",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-2.1",
+      "title": "Access by Position / Role",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-2.2",
+      "title": "Two Forms of Identification",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-2.3",
+      "title": "Restrict Unescorted Access",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-3",
+      "title": "Physical Access Control",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-3.1",
+      "title": "Information System Access",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-3.2",
+      "title": "Facility / Information System Boundaries",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-3.3",
+      "title": "Continuous Guards / Alarms / Monitoring",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-3.4",
+      "title": "Lockable Casings",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-3.5",
+      "title": "Tamper Protection",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-3.6",
+      "title": "Facility Penetration Testing",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-4",
+      "title": "Access Control for Transmission Medium",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-5",
+      "title": "Access Control for Output Devices",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-5.1",
+      "title": "Access to Output by Authorized Individuals",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-5.2",
+      "title": "Access to Output by Individual Identity",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-5.3",
+      "title": "Marking Output Devices",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-6",
+      "title": "Monitoring Physical Access",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-6.1",
+      "title": "Intrusion Alarms / Surveillance Equipment",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-6.2",
+      "title": "Automated Intrusion Recognition / Responses",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-6.3",
+      "title": "Video Surveillance",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-6.4",
+      "title": "Monitoring Physical Access to Information Systems",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-7",
+      "title": "Visitor Control",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-8",
+      "title": "Visitor Access Records",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-8.1",
+      "title": "Automated Records Maintenance / Review",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-8.2",
+      "title": "Physical Access Records",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-9",
+      "title": "Power Equipment and Cabling",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-9.1",
+      "title": "Redundant Cabling",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-9.2",
+      "title": "Automatic Voltage Controls",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-10",
+      "title": "Emergency Shutoff",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-10.1",
+      "title": "Accidental / Unauthorized Activation",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-11",
+      "title": "Emergency Power",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-11.1",
+      "title": "Long-term Alternate Power Supply - Minimal Operational Capability",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-11.2",
+      "title": "Long-term Alternate Power Supply - Self-contained",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-12",
+      "title": "Emergency Lighting",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-12.1",
+      "title": "Essential Missions / Business Functions",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-13",
+      "title": "Fire Protection",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-13.1",
+      "title": "Detection Devices / Systems",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-13.2",
+      "title": "Suppression Devices / Systems",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-13.3",
+      "title": "Automatic Fire Suppression",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-13.4",
+      "title": "Inspections",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-14",
+      "title": "Temperature and Humidity Controls",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-14.1",
+      "title": "Automatic Controls",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-14.2",
+      "title": "Monitoring with Alarms / Notifications",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-15",
+      "title": "Water Damage Protection",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-15.1",
+      "title": "Automation Support",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-16",
+      "title": "Delivery and Removal",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-17",
+      "title": "Alternate Work Site",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-18",
+      "title": "Location of Information System Components",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-18.1",
+      "title": "Facility Site",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-19",
+      "title": "Information Leakage",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-19.1",
+      "title": "National Emissions / Tempest Policies and Procedures",
+      "family_id": "pe"
+    },
+    {
+      "id": "pe-20",
+      "title": "Asset Monitoring and Tracking",
+      "family_id": "pe"
+    },
+    {
+      "id": "pl-1",
+      "title": "Security Planning Policy and Procedures",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-2",
+      "title": "System Security Plan",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-2.1",
+      "title": "Concept of Operations",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-2.2",
+      "title": "Functional Architecture",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-2.3",
+      "title": "Plan / Coordinate with Other Organizational Entities",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-3",
+      "title": "System Security Plan Update",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-4",
+      "title": "Rules of Behavior",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-4.1",
+      "title": "Social Media and Networking Restrictions",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-5",
+      "title": "Privacy Impact Assessment",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-6",
+      "title": "Security-related Activity Planning",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-7",
+      "title": "Security Concept of Operations",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-8",
+      "title": "Information Security Architecture",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-8.1",
+      "title": "Defense-in-depth",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-8.2",
+      "title": "Supplier Diversity",
+      "family_id": "pl"
+    },
+    {
+      "id": "pl-9",
+      "title": "Central Management",
+      "family_id": "pl"
+    },
+    {
+      "id": "ps-1",
+      "title": "Personnel Security Policy and Procedures",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-2",
+      "title": "Position Risk Designation",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-3",
+      "title": "Personnel Screening",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-3.1",
+      "title": "Classified Information",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-3.2",
+      "title": "Formal Indoctrination",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-3.3",
+      "title": "Information with Special Protection Measures",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-4",
+      "title": "Personnel Termination",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-4.1",
+      "title": "Post-employment Requirements",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-4.2",
+      "title": "Automated Notification",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-5",
+      "title": "Personnel Transfer",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-6",
+      "title": "Access Agreements",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-6.1",
+      "title": "Information Requiring Special Protection",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-6.2",
+      "title": "Classified Information Requiring Special Protection",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-6.3",
+      "title": "Post-employment Requirements",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-7",
+      "title": "Third-party Personnel Security",
+      "family_id": "ps"
+    },
+    {
+      "id": "ps-8",
+      "title": "Personnel Sanctions",
+      "family_id": "ps"
+    },
+    {
+      "id": "ra-1",
+      "title": "Risk Assessment Policy and Procedures",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-2",
+      "title": "Security Categorization",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-3",
+      "title": "Risk Assessment",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-4",
+      "title": "Risk Assessment Update",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5",
+      "title": "Vulnerability Scanning",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.1",
+      "title": "Update Tool Capability",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.2",
+      "title": "Update by Frequency / Prior to New Scan / When Identified",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.3",
+      "title": "Breadth / Depth of Coverage",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.4",
+      "title": "Discoverable Information",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.5",
+      "title": "Privileged Access",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.6",
+      "title": "Automated Trend Analyses",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.7",
+      "title": "Automated Detection and Notification of Unauthorized Components",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.8",
+      "title": "Review Historic Audit Logs",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.9",
+      "title": "Penetration Testing and Analyses",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-5.10",
+      "title": "Correlate Scanning Information",
+      "family_id": "ra"
+    },
+    {
+      "id": "ra-6",
+      "title": "Technical Surveillance Countermeasures Survey",
+      "family_id": "ra"
+    },
+    {
+      "id": "sa-1",
+      "title": "System and Services Acquisition Policy and Procedures",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-2",
+      "title": "Allocation of Resources",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-3",
+      "title": "System Development Life Cycle",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4",
+      "title": "Acquisition Process",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.1",
+      "title": "Functional Properties of Security Controls",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.2",
+      "title": "Design / Implementation Information for Security Controls",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.3",
+      "title": "Development Methods / Techniques / Practices",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.4",
+      "title": "Assignment of Components to Systems",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.5",
+      "title": "System / Component / Service Configurations",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.6",
+      "title": "Use of Information Assurance Products",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.7",
+      "title": "Niap-approved Protection Profiles",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.8",
+      "title": "Continuous Monitoring Plan",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.9",
+      "title": "Functions / Ports / Protocols / Services in Use",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-4.10",
+      "title": "Use of Approved PIV Products",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-5",
+      "title": "Information System Documentation",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-5.1",
+      "title": "Functional Properties of Security Controls",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-5.2",
+      "title": "Security-relevant External System Interfaces",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-5.3",
+      "title": "High-level Design",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-5.4",
+      "title": "Low-level Design",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-5.5",
+      "title": "Source Code",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-6",
+      "title": "Software Usage Restrictions",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-7",
+      "title": "User-installed Software",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-8",
+      "title": "Security Engineering Principles",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-9",
+      "title": "External Information System Services",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-9.1",
+      "title": "Risk Assessments / Organizational Approvals",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-9.2",
+      "title": "Identification of Functions / Ports / Protocols / Services",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-9.3",
+      "title": "Establish / Maintain Trust Relationship with Providers",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-9.4",
+      "title": "Consistent Interests of Consumers and Providers",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-9.5",
+      "title": "Processing, Storage, and Service Location",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-10",
+      "title": "Developer Configuration Management",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-10.1",
+      "title": "Software / Firmware Integrity Verification",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-10.2",
+      "title": "Alternative Configuration Management Processes",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-10.3",
+      "title": "Hardware Integrity Verification",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-10.4",
+      "title": "Trusted Generation",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-10.5",
+      "title": "Mapping Integrity for Version Control",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-10.6",
+      "title": "Trusted Distribution",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11",
+      "title": "Developer Security Testing and Evaluation",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.1",
+      "title": "Static Code Analysis",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.2",
+      "title": "Threat and Vulnerability Analyses",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.3",
+      "title": "Independent Verification of Assessment Plans / Evidence",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.4",
+      "title": "Manual Code Reviews",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.5",
+      "title": "Penetration Testing",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.6",
+      "title": "Attack Surface Reviews",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.7",
+      "title": "Verify Scope of Testing / Evaluation",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-11.8",
+      "title": "Dynamic Code Analysis",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12",
+      "title": "Supply Chain Protection",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.1",
+      "title": "Acquisition Strategies / Tools / Methods",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.2",
+      "title": "Supplier Reviews",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.3",
+      "title": "Trusted Shipping and Warehousing",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.4",
+      "title": "Diversity of Suppliers",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.5",
+      "title": "Limitation of Harm",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.6",
+      "title": "Minimizing Procurement Time",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.7",
+      "title": "Assessments Prior to Selection / Acceptance / Update",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.8",
+      "title": "Use of All-source Intelligence",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.9",
+      "title": "Operations Security",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.10",
+      "title": "Validate as Genuine and Not Altered",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.11",
+      "title": "Penetration Testing / Analysis of Elements, Processes, and Actors",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.12",
+      "title": "Inter-organizational Agreements",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.13",
+      "title": "Critical Information System Components",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.14",
+      "title": "Identity and Traceability",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-12.15",
+      "title": "Processes to Address Weaknesses or Deficiencies",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-13",
+      "title": "Trustworthiness",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-14",
+      "title": "Criticality Analysis",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-14.1",
+      "title": "Critical Components with No Viable Alternative Sourcing",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15",
+      "title": "Development Process, Standards, and Tools",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.1",
+      "title": "Quality Metrics",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.2",
+      "title": "Security Tracking Tools",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.3",
+      "title": "Criticality Analysis",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.4",
+      "title": "Threat Modeling / Vulnerability Analysis",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.5",
+      "title": "Attack Surface Reduction",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.6",
+      "title": "Continuous Improvement",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.7",
+      "title": "Automated Vulnerability Analysis",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.8",
+      "title": "Reuse of Threat / Vulnerability Information",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.9",
+      "title": "Use of Live Data",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.10",
+      "title": "Incident Response Plan",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-15.11",
+      "title": "Archive Information System / Component",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-16",
+      "title": "Developer-provided Training",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17",
+      "title": "Developer Security Architecture and Design",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17.1",
+      "title": "Formal Policy Model",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17.2",
+      "title": "Security-relevant Components",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17.3",
+      "title": "Formal Correspondence",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17.4",
+      "title": "Informal Correspondence",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17.5",
+      "title": "Conceptually Simple Design",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17.6",
+      "title": "Structure for Testing",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-17.7",
+      "title": "Structure for Least Privilege",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-18",
+      "title": "Tamper Resistance and Detection",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-18.1",
+      "title": "Multiple Phases of SDLC",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-18.2",
+      "title": "Inspection of Information Systems, Components, or Devices",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-19",
+      "title": "Component Authenticity",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-19.1",
+      "title": "Anti-counterfeit Training",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-19.2",
+      "title": "Configuration Control for Component Service / Repair",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-19.3",
+      "title": "Component Disposal",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-19.4",
+      "title": "Anti-counterfeit Scanning",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-20",
+      "title": "Customized Development of Critical Components",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-21",
+      "title": "Developer Screening",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-21.1",
+      "title": "Validation of Screening",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-22",
+      "title": "Unsupported System Components",
+      "family_id": "sa"
+    },
+    {
+      "id": "sa-22.1",
+      "title": "Alternative Sources for Continued Support",
+      "family_id": "sa"
+    },
+    {
+      "id": "sc-1",
+      "title": "System and Communications Protection Policy and Procedures",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-2",
+      "title": "Application Partitioning",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-2.1",
+      "title": "Interfaces for Non-privileged Users",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-3",
+      "title": "Security Function Isolation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-3.1",
+      "title": "Hardware Separation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-3.2",
+      "title": "Access / Flow Control Functions",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-3.3",
+      "title": "Minimize Nonsecurity Functionality",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-3.4",
+      "title": "Module Coupling and Cohesiveness",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-3.5",
+      "title": "Layered Structures",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-4",
+      "title": "Information in Shared Resources",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-4.1",
+      "title": "Security Levels",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-4.2",
+      "title": "Periods Processing",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-5",
+      "title": "Denial of Service Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-5.1",
+      "title": "Restrict Internal Users",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-5.2",
+      "title": "Excess Capacity / Bandwidth / Redundancy",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-5.3",
+      "title": "Detection / Monitoring",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-6",
+      "title": "Resource Availability",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7",
+      "title": "Boundary Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.1",
+      "title": "Physically Separated Subnetworks",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.2",
+      "title": "Public Access",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.3",
+      "title": "Access Points",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.4",
+      "title": "External Telecommunications Services",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.5",
+      "title": "Deny by Default / Allow by Exception",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.6",
+      "title": "Response to Recognized Failures",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.7",
+      "title": "Prevent Split Tunneling for Remote Devices",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.8",
+      "title": "Route Traffic to Authenticated Proxy Servers",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.9",
+      "title": "Restrict Threatening Outgoing Communications Traffic",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.10",
+      "title": "Prevent Unauthorized Exfiltration",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.11",
+      "title": "Restrict Incoming Communications Traffic",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.12",
+      "title": "Host-based Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.13",
+      "title": "Isolation of Security Tools / Mechanisms / Support Components",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.14",
+      "title": "Protects Against Unauthorized Physical Connections",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.15",
+      "title": "Route Privileged Network Accesses",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.16",
+      "title": "Prevent Discovery of Components / Devices",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.17",
+      "title": "Automated Enforcement of Protocol Formats",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.18",
+      "title": "Fail Secure",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.19",
+      "title": "Blocks Communication from Non-organizationally Configured Hosts",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.20",
+      "title": "Dynamic Isolation / Segregation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.21",
+      "title": "Isolation of Information System Components",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.22",
+      "title": "Separate Subnets for Connecting to Different Security Domains",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-7.23",
+      "title": "Disable Sender Feedback On Protocol Validation Failure",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-8",
+      "title": "Transmission Confidentiality and Integrity",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-8.1",
+      "title": "Cryptographic or Alternate Physical Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-8.2",
+      "title": "Pre / Post Transmission Handling",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-8.3",
+      "title": "Cryptographic Protection for Message Externals",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-8.4",
+      "title": "Conceal / Randomize Communications",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-9",
+      "title": "Transmission Confidentiality",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-10",
+      "title": "Network Disconnect",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-11",
+      "title": "Trusted Path",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-11.1",
+      "title": "Logical Isolation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-12",
+      "title": "Cryptographic Key Establishment and Management",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-12.1",
+      "title": "Availability",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-12.2",
+      "title": "Symmetric Keys",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-12.3",
+      "title": "Asymmetric Keys",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-12.4",
+      "title": "PKI Certificates",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-12.5",
+      "title": "PKI Certificates / Hardware Tokens",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-13",
+      "title": "Cryptographic Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-13.1",
+      "title": "Fips-validated Cryptography",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-13.2",
+      "title": "Nsa-approved Cryptography",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-13.3",
+      "title": "Individuals Without Formal Access Approvals",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-13.4",
+      "title": "Digital Signatures",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-14",
+      "title": "Public Access Protections",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-15",
+      "title": "Collaborative Computing Devices",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-15.1",
+      "title": "Physical Disconnect",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-15.2",
+      "title": "Blocking Inbound / Outbound Communications Traffic",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-15.3",
+      "title": "Disabling / Removal in Secure Work Areas",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-15.4",
+      "title": "Explicitly Indicate Current Participants",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-16",
+      "title": "Transmission of Security Attributes",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-16.1",
+      "title": "Integrity Validation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-17",
+      "title": "Public Key Infrastructure Certificates",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-18",
+      "title": "Mobile Code",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-18.1",
+      "title": "Identify Unacceptable Code / Take Corrective Actions",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-18.2",
+      "title": "Acquisition / Development / Use",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-18.3",
+      "title": "Prevent Downloading / Execution",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-18.4",
+      "title": "Prevent Automatic Execution",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-18.5",
+      "title": "Allow Execution Only in Confined Environments",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-19",
+      "title": "Voice Over Internet Protocol",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-20",
+      "title": "Secure Name / Address Resolution Service (authoritative Source)",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-20.1",
+      "title": "Child Subspaces",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-20.2",
+      "title": "Data Origin / Integrity",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-21",
+      "title": "Secure Name / Address Resolution Service (recursive or Caching Resolver)",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-21.1",
+      "title": "Data Origin / Integrity",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-22",
+      "title": "Architecture and Provisioning for Name / Address Resolution Service",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-23",
+      "title": "Session Authenticity",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-23.1",
+      "title": "Invalidate Session Identifiers at Logout",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-23.2",
+      "title": "User-initiated Logouts / Message Displays",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-23.3",
+      "title": "Unique Session Identifiers with Randomization",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-23.4",
+      "title": "Unique Session Identifiers with Randomization",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-23.5",
+      "title": "Allowed Certificate Authorities",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-24",
+      "title": "Fail in Known State",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-25",
+      "title": "Thin Nodes",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-26",
+      "title": "Honeypots",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-26.1",
+      "title": "Detection of Malicious Code",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-27",
+      "title": "Platform-independent Applications",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-28",
+      "title": "Protection of Information at Rest",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-28.1",
+      "title": "Cryptographic Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-28.2",
+      "title": "Off-line Storage",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-29",
+      "title": "Heterogeneity",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-29.1",
+      "title": "Virtualization Techniques",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-30",
+      "title": "Concealment and Misdirection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-30.1",
+      "title": "Virtualization Techniques",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-30.2",
+      "title": "Randomness",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-30.3",
+      "title": "Change Processing / Storage Locations",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-30.4",
+      "title": "Misleading Information",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-30.5",
+      "title": "Concealment of System Components",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-31",
+      "title": "Covert Channel Analysis",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-31.1",
+      "title": "Test Covert Channels for Exploitability",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-31.2",
+      "title": "Maximum Bandwidth",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-31.3",
+      "title": "Measure Bandwidth in Operational Environments",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-32",
+      "title": "Information System Partitioning",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-33",
+      "title": "Transmission Preparation Integrity",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-34",
+      "title": "Non-modifiable Executable Programs",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-34.1",
+      "title": "No Writable Storage",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-34.2",
+      "title": "Integrity Protection / Read-only Media",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-34.3",
+      "title": "Hardware-based Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-35",
+      "title": "Honeyclients",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-36",
+      "title": "Distributed Processing and Storage",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-36.1",
+      "title": "Polling Techniques",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-37",
+      "title": "Out-of-band Channels",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-37.1",
+      "title": "Ensure Delivery / Transmission",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-38",
+      "title": "Operations Security",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-39",
+      "title": "Process Isolation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-39.1",
+      "title": "Hardware Separation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-39.2",
+      "title": "Thread Isolation",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-40",
+      "title": "Wireless Link Protection",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-40.1",
+      "title": "Electromagnetic Interference",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-40.2",
+      "title": "Reduce Detection Potential",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-40.3",
+      "title": "Imitative or Manipulative Communications Deception",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-40.4",
+      "title": "Signal Parameter Identification",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-41",
+      "title": "Port and I/O Device Access",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-42",
+      "title": "Sensor Capability and Data",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-42.1",
+      "title": "Reporting to Authorized Individuals or Roles",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-42.2",
+      "title": "Authorized Use",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-42.3",
+      "title": "Prohibit Use of Devices",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-43",
+      "title": "Usage Restrictions",
+      "family_id": "sc"
+    },
+    {
+      "id": "sc-44",
+      "title": "Detonation Chambers",
+      "family_id": "sc"
+    },
+    {
+      "id": "si-1",
+      "title": "System and Information Integrity Policy and Procedures",
+      "family_id": "si"
+    },
+    {
+      "id": "si-2",
+      "title": "Flaw Remediation",
+      "family_id": "si"
+    },
+    {
+      "id": "si-2.1",
+      "title": "Central Management",
+      "family_id": "si"
+    },
+    {
+      "id": "si-2.2",
+      "title": "Automated Flaw Remediation Status",
+      "family_id": "si"
+    },
+    {
+      "id": "si-2.3",
+      "title": "Time to Remediate Flaws / Benchmarks for Corrective Actions",
+      "family_id": "si"
+    },
+    {
+      "id": "si-2.4",
+      "title": "Automated Patch Management Tools",
+      "family_id": "si"
+    },
+    {
+      "id": "si-2.5",
+      "title": "Automatic Software / Firmware Updates",
+      "family_id": "si"
+    },
+    {
+      "id": "si-2.6",
+      "title": "Removal of Previous Versions of Software / Firmware",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3",
+      "title": "Malicious Code Protection",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.1",
+      "title": "Central Management",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.2",
+      "title": "Automatic Updates",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.3",
+      "title": "Non-privileged Users",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.4",
+      "title": "Updates Only by Privileged Users",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.5",
+      "title": "Portable Storage Devices",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.6",
+      "title": "Testing / Verification",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.7",
+      "title": "Nonsignature-based Detection",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.8",
+      "title": "Detect Unauthorized Commands",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.9",
+      "title": "Authenticate Remote Commands",
+      "family_id": "si"
+    },
+    {
+      "id": "si-3.10",
+      "title": "Malicious Code Analysis",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4",
+      "title": "Information System Monitoring",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.1",
+      "title": "System-wide Intrusion Detection System",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.2",
+      "title": "Automated Tools for Real-time Analysis",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.3",
+      "title": "Automated Tool Integration",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.4",
+      "title": "Inbound and Outbound Communications Traffic",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.5",
+      "title": "System-generated Alerts",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.6",
+      "title": "Restrict Non-privileged Users",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.7",
+      "title": "Automated Response to Suspicious Events",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.8",
+      "title": "Protection of Monitoring Information",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.9",
+      "title": "Testing of Monitoring Tools",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.10",
+      "title": "Visibility of Encrypted Communications",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.11",
+      "title": "Analyze Communications Traffic Anomalies",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.12",
+      "title": "Automated Alerts",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.13",
+      "title": "Analyze Traffic / Event Patterns",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.14",
+      "title": "Wireless Intrusion Detection",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.15",
+      "title": "Wireless to Wireline Communications",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.16",
+      "title": "Correlate Monitoring Information",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.17",
+      "title": "Integrated Situational Awareness",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.18",
+      "title": "Analyze Traffic / Covert Exfiltration",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.19",
+      "title": "Individuals Posing Greater Risk",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.20",
+      "title": "Privileged Users",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.21",
+      "title": "Probationary Periods",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.22",
+      "title": "Unauthorized Network Services",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.23",
+      "title": "Host-based Devices",
+      "family_id": "si"
+    },
+    {
+      "id": "si-4.24",
+      "title": "Indicators of Compromise",
+      "family_id": "si"
+    },
+    {
+      "id": "si-5",
+      "title": "Security Alerts, Advisories, and Directives",
+      "family_id": "si"
+    },
+    {
+      "id": "si-5.1",
+      "title": "Automated Alerts and Advisories",
+      "family_id": "si"
+    },
+    {
+      "id": "si-6",
+      "title": "Security Function Verification",
+      "family_id": "si"
+    },
+    {
+      "id": "si-6.1",
+      "title": "Notification of Failed Security Tests",
+      "family_id": "si"
+    },
+    {
+      "id": "si-6.2",
+      "title": "Automation Support for Distributed Testing",
+      "family_id": "si"
+    },
+    {
+      "id": "si-6.3",
+      "title": "Report Verification Results",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7",
+      "title": "Software, Firmware, and Information Integrity",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.1",
+      "title": "Integrity Checks",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.2",
+      "title": "Automated Notifications of Integrity Violations",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.3",
+      "title": "Centrally-managed Integrity Tools",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.4",
+      "title": "Tamper-evident Packaging",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.5",
+      "title": "Automated Response to Integrity Violations",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.6",
+      "title": "Cryptographic Protection",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.7",
+      "title": "Integration of Detection and Response",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.8",
+      "title": "Auditing Capability for Significant Events",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.9",
+      "title": "Verify Boot Process",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.10",
+      "title": "Protection of Boot Firmware",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.11",
+      "title": "Confined Environments with Limited Privileges",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.12",
+      "title": "Integrity Verification",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.13",
+      "title": "Code Execution in Protected Environments",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.14",
+      "title": "Binary or Machine Executable Code",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.15",
+      "title": "Code Authentication",
+      "family_id": "si"
+    },
+    {
+      "id": "si-7.16",
+      "title": "Time Limit On Process Execution w/o Supervision",
+      "family_id": "si"
+    },
+    {
+      "id": "si-8",
+      "title": "Spam Protection",
+      "family_id": "si"
+    },
+    {
+      "id": "si-8.1",
+      "title": "Central Management",
+      "family_id": "si"
+    },
+    {
+      "id": "si-8.2",
+      "title": "Automatic Updates",
+      "family_id": "si"
+    },
+    {
+      "id": "si-8.3",
+      "title": "Continuous Learning Capability",
+      "family_id": "si"
+    },
+    {
+      "id": "si-9",
+      "title": "Information Input Restrictions",
+      "family_id": "si"
+    },
+    {
+      "id": "si-10",
+      "title": "Information Input Validation",
+      "family_id": "si"
+    },
+    {
+      "id": "si-10.1",
+      "title": "Manual Override Capability",
+      "family_id": "si"
+    },
+    {
+      "id": "si-10.2",
+      "title": "Review / Resolution of Errors",
+      "family_id": "si"
+    },
+    {
+      "id": "si-10.3",
+      "title": "Predictable Behavior",
+      "family_id": "si"
+    },
+    {
+      "id": "si-10.4",
+      "title": "Review / Timing Interactions",
+      "family_id": "si"
+    },
+    {
+      "id": "si-10.5",
+      "title": "Restrict Inputs to Trusted Sources and Approved Formats",
+      "family_id": "si"
+    },
+    {
+      "id": "si-11",
+      "title": "Error Handling",
+      "family_id": "si"
+    },
+    {
+      "id": "si-12",
+      "title": "Information Handling and Retention",
+      "family_id": "si"
+    },
+    {
+      "id": "si-13",
+      "title": "Predictable Failure Prevention",
+      "family_id": "si"
+    },
+    {
+      "id": "si-13.1",
+      "title": "Transferring Component Responsibilities",
+      "family_id": "si"
+    },
+    {
+      "id": "si-13.2",
+      "title": "Time Limit On Process Execution Without Supervision",
+      "family_id": "si"
+    },
+    {
+      "id": "si-13.3",
+      "title": "Manual Transfer Between Components",
+      "family_id": "si"
+    },
+    {
+      "id": "si-13.4",
+      "title": "Standby Component Installation / Notification",
+      "family_id": "si"
+    },
+    {
+      "id": "si-13.5",
+      "title": "Failover Capability",
+      "family_id": "si"
+    },
+    {
+      "id": "si-14",
+      "title": "Non-persistence",
+      "family_id": "si"
+    },
+    {
+      "id": "si-14.1",
+      "title": "Refresh from Trusted Sources",
+      "family_id": "si"
+    },
+    {
+      "id": "si-15",
+      "title": "Information Output Filtering",
+      "family_id": "si"
+    },
+    {
+      "id": "si-16",
+      "title": "Memory Protection",
+      "family_id": "si"
+    },
+    {
+      "id": "si-17",
+      "title": "Fail-safe Procedures",
+      "family_id": "si"
+    },
+    {
+      "id": "pm-1",
+      "title": "Information Security Program Plan",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-2",
+      "title": "Senior Information Security Officer",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-3",
+      "title": "Information Security Resources",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-4",
+      "title": "Plan of Action and Milestones Process",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-5",
+      "title": "Information System Inventory",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-6",
+      "title": "Information Security Measures of Performance",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-7",
+      "title": "Enterprise Architecture",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-8",
+      "title": "Critical Infrastructure Plan",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-9",
+      "title": "Risk Management Strategy",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-10",
+      "title": "Security Authorization Process",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-11",
+      "title": "Mission/business Process Definition",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-12",
+      "title": "Insider Threat Program",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-13",
+      "title": "Information Security Workforce",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-14",
+      "title": "Testing, Training, and Monitoring",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-15",
+      "title": "Contacts with Security Groups and Associations",
+      "family_id": "pm"
+    },
+    {
+      "id": "pm-16",
+      "title": "Threat Awareness Program",
+      "family_id": "pm"
+    }
+  ]
+}

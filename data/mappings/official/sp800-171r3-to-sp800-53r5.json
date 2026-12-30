@@ -1,0 +1,1591 @@
+{
+  "framework": {
+    "id": "sp800-171r3",
+    "name": "NIST SP 800-171 Rev 3 (Protecting CUI)",
+    "version": "3.0.0",
+    "catalog_href": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-171/rev3/json/NIST_SP800-171_rev3_catalog.json"
+  },
+  "provenance": {
+    "source_document": "NIST CPRT SP 800-171 Rev 3 Export (SP_800_171_3_0_0)",
+    "source_version": "3.0.0",
+    "source_url": "https://csrc.nist.gov/extensions/nudp/services/json/nudp/framework/version/sp_800_171_3_0_0/export/json?element=all",
+    "retrieved_date": "2026-12-30",
+    "provenance_class": "official",
+    "authority": "National Institute of Standards and Technology (NIST)",
+    "license": "Public Domain (U.S. Government / NIST)",
+    "method": "human",
+    "matching_rationale": "functional"
+  },
+  "mappings": [
+    {
+      "mapping_id": "sp800171r3-0001",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "ac-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 AC-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0002",
+      "source_control_id": "03.01.01",
+      "source_control_title": "Account Management",
+      "target_sp800_53_id": "ac-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.01 derived from SP 800-53 AC-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0003",
+      "source_control_id": "03.01.01",
+      "source_control_title": "Account Management",
+      "target_sp800_53_id": "ac-2.3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.01 derived from SP 800-53 AC-02(03)."
+    },
+    {
+      "mapping_id": "sp800171r3-0004",
+      "source_control_id": "03.01.01",
+      "source_control_title": "Account Management",
+      "target_sp800_53_id": "ac-2.5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.01 derived from SP 800-53 AC-02(05)."
+    },
+    {
+      "mapping_id": "sp800171r3-0005",
+      "source_control_id": "03.01.01",
+      "source_control_title": "Account Management",
+      "target_sp800_53_id": "ac-2.13",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.01 derived from SP 800-53 AC-02(13)."
+    },
+    {
+      "mapping_id": "sp800171r3-0006",
+      "source_control_id": "03.01.02",
+      "source_control_title": "Access Enforcement",
+      "target_sp800_53_id": "ac-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.02 derived from SP 800-53 AC-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0007",
+      "source_control_id": "03.01.03",
+      "source_control_title": "Information Flow Enforcement",
+      "target_sp800_53_id": "ac-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.03 derived from SP 800-53 AC-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0008",
+      "source_control_id": "03.01.04",
+      "source_control_title": "Separation of Duties",
+      "target_sp800_53_id": "ac-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.04 derived from SP 800-53 AC-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0009",
+      "source_control_id": "03.01.05",
+      "source_control_title": "Least Privilege",
+      "target_sp800_53_id": "ac-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.05 derived from SP 800-53 AC-06."
+    },
+    {
+      "mapping_id": "sp800171r3-0010",
+      "source_control_id": "03.01.05",
+      "source_control_title": "Least Privilege",
+      "target_sp800_53_id": "ac-6.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.05 derived from SP 800-53 AC-06(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0011",
+      "source_control_id": "03.01.06",
+      "source_control_title": "Least Privilege \u2013 Privileged Accounts",
+      "target_sp800_53_id": "ac-6.2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.06 derived from SP 800-53 AC-06(02)."
+    },
+    {
+      "mapping_id": "sp800171r3-0012",
+      "source_control_id": "03.01.06",
+      "source_control_title": "Least Privilege \u2013 Privileged Accounts",
+      "target_sp800_53_id": "ac-6.5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.06 derived from SP 800-53 AC-06(05)."
+    },
+    {
+      "mapping_id": "sp800171r3-0013",
+      "source_control_id": "03.01.05",
+      "source_control_title": "Least Privilege",
+      "target_sp800_53_id": "ac-6.7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.05 derived from SP 800-53 AC-06(07)."
+    },
+    {
+      "mapping_id": "sp800171r3-0014",
+      "source_control_id": "03.01.07",
+      "source_control_title": "Least Privilege \u2013 Privileged Functions",
+      "target_sp800_53_id": "ac-6.9",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.07 derived from SP 800-53 AC-06(09)."
+    },
+    {
+      "mapping_id": "sp800171r3-0015",
+      "source_control_id": "03.01.07",
+      "source_control_title": "Least Privilege \u2013 Privileged Functions",
+      "target_sp800_53_id": "ac-6.10",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.07 derived from SP 800-53 AC-06(10)."
+    },
+    {
+      "mapping_id": "sp800171r3-0016",
+      "source_control_id": "03.01.08",
+      "source_control_title": "Unsuccessful Logon Attempts",
+      "target_sp800_53_id": "ac-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.08 derived from SP 800-53 AC-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0017",
+      "source_control_id": "03.01.09",
+      "source_control_title": "System Use Notification",
+      "target_sp800_53_id": "ac-8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.09 derived from SP 800-53 AC-08."
+    },
+    {
+      "mapping_id": "sp800171r3-0018",
+      "source_control_id": "03.01.10",
+      "source_control_title": "Device Lock",
+      "target_sp800_53_id": "ac-11",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.10 derived from SP 800-53 AC-11."
+    },
+    {
+      "mapping_id": "sp800171r3-0019",
+      "source_control_id": "03.01.10",
+      "source_control_title": "Device Lock",
+      "target_sp800_53_id": "ac-11.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.10 derived from SP 800-53 AC-11(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0020",
+      "source_control_id": "03.01.11",
+      "source_control_title": "Session Termination",
+      "target_sp800_53_id": "ac-12",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.11 derived from SP 800-53 AC-12."
+    },
+    {
+      "mapping_id": "sp800171r3-0021",
+      "source_control_id": "03.01.12",
+      "source_control_title": "Remote Access",
+      "target_sp800_53_id": "ac-17",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.12 derived from SP 800-53 AC-17."
+    },
+    {
+      "mapping_id": "sp800171r3-0022",
+      "source_control_id": "03.01.12",
+      "source_control_title": "Remote Access",
+      "target_sp800_53_id": "ac-17.3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.12 derived from SP 800-53 AC-17(03)."
+    },
+    {
+      "mapping_id": "sp800171r3-0023",
+      "source_control_id": "03.01.12",
+      "source_control_title": "Remote Access",
+      "target_sp800_53_id": "ac-17.4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.12 derived from SP 800-53 AC-17(04)."
+    },
+    {
+      "mapping_id": "sp800171r3-0024",
+      "source_control_id": "03.01.16",
+      "source_control_title": "Wireless Access",
+      "target_sp800_53_id": "ac-18",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.16 derived from SP 800-53 AC-18."
+    },
+    {
+      "mapping_id": "sp800171r3-0025",
+      "source_control_id": "03.01.16",
+      "source_control_title": "Wireless Access",
+      "target_sp800_53_id": "ac-18.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.16 derived from SP 800-53 AC-18(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0026",
+      "source_control_id": "03.01.16",
+      "source_control_title": "Wireless Access",
+      "target_sp800_53_id": "ac-18.3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.16 derived from SP 800-53 AC-18(03)."
+    },
+    {
+      "mapping_id": "sp800171r3-0027",
+      "source_control_id": "03.01.18",
+      "source_control_title": "Access Control for Mobile Devices",
+      "target_sp800_53_id": "ac-19",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.18 derived from SP 800-53 AC-19."
+    },
+    {
+      "mapping_id": "sp800171r3-0028",
+      "source_control_id": "03.01.18",
+      "source_control_title": "Access Control for Mobile Devices",
+      "target_sp800_53_id": "ac-19.5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.18 derived from SP 800-53 AC-19(05)."
+    },
+    {
+      "mapping_id": "sp800171r3-0029",
+      "source_control_id": "03.01.20",
+      "source_control_title": "Use of External Systems",
+      "target_sp800_53_id": "ac-20",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.20 derived from SP 800-53 AC-20."
+    },
+    {
+      "mapping_id": "sp800171r3-0030",
+      "source_control_id": "03.01.20",
+      "source_control_title": "Use of External Systems",
+      "target_sp800_53_id": "ac-20.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.20 derived from SP 800-53 AC-20(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0031",
+      "source_control_id": "03.01.20",
+      "source_control_title": "Use of External Systems",
+      "target_sp800_53_id": "ac-20.2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.20 derived from SP 800-53 AC-20(02)."
+    },
+    {
+      "mapping_id": "sp800171r3-0032",
+      "source_control_id": "03.01.22",
+      "source_control_title": "Publicly Accessible Content",
+      "target_sp800_53_id": "ac-22",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.22 derived from SP 800-53 AC-22."
+    },
+    {
+      "mapping_id": "sp800171r3-0033",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "at-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 AT-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0034",
+      "source_control_id": "03.02.01",
+      "source_control_title": "Literacy Training and Awareness",
+      "target_sp800_53_id": "at-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.02.01 derived from SP 800-53 AT-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0035",
+      "source_control_id": "03.02.01",
+      "source_control_title": "Literacy Training and Awareness",
+      "target_sp800_53_id": "at-2.2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.02.01 derived from SP 800-53 AT-02(02)."
+    },
+    {
+      "mapping_id": "sp800171r3-0036",
+      "source_control_id": "03.02.01",
+      "source_control_title": "Literacy Training and Awareness",
+      "target_sp800_53_id": "at-2.3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.02.01 derived from SP 800-53 AT-02(03)."
+    },
+    {
+      "mapping_id": "sp800171r3-0037",
+      "source_control_id": "03.02.02",
+      "source_control_title": "Role-Based Training",
+      "target_sp800_53_id": "at-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.02.02 derived from SP 800-53 AT-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0038",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "au-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 AU-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0039",
+      "source_control_id": "03.03.01",
+      "source_control_title": "Event Logging",
+      "target_sp800_53_id": "au-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.01 derived from SP 800-53 AU-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0040",
+      "source_control_id": "03.03.02",
+      "source_control_title": "Audit Record Content",
+      "target_sp800_53_id": "au-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.02 derived from SP 800-53 AU-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0041",
+      "source_control_id": "03.03.02",
+      "source_control_title": "Audit Record Content",
+      "target_sp800_53_id": "au-3.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.02 derived from SP 800-53 AU-03(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0042",
+      "source_control_id": "03.03.04",
+      "source_control_title": "Response to Audit Logging Process Failures",
+      "target_sp800_53_id": "au-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.04 derived from SP 800-53 AU-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0043",
+      "source_control_id": "03.03.05",
+      "source_control_title": "Audit Record Review, Analysis, and Reporting",
+      "target_sp800_53_id": "au-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.05 derived from SP 800-53 AU-06."
+    },
+    {
+      "mapping_id": "sp800171r3-0044",
+      "source_control_id": "03.03.05",
+      "source_control_title": "Audit Record Review, Analysis, and Reporting",
+      "target_sp800_53_id": "au-6.3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.05 derived from SP 800-53 AU-06(03)."
+    },
+    {
+      "mapping_id": "sp800171r3-0045",
+      "source_control_id": "03.03.06",
+      "source_control_title": "Audit Record Reduction and Report Generation",
+      "target_sp800_53_id": "au-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.06 derived from SP 800-53 AU-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0046",
+      "source_control_id": "03.03.07",
+      "source_control_title": "Time Stamps",
+      "target_sp800_53_id": "au-8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.07 derived from SP 800-53 AU-08."
+    },
+    {
+      "mapping_id": "sp800171r3-0047",
+      "source_control_id": "03.03.08",
+      "source_control_title": "Protection of Audit Information",
+      "target_sp800_53_id": "au-9",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.08 derived from SP 800-53 AU-09."
+    },
+    {
+      "mapping_id": "sp800171r3-0048",
+      "source_control_id": "03.03.08",
+      "source_control_title": "Protection of Audit Information",
+      "target_sp800_53_id": "au-9.4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.08 derived from SP 800-53 AU-09(04)."
+    },
+    {
+      "mapping_id": "sp800171r3-0049",
+      "source_control_id": "03.01.05",
+      "source_control_title": "Least Privilege",
+      "target_sp800_53_id": "au-9.4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.01.05 derived from SP 800-53 AU-09(04)."
+    },
+    {
+      "mapping_id": "sp800171r3-0050",
+      "source_control_id": "03.03.03",
+      "source_control_title": "Audit Record Generation",
+      "target_sp800_53_id": "au-11",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.03 derived from SP 800-53 AU-11."
+    },
+    {
+      "mapping_id": "sp800171r3-0051",
+      "source_control_id": "03.03.03",
+      "source_control_title": "Audit Record Generation",
+      "target_sp800_53_id": "au-12",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.03.03 derived from SP 800-53 AU-12."
+    },
+    {
+      "mapping_id": "sp800171r3-0052",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "ca-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 CA-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0053",
+      "source_control_id": "03.12.01",
+      "source_control_title": "Security Assessment",
+      "target_sp800_53_id": "ca-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.12.01 derived from SP 800-53 CA-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0054",
+      "source_control_id": "03.12.05",
+      "source_control_title": "Information Exchange",
+      "target_sp800_53_id": "ca-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.12.05 derived from SP 800-53 CA-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0055",
+      "source_control_id": "03.12.02",
+      "source_control_title": "Plan of Action and Milestones",
+      "target_sp800_53_id": "ca-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.12.02 derived from SP 800-53 CA-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0056",
+      "source_control_id": "03.12.03",
+      "source_control_title": "Continuous Monitoring",
+      "target_sp800_53_id": "ca-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.12.03 derived from SP 800-53 CA-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0057",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "cm-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 CM-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0058",
+      "source_control_id": "03.04.01",
+      "source_control_title": "Baseline Configuration",
+      "target_sp800_53_id": "cm-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.01 derived from SP 800-53 CM-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0059",
+      "source_control_id": "03.04.12",
+      "source_control_title": "System and Component Configuration for High-Risk Areas",
+      "target_sp800_53_id": "cm-2.7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.12 derived from SP 800-53 CM-02(07)."
+    },
+    {
+      "mapping_id": "sp800171r3-0060",
+      "source_control_id": "03.04.03",
+      "source_control_title": "Configuration Change Control",
+      "target_sp800_53_id": "cm-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.03 derived from SP 800-53 CM-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0061",
+      "source_control_id": "03.04.04",
+      "source_control_title": "Impact Analyses",
+      "target_sp800_53_id": "cm-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.04 derived from SP 800-53 CM-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0062",
+      "source_control_id": "03.04.04",
+      "source_control_title": "Impact Analyses",
+      "target_sp800_53_id": "cm-4.2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.04 derived from SP 800-53 CM-04(02)."
+    },
+    {
+      "mapping_id": "sp800171r3-0063",
+      "source_control_id": "03.04.05",
+      "source_control_title": "Access Restrictions for Change",
+      "target_sp800_53_id": "cm-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.05 derived from SP 800-53 CM-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0064",
+      "source_control_id": "03.04.02",
+      "source_control_title": "Configuration Settings",
+      "target_sp800_53_id": "cm-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.02 derived from SP 800-53 CM-06."
+    },
+    {
+      "mapping_id": "sp800171r3-0065",
+      "source_control_id": "03.04.06",
+      "source_control_title": "Least Functionality",
+      "target_sp800_53_id": "cm-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.06 derived from SP 800-53 CM-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0066",
+      "source_control_id": "03.04.06",
+      "source_control_title": "Least Functionality",
+      "target_sp800_53_id": "cm-7.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.06 derived from SP 800-53 CM-07(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0067",
+      "source_control_id": "03.04.08",
+      "source_control_title": "Authorized Software \u2013 Allow by Exception",
+      "target_sp800_53_id": "cm-7.5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.08 derived from SP 800-53 CM-07(05)."
+    },
+    {
+      "mapping_id": "sp800171r3-0068",
+      "source_control_id": "03.04.10",
+      "source_control_title": "System Component Inventory",
+      "target_sp800_53_id": "cm-8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.10 derived from SP 800-53 CM-08."
+    },
+    {
+      "mapping_id": "sp800171r3-0069",
+      "source_control_id": "03.04.10",
+      "source_control_title": "System Component Inventory",
+      "target_sp800_53_id": "cm-8.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.10 derived from SP 800-53 CM-08(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0070",
+      "source_control_id": "03.04.11",
+      "source_control_title": "Information Location",
+      "target_sp800_53_id": "cm-12",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.04.11 derived from SP 800-53 CM-12."
+    },
+    {
+      "mapping_id": "sp800171r3-0071",
+      "source_control_id": "03.08.09",
+      "source_control_title": "System Backup \u2013 Cryptographic Protection",
+      "target_sp800_53_id": "cp-9",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.09 derived from SP 800-53 CP-09."
+    },
+    {
+      "mapping_id": "sp800171r3-0072",
+      "source_control_id": "03.08.09",
+      "source_control_title": "System Backup \u2013 Cryptographic Protection",
+      "target_sp800_53_id": "cp-9.8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.09 derived from SP 800-53 CP-09(08)."
+    },
+    {
+      "mapping_id": "sp800171r3-0073",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "ia-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 IA-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0074",
+      "source_control_id": "03.05.01",
+      "source_control_title": "User Identification and Authentication",
+      "target_sp800_53_id": "ia-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.01 derived from SP 800-53 IA-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0075",
+      "source_control_id": "03.05.03",
+      "source_control_title": "Multi-Factor Authentication",
+      "target_sp800_53_id": "ia-2.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.03 derived from SP 800-53 IA-02(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0076",
+      "source_control_id": "03.05.03",
+      "source_control_title": "Multi-Factor Authentication",
+      "target_sp800_53_id": "ia-2.2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.03 derived from SP 800-53 IA-02(02)."
+    },
+    {
+      "mapping_id": "sp800171r3-0077",
+      "source_control_id": "03.05.04",
+      "source_control_title": "Replay-Resistant Authentication",
+      "target_sp800_53_id": "ia-2.8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.04 derived from SP 800-53 IA-02(08)."
+    },
+    {
+      "mapping_id": "sp800171r3-0078",
+      "source_control_id": "03.05.02",
+      "source_control_title": "Device Identification and Authentication",
+      "target_sp800_53_id": "ia-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.02 derived from SP 800-53 IA-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0079",
+      "source_control_id": "03.05.05",
+      "source_control_title": "Identifier Management",
+      "target_sp800_53_id": "ia-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.05 derived from SP 800-53 IA-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0080",
+      "source_control_id": "03.05.05",
+      "source_control_title": "Identifier Management",
+      "target_sp800_53_id": "ia-4.4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.05 derived from SP 800-53 IA-04(04)."
+    },
+    {
+      "mapping_id": "sp800171r3-0081",
+      "source_control_id": "03.05.12",
+      "source_control_title": "Authenticator Management",
+      "target_sp800_53_id": "ia-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.12 derived from SP 800-53 IA-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0082",
+      "source_control_id": "03.05.07",
+      "source_control_title": "Password Management",
+      "target_sp800_53_id": "ia-5.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.07 derived from SP 800-53 IA-05(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0083",
+      "source_control_id": "03.05.11",
+      "source_control_title": "Authentication Feedback",
+      "target_sp800_53_id": "ia-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.11 derived from SP 800-53 IA-06."
+    },
+    {
+      "mapping_id": "sp800171r3-0084",
+      "source_control_id": "03.05.01",
+      "source_control_title": "User Identification and Authentication",
+      "target_sp800_53_id": "ia-11",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.05.01 derived from SP 800-53 IA-11."
+    },
+    {
+      "mapping_id": "sp800171r3-0085",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "ir-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 IR-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0086",
+      "source_control_id": "03.06.04",
+      "source_control_title": "Incident Response Training",
+      "target_sp800_53_id": "ir-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.06.04 derived from SP 800-53 IR-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0087",
+      "source_control_id": "03.06.03",
+      "source_control_title": "Incident Response Testing",
+      "target_sp800_53_id": "ir-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.06.03 derived from SP 800-53 IR-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0088",
+      "source_control_id": "03.06.01",
+      "source_control_title": "Incident Handling",
+      "target_sp800_53_id": "ir-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.06.01 derived from SP 800-53 IR-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0089",
+      "source_control_id": "03.06.02",
+      "source_control_title": "Incident Monitoring, Reporting, and Response Assistance",
+      "target_sp800_53_id": "ir-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.06.02 derived from SP 800-53 IR-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0090",
+      "source_control_id": "03.06.02",
+      "source_control_title": "Incident Monitoring, Reporting, and Response Assistance",
+      "target_sp800_53_id": "ir-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.06.02 derived from SP 800-53 IR-06."
+    },
+    {
+      "mapping_id": "sp800171r3-0091",
+      "source_control_id": "03.06.02",
+      "source_control_title": "Incident Monitoring, Reporting, and Response Assistance",
+      "target_sp800_53_id": "ir-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.06.02 derived from SP 800-53 IR-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0092",
+      "source_control_id": "03.06.05",
+      "source_control_title": "Incident Response Plan",
+      "target_sp800_53_id": "ir-8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.06.05 derived from SP 800-53 IR-08."
+    },
+    {
+      "mapping_id": "sp800171r3-0093",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "ma-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 MA-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0094",
+      "source_control_id": "03.07.04",
+      "source_control_title": "Maintenance Tools",
+      "target_sp800_53_id": "ma-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.07.04 derived from SP 800-53 MA-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0095",
+      "source_control_id": "03.07.04",
+      "source_control_title": "Maintenance Tools",
+      "target_sp800_53_id": "ma-3.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.07.04 derived from SP 800-53 MA-03(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0096",
+      "source_control_id": "03.07.04",
+      "source_control_title": "Maintenance Tools",
+      "target_sp800_53_id": "ma-3.2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.07.04 derived from SP 800-53 MA-03(02)."
+    },
+    {
+      "mapping_id": "sp800171r3-0097",
+      "source_control_id": "03.07.04",
+      "source_control_title": "Maintenance Tools",
+      "target_sp800_53_id": "ma-3.3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.07.04 derived from SP 800-53 MA-03(03)."
+    },
+    {
+      "mapping_id": "sp800171r3-0098",
+      "source_control_id": "03.07.05",
+      "source_control_title": "Nonlocal Maintenance",
+      "target_sp800_53_id": "ma-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.07.05 derived from SP 800-53 MA-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0099",
+      "source_control_id": "03.07.06",
+      "source_control_title": "Maintenance Personnel",
+      "target_sp800_53_id": "ma-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.07.06 derived from SP 800-53 MA-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0100",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "mp-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 MP-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0101",
+      "source_control_id": "03.08.02",
+      "source_control_title": "Media Access",
+      "target_sp800_53_id": "mp-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.02 derived from SP 800-53 MP-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0102",
+      "source_control_id": "03.08.04",
+      "source_control_title": "Media Marking",
+      "target_sp800_53_id": "mp-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.04 derived from SP 800-53 MP-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0103",
+      "source_control_id": "03.08.01",
+      "source_control_title": "Media Storage",
+      "target_sp800_53_id": "mp-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.01 derived from SP 800-53 MP-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0104",
+      "source_control_id": "03.08.05",
+      "source_control_title": "Media Transport",
+      "target_sp800_53_id": "mp-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.05 derived from SP 800-53 MP-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0105",
+      "source_control_id": "03.08.03",
+      "source_control_title": "Media Sanitization",
+      "target_sp800_53_id": "mp-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.03 derived from SP 800-53 MP-06."
+    },
+    {
+      "mapping_id": "sp800171r3-0106",
+      "source_control_id": "03.08.07",
+      "source_control_title": "Media Use",
+      "target_sp800_53_id": "mp-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.07 derived from SP 800-53 MP-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0107",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "pe-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 PE-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0108",
+      "source_control_id": "03.10.01",
+      "source_control_title": "Physical Access Authorizations",
+      "target_sp800_53_id": "pe-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.10.01 derived from SP 800-53 PE-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0109",
+      "source_control_id": "03.10.07",
+      "source_control_title": "Physical Access Control",
+      "target_sp800_53_id": "pe-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.10.07 derived from SP 800-53 PE-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0110",
+      "source_control_id": "03.10.08",
+      "source_control_title": "Access Control for Transmission",
+      "target_sp800_53_id": "pe-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.10.08 derived from SP 800-53 PE-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0111",
+      "source_control_id": "03.10.07",
+      "source_control_title": "Physical Access Control",
+      "target_sp800_53_id": "pe-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.10.07 derived from SP 800-53 PE-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0112",
+      "source_control_id": "03.10.02",
+      "source_control_title": "Monitoring Physical Access",
+      "target_sp800_53_id": "pe-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.10.02 derived from SP 800-53 PE-06."
+    },
+    {
+      "mapping_id": "sp800171r3-0113",
+      "source_control_id": "03.10.06",
+      "source_control_title": "Alternate Work Site",
+      "target_sp800_53_id": "pe-17",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.10.06 derived from SP 800-53 PE-17."
+    },
+    {
+      "mapping_id": "sp800171r3-0114",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "pl-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 PL-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0115",
+      "source_control_id": "03.15.02",
+      "source_control_title": "System Security Plan",
+      "target_sp800_53_id": "pl-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.02 derived from SP 800-53 PL-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0116",
+      "source_control_id": "03.15.03",
+      "source_control_title": "Rules of Behavior",
+      "target_sp800_53_id": "pl-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.03 derived from SP 800-53 PL-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0117",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "ps-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 PS-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0118",
+      "source_control_id": "03.09.01",
+      "source_control_title": "Personnel Screening",
+      "target_sp800_53_id": "ps-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.09.01 derived from SP 800-53 PS-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0119",
+      "source_control_id": "03.09.02",
+      "source_control_title": "Personnel Termination and Transfer",
+      "target_sp800_53_id": "ps-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.09.02 derived from SP 800-53 PS-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0120",
+      "source_control_id": "03.09.02",
+      "source_control_title": "Personnel Termination and Transfer",
+      "target_sp800_53_id": "ps-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.09.02 derived from SP 800-53 PS-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0121",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "ra-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 RA-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0122",
+      "source_control_id": "03.11.01",
+      "source_control_title": "Risk Assessment",
+      "target_sp800_53_id": "ra-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.11.01 derived from SP 800-53 RA-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0123",
+      "source_control_id": "03.11.01",
+      "source_control_title": "Risk Assessment",
+      "target_sp800_53_id": "ra-3.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.11.01 derived from SP 800-53 RA-03(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0124",
+      "source_control_id": "03.11.02",
+      "source_control_title": "Vulnerability Monitoring and Scanning",
+      "target_sp800_53_id": "ra-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.11.02 derived from SP 800-53 RA-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0125",
+      "source_control_id": "03.11.02",
+      "source_control_title": "Vulnerability Monitoring and Scanning",
+      "target_sp800_53_id": "ra-5.2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.11.02 derived from SP 800-53 RA-05(02)."
+    },
+    {
+      "mapping_id": "sp800171r3-0126",
+      "source_control_id": "03.11.04",
+      "source_control_title": "Risk Response",
+      "target_sp800_53_id": "ra-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.11.04 derived from SP 800-53 RA-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0127",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "sa-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 SA-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0128",
+      "source_control_id": "03.16.01",
+      "source_control_title": "Security Engineering Principles",
+      "target_sp800_53_id": "sa-8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.16.01 derived from SP 800-53 SA-08."
+    },
+    {
+      "mapping_id": "sp800171r3-0129",
+      "source_control_id": "03.16.03",
+      "source_control_title": "External System Services",
+      "target_sp800_53_id": "sa-9",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.16.03 derived from SP 800-53 SA-09."
+    },
+    {
+      "mapping_id": "sp800171r3-0130",
+      "source_control_id": "03.16.02",
+      "source_control_title": "Unsupported System Components",
+      "target_sp800_53_id": "sa-22",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.16.02 derived from SP 800-53 SA-22."
+    },
+    {
+      "mapping_id": "sp800171r3-0131",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "sc-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 SC-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0132",
+      "source_control_id": "03.13.04",
+      "source_control_title": "Information in Shared System Resources",
+      "target_sp800_53_id": "sc-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.04 derived from SP 800-53 SC-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0133",
+      "source_control_id": "03.13.01",
+      "source_control_title": "Boundary Protection",
+      "target_sp800_53_id": "sc-7",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.01 derived from SP 800-53 SC-07."
+    },
+    {
+      "mapping_id": "sp800171r3-0134",
+      "source_control_id": "03.13.06",
+      "source_control_title": "Network Communications \u2013 Deny by Default \u2013 Allow by Exception",
+      "target_sp800_53_id": "sc-7.5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.06 derived from SP 800-53 SC-07(05)."
+    },
+    {
+      "mapping_id": "sp800171r3-0135",
+      "source_control_id": "03.13.08",
+      "source_control_title": "Transmission and Storage Confidentiality",
+      "target_sp800_53_id": "sc-8",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.08 derived from SP 800-53 SC-08."
+    },
+    {
+      "mapping_id": "sp800171r3-0136",
+      "source_control_id": "03.13.08",
+      "source_control_title": "Transmission and Storage Confidentiality",
+      "target_sp800_53_id": "sc-8.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.08 derived from SP 800-53 SC-08(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0137",
+      "source_control_id": "03.13.09",
+      "source_control_title": "Network Disconnect",
+      "target_sp800_53_id": "sc-10",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.09 derived from SP 800-53 SC-10."
+    },
+    {
+      "mapping_id": "sp800171r3-0138",
+      "source_control_id": "03.13.10",
+      "source_control_title": "Cryptographic Key Establishment and Management",
+      "target_sp800_53_id": "sc-12",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.10 derived from SP 800-53 SC-12."
+    },
+    {
+      "mapping_id": "sp800171r3-0139",
+      "source_control_id": "03.13.11",
+      "source_control_title": "Cryptographic Protection",
+      "target_sp800_53_id": "sc-13",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.11 derived from SP 800-53 SC-13."
+    },
+    {
+      "mapping_id": "sp800171r3-0140",
+      "source_control_id": "03.13.12",
+      "source_control_title": "Collaborative Computing Devices and Applications",
+      "target_sp800_53_id": "sc-15",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.12 derived from SP 800-53 SC-15."
+    },
+    {
+      "mapping_id": "sp800171r3-0141",
+      "source_control_id": "03.13.13",
+      "source_control_title": "Mobile Code",
+      "target_sp800_53_id": "sc-18",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.13 derived from SP 800-53 SC-18."
+    },
+    {
+      "mapping_id": "sp800171r3-0142",
+      "source_control_id": "03.13.15",
+      "source_control_title": "Session Authenticity",
+      "target_sp800_53_id": "sc-23",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.15 derived from SP 800-53 SC-23."
+    },
+    {
+      "mapping_id": "sp800171r3-0143",
+      "source_control_id": "03.08.05",
+      "source_control_title": "Media Transport",
+      "target_sp800_53_id": "sc-28",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.08.05 derived from SP 800-53 SC-28."
+    },
+    {
+      "mapping_id": "sp800171r3-0144",
+      "source_control_id": "03.13.08",
+      "source_control_title": "Transmission and Storage Confidentiality",
+      "target_sp800_53_id": "sc-28",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.08 derived from SP 800-53 SC-28."
+    },
+    {
+      "mapping_id": "sp800171r3-0145",
+      "source_control_id": "03.13.08",
+      "source_control_title": "Transmission and Storage Confidentiality",
+      "target_sp800_53_id": "sc-28.1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.13.08 derived from SP 800-53 SC-28(01)."
+    },
+    {
+      "mapping_id": "sp800171r3-0146",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "si-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 SI-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0147",
+      "source_control_id": "03.14.01",
+      "source_control_title": "Flaw Remediation",
+      "target_sp800_53_id": "si-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.14.01 derived from SP 800-53 SI-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0148",
+      "source_control_id": "03.14.02",
+      "source_control_title": "Malicious Code Protection",
+      "target_sp800_53_id": "si-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.14.02 derived from SP 800-53 SI-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0149",
+      "source_control_id": "03.14.06",
+      "source_control_title": "System Monitoring",
+      "target_sp800_53_id": "si-4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.14.06 derived from SP 800-53 SI-04."
+    },
+    {
+      "mapping_id": "sp800171r3-0150",
+      "source_control_id": "03.14.06",
+      "source_control_title": "System Monitoring",
+      "target_sp800_53_id": "si-4.4",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.14.06 derived from SP 800-53 SI-04(04)."
+    },
+    {
+      "mapping_id": "sp800171r3-0151",
+      "source_control_id": "03.14.03",
+      "source_control_title": "Security Alerts, Advisories, and Directives",
+      "target_sp800_53_id": "si-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.14.03 derived from SP 800-53 SI-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0152",
+      "source_control_id": "03.14.08",
+      "source_control_title": "Information Management and Retention",
+      "target_sp800_53_id": "si-12",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.14.08 derived from SP 800-53 SI-12."
+    },
+    {
+      "mapping_id": "sp800171r3-0153",
+      "source_control_id": "03.15.01",
+      "source_control_title": "Policy and Procedures",
+      "target_sp800_53_id": "sr-1",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.15.01 derived from SP 800-53 SR-01."
+    },
+    {
+      "mapping_id": "sp800171r3-0154",
+      "source_control_id": "03.17.01",
+      "source_control_title": "Supply Chain Risk Management Plan",
+      "target_sp800_53_id": "sr-2",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.17.01 derived from SP 800-53 SR-02."
+    },
+    {
+      "mapping_id": "sp800171r3-0155",
+      "source_control_id": "03.17.03",
+      "source_control_title": "Supply Chain Requirements and Processes",
+      "target_sp800_53_id": "sr-3",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.17.03 derived from SP 800-53 SR-03."
+    },
+    {
+      "mapping_id": "sp800171r3-0156",
+      "source_control_id": "03.17.02",
+      "source_control_title": "Acquisition Strategies, Tools, and Methods",
+      "target_sp800_53_id": "sr-5",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.17.02 derived from SP 800-53 SR-05."
+    },
+    {
+      "mapping_id": "sp800171r3-0157",
+      "source_control_id": "03.11.01",
+      "source_control_title": "Risk Assessment",
+      "target_sp800_53_id": "sr-6",
+      "target_granularity": "control",
+      "relationship": "subset-of",
+      "confidence": "high",
+      "rationale": "Official NIST CPRT SP 800-171 Rev 3 CUI requirement 03.11.01 derived from SP 800-53 SR-06."
+    }
+  ]
+}
