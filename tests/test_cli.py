@@ -65,7 +65,7 @@ def test_cli_rich_table_modes() -> None:
     for args in [
         ["info"],
         ["lookup", "AC-2", "--no-family"],
-        ["lookup", "NONEXISTENT-999"],
+        ["lookup", "AC-2", "--json"],
         ["transitive", "--from", "csf-1.1", "--to", "iso27001-2022", "--limit", "5"],
         ["coverage", "-b", "sp800-53b-low", "-f", "iso27001-2022"],
         ["diff", "--control", "AC-1"],

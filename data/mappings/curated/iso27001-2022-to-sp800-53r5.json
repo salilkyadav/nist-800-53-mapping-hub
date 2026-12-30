@@ -43,9 +43,9 @@
       "source_control_title": "Defined security roles and accountability",
       "target_sp800_53_id": "pm-2",
       "target_granularity": "control",
-      "relationship": "subset-of",
+      "relationship": "superset-of",
       "confidence": "high",
-      "rationale": "Assigning senior security leadership is a core element of defined security roles."
+      "rationale": "Defined security roles and accountability span the organization; appointing senior security leadership (PM-2) is one element of them."
     },
     {
       "mapping_id": "iso27001-0004",
@@ -103,9 +103,9 @@
       "source_control_title": "Liaison with regulatory and law-enforcement authorities",
       "target_sp800_53_id": "ir-6",
       "target_granularity": "control",
-      "relationship": "subset-of",
+      "relationship": "intersects-with",
       "confidence": "medium",
-      "rationale": "Incident reporting to external authorities operationalizes authority contact."
+      "rationale": "Incident reporting to external authorities overlaps with liaison with authorities, but liaison also covers ongoing regulatory contact outside incidents."
     },
     {
       "mapping_id": "iso27001-0010",
@@ -143,7 +143,7 @@
       "source_control_title": "Security integration within project lifecycle",
       "target_sp800_53_id": "sa-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Integrating security across system development and project lifecycles."
     },
@@ -273,7 +273,7 @@
       "source_control_title": "Access control policy and authorization rules",
       "target_sp800_53_id": "ac-1",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Access control policy and procedures establish authorization governance."
     },
@@ -283,7 +283,7 @@
       "source_control_title": "Access control policy and authorization rules",
       "target_sp800_53_id": "ac-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Access enforcement implements logical access rules."
     },
@@ -353,7 +353,7 @@
       "source_control_title": "Security clauses in supplier contracts",
       "target_sp800_53_id": "sa-4",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Acquisition process embeds security requirements into supplier contracts."
     },
@@ -433,7 +433,7 @@
       "source_control_title": "Incident response readiness and role assignment",
       "target_sp800_53_id": "ir-1",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Incident response policy and procedures establish response governance."
     },
@@ -443,7 +443,7 @@
       "source_control_title": "Incident response readiness and role assignment",
       "target_sp800_53_id": "ir-8",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Incident response plan defines roles, escalation, and procedures."
     },
@@ -603,7 +603,7 @@
       "source_control_title": "Integrity and retention of business records",
       "target_sp800_53_id": "si-12",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Information management and retention govern business record lifecycle."
     },
@@ -693,7 +693,7 @@
       "source_control_title": "Security obligations in employment contracts",
       "target_sp800_53_id": "ps-6",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Access agreements formalize employee security and confidentiality duties."
     },
@@ -703,7 +703,7 @@
       "source_control_title": "Ongoing security awareness and role training",
       "target_sp800_53_id": "at-2",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Literacy training and awareness cover general workforce security education."
     },
@@ -713,7 +713,7 @@
       "source_control_title": "Ongoing security awareness and role training",
       "target_sp800_53_id": "at-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Role-based training addresses specialized security responsibilities."
     },
@@ -753,7 +753,7 @@
       "source_control_title": "Non-disclosure and confidentiality agreements",
       "target_sp800_53_id": "ps-6",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Access agreements directly cover NDAs and confidentiality commitments."
     },
@@ -793,7 +793,7 @@
       "source_control_title": "Physical boundary barriers and perimeter controls",
       "target_sp800_53_id": "pe-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Physical access control establishes secure facility perimeters."
     },
@@ -803,7 +803,7 @@
       "source_control_title": "Controlled physical entry and visitor management",
       "target_sp800_53_id": "pe-2",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Physical access authorizations govern entry credentials."
     },
@@ -813,7 +813,7 @@
       "source_control_title": "Controlled physical entry and visitor management",
       "target_sp800_53_id": "pe-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Physical access control enforces badge entry and visitor escorting."
     },
@@ -823,7 +823,7 @@
       "source_control_title": "Physical security for offices and server rooms",
       "target_sp800_53_id": "pe-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Physical access control protects restricted rooms and computing areas."
     },
@@ -853,9 +853,9 @@
       "source_control_title": "Protection against environmental and natural hazards",
       "target_sp800_53_id": "pe-13",
       "target_granularity": "control",
-      "relationship": "subset-of",
+      "relationship": "superset-of",
       "confidence": "high",
-      "rationale": "Fire protection addresses a primary physical threat."
+      "rationale": "Protection against environmental and natural hazards covers fire plus other hazards; fire protection (PE-13) addresses one of them."
     },
     {
       "mapping_id": "iso27001-0085",
@@ -863,9 +863,9 @@
       "source_control_title": "Protection against environmental and natural hazards",
       "target_sp800_53_id": "pe-15",
       "target_granularity": "control",
-      "relationship": "subset-of",
+      "relationship": "superset-of",
       "confidence": "high",
-      "rationale": "Water damage protection addresses environmental hazards."
+      "rationale": "Protection against environmental and natural hazards covers water damage plus other hazards; water damage protection (PE-15) addresses one of them."
     },
     {
       "mapping_id": "iso27001-0086",
@@ -943,9 +943,9 @@
       "source_control_title": "Lifecycle handling and disposal of storage media",
       "target_sp800_53_id": "mp-2",
       "target_granularity": "control",
-      "relationship": "subset-of",
-      "confidence": "high",
-      "rationale": "Media access restricts handling of removable storage."
+      "relationship": "intersects-with",
+      "confidence": "medium",
+      "rationale": "Media access restrictions overlap with lifecycle handling of storage media, which also covers transport, reuse, and disposal."
     },
     {
       "mapping_id": "iso27001-0094",
@@ -953,7 +953,7 @@
       "source_control_title": "Lifecycle handling and disposal of storage media",
       "target_sp800_53_id": "mp-6",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Media sanitization governs secure disposal and reuse of storage media."
     },
@@ -963,9 +963,9 @@
       "source_control_title": "Resilient power, HVAC, and facility utilities",
       "target_sp800_53_id": "pe-9",
       "target_granularity": "control",
-      "relationship": "subset-of",
+      "relationship": "superset-of",
       "confidence": "high",
-      "rationale": "Power equipment and cabling protect electrical utilities."
+      "rationale": "Resilient facility utilities span power, HVAC, and other services; power equipment and cabling (PE-9) covers the power portion."
     },
     {
       "mapping_id": "iso27001-0096",
@@ -973,9 +973,9 @@
       "source_control_title": "Resilient power, HVAC, and facility utilities",
       "target_sp800_53_id": "pe-11",
       "target_granularity": "control",
-      "relationship": "subset-of",
+      "relationship": "superset-of",
       "confidence": "high",
-      "rationale": "Emergency power provides continuity during outages."
+      "rationale": "Resilient facility utilities span power, HVAC, and other services; emergency power (PE-11) covers continuity of power during outages."
     },
     {
       "mapping_id": "iso27001-0097",
@@ -983,9 +983,9 @@
       "source_control_title": "Resilient power, HVAC, and facility utilities",
       "target_sp800_53_id": "pe-14",
       "target_granularity": "control",
-      "relationship": "subset-of",
+      "relationship": "superset-of",
       "confidence": "high",
-      "rationale": "Environmental controls regulate temperature and humidity."
+      "rationale": "Resilient facility utilities span power, HVAC, and other services; environmental controls (PE-14) cover temperature and humidity."
     },
     {
       "mapping_id": "iso27001-0098",
@@ -993,7 +993,7 @@
       "source_control_title": "Physical protection of power and network cabling",
       "target_sp800_53_id": "pe-4",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Access control for transmission directly protects network cabling."
     },
@@ -1003,7 +1003,7 @@
       "source_control_title": "Physical protection of power and network cabling",
       "target_sp800_53_id": "pe-9",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Power equipment and cabling protect power distribution lines."
     },
@@ -1033,7 +1033,7 @@
       "source_control_title": "Sanitization prior to equipment disposal or reuse",
       "target_sp800_53_id": "mp-6",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Media sanitization ensures data cannot be recovered before disposal or reuse."
     },
@@ -1053,7 +1053,7 @@
       "source_control_title": "Hardening and protection of user endpoints",
       "target_sp800_53_id": "cm-6",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Configuration settings harden user endpoint devices."
     },
@@ -1073,7 +1073,7 @@
       "source_control_title": "Enforcement of logical data access restrictions",
       "target_sp800_53_id": "ac-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Access enforcement restricts information access per policy."
     },
@@ -1133,7 +1133,7 @@
       "source_control_title": "Vulnerability scanning and timely patch remediation",
       "target_sp800_53_id": "ra-5",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Vulnerability monitoring and scanning identifies technical flaws."
     },
@@ -1143,7 +1143,7 @@
       "source_control_title": "Vulnerability scanning and timely patch remediation",
       "target_sp800_53_id": "si-2",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Flaw remediation ensures timely patching of identified vulnerabilities."
     },
@@ -1153,7 +1153,7 @@
       "source_control_title": "Baseline configuration management and drift control",
       "target_sp800_53_id": "cm-2",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Baseline configuration establishes standard secure builds."
     },
@@ -1163,7 +1163,7 @@
       "source_control_title": "Baseline configuration management and drift control",
       "target_sp800_53_id": "cm-6",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Configuration settings enforce hardened parameters."
     },
@@ -1173,7 +1173,7 @@
       "source_control_title": "Timely deletion of unneeded personal and business data",
       "target_sp800_53_id": "si-12",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Information management and retention enforce secure deletion when no longer needed."
     },
@@ -1273,7 +1273,7 @@
       "source_control_title": "Security event logging and log integrity",
       "target_sp800_53_id": "au-2",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Event logging defines auditable security events."
     },
@@ -1283,7 +1283,7 @@
       "source_control_title": "Security event logging and log integrity",
       "target_sp800_53_id": "au-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Content of audit records specifies required log fields."
     },
@@ -1293,7 +1293,7 @@
       "source_control_title": "Security event logging and log integrity",
       "target_sp800_53_id": "au-9",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Protection of audit information preserves log integrity."
     },
@@ -1353,7 +1353,7 @@
       "source_control_title": "Controlled software installation on production hosts",
       "target_sp800_53_id": "cm-7",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Least functionality and allowlisting control installed software."
     },
@@ -1363,7 +1363,7 @@
       "source_control_title": "Controlled software installation on production hosts",
       "target_sp800_53_id": "cm-11",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "User-installed software controls govern unauthorized installations."
     },
@@ -1373,7 +1373,7 @@
       "source_control_title": "Network perimeter defense and traffic control",
       "target_sp800_53_id": "sc-7",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Boundary protection directly secures network perimeters and traffic flows."
     },
@@ -1403,7 +1403,7 @@
       "source_control_title": "Network segmentation and zone isolation",
       "target_sp800_53_id": "sc-7",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Boundary protection implements subnetworks and zone isolation."
     },
@@ -1433,7 +1433,7 @@
       "source_control_title": "Cryptographic policy and key lifecycle management",
       "target_sp800_53_id": "sc-12",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Cryptographic key establishment and management govern key lifecycle."
     },
@@ -1443,7 +1443,7 @@
       "source_control_title": "Cryptographic policy and key lifecycle management",
       "target_sp800_53_id": "sc-13",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Cryptographic protection mandates validated cryptographic algorithms."
     },
@@ -1453,7 +1453,7 @@
       "source_control_title": "Secure software development lifecycle governance",
       "target_sp800_53_id": "sa-3",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "System development life cycle integrates security into engineering."
     },
@@ -1463,7 +1463,7 @@
       "source_control_title": "Secure software development lifecycle governance",
       "target_sp800_53_id": "sa-15",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Development process, standards, and tools enforce secure SDLC."
     },
@@ -1473,7 +1473,7 @@
       "source_control_title": "Security requirements for custom and acquired apps",
       "target_sp800_53_id": "sa-4",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Acquisition process defines explicit application security requirements."
     },
@@ -1513,7 +1513,7 @@
       "source_control_title": "Secure coding standards and static code review",
       "target_sp800_53_id": "sa-11",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Developer testing and evaluation include SAST and code review."
     },
@@ -1533,7 +1533,7 @@
       "source_control_title": "Security testing prior to production release",
       "target_sp800_53_id": "sa-11",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "Developer testing and evaluation mandate pre-release security testing."
     },

@@ -313,7 +313,7 @@
       "source_control_title": "Documentation of AI architecture and model design",
       "target_sp800_53_id": "sa-5",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "System documentation records AI design, interfaces, and limitations."
     },
@@ -383,7 +383,7 @@
       "source_control_title": "Technical documentation for AI operators and auditors",
       "target_sp800_53_id": "sa-5",
       "target_granularity": "control",
-      "relationship": "equivalent-to",
+      "relationship": "intersects-with",
       "confidence": "high",
       "rationale": "System documentation provides operational and technical reference material."
     },

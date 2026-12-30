@@ -38,4 +38,12 @@ curl -fsSL "$FED_BASE/FedRAMP_rev5_LI-SaaS-baseline_profile.json" -o "$SRC_DIR/f
 echo "[5/5] Downloading official OSCAL v1.2.3 mapping-collection JSON Schema..."
 curl -fsSL "https://github.com/usnistgov/OSCAL/releases/download/v1.2.3/oscal_mapping_schema.json" -o "$ROOT_DIR/schemas/v1.2.3/oscal_mapping_schema.json"
 
-echo "Done. All official upstream sources downloaded to $SRC_DIR."
+echo "[verify] Checking downloaded sources against docs/source-checksums.sha256..."
+if (cd "$ROOT_DIR" && sha256sum --check --quiet docs/source-checksums.sha256); then
+  echo "All source checksums match."
+else
+  echo "WARNING: one or more downloaded sources differ from docs/source-checksums.sha256 (upstream may have changed)." >&2
+  exit 3
+fi
+
+echo "Done. Sources downloaded to $SRC_DIR."

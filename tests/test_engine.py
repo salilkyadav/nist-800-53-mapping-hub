@@ -40,7 +40,7 @@ def test_bidirectional_lookup(hub: MappingHub) -> None:
     assert any(r.target_sp800_53_id == "ac-2" for r in iso_res)
 
     # Prefix reverse lookup
-    csf_prefix = hub.lookup_by_framework("csf-2.0", "GV.OC")
+    csf_prefix = hub.lookup_by_framework("csf-2.0", "GV.OC*")
     assert len(csf_prefix) > 0
 
 

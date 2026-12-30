@@ -40,7 +40,6 @@ dependencies = [
   "click>=8.1",
   "jsonschema>=4.20",
   "openpyxl>=3.1",
-  "pyyaml>=6.0",
   "regex>=2024.0",
   "rich>=13.0",
 ]

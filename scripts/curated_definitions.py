@@ -19,7 +19,7 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("pm-1", "intersects-with", "high", "Organization-wide security program policy aligns with ISMS policy governance."),
     ]),
     ("A.5.2", "Defined security roles and accountability", [
-        ("pm-2", "subset-of", "high", "Assigning senior security leadership is a core element of defined security roles."),
+        ("pm-2", "superset-of", "high", "Defined security roles and accountability span the organization; appointing senior security leadership (PM-2) is one element of them."),
         ("ps-2", "intersects-with", "medium", "Position risk designation supports allocating security responsibilities."),
     ]),
     ("A.5.3", "Separation of conflicting duties", [
@@ -31,7 +31,7 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
     ]),
     ("A.5.5", "Liaison with regulatory and law-enforcement authorities", [
         ("pm-15", "intersects-with", "medium", "Maintaining external security group contacts supports regulatory and authority liaison."),
-        ("ir-6", "subset-of", "medium", "Incident reporting to external authorities operationalizes authority contact."),
+        ("ir-6", "intersects-with", "medium", "Incident reporting to external authorities overlaps with liaison with authorities, but liaison also covers ongoing regulatory contact outside incidents."),
     ]),
     ("A.5.6", "Engagement with security forums and peer groups", [
         ("pm-15", "equivalent-to", "high", "Both require maintaining active contact with security groups and associations."),
@@ -41,7 +41,7 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("ra-10", "intersects-with", "medium", "Threat hunting complements proactive threat intelligence analysis."),
     ]),
     ("A.5.8", "Security integration within project lifecycle", [
-        ("sa-3", "equivalent-to", "high", "Integrating security across system development and project lifecycles."),
+        ("sa-3", "intersects-with", "high", "Integrating security across system development and project lifecycles."),
         ("pm-32", "intersects-with", "medium", "Purposing and project-level risk consideration align with project security."),
     ]),
     ("A.5.9", "Inventory of information and supporting assets", [
@@ -68,8 +68,8 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("ca-3", "intersects-with", "high", "Information exchange agreements govern inter-organizational data transfers."),
     ]),
     ("A.5.15", "Access control policy and authorization rules", [
-        ("ac-1", "equivalent-to", "high", "Access control policy and procedures establish authorization governance."),
-        ("ac-3", "equivalent-to", "high", "Access enforcement implements logical access rules."),
+        ("ac-1", "intersects-with", "high", "Access control policy and procedures establish authorization governance."),
+        ("ac-3", "intersects-with", "high", "Access enforcement implements logical access rules."),
     ]),
     ("A.5.16", "End-to-end digital identity lifecycle", [
         ("ia-1", "intersects-with", "high", "Identification and authentication policy governs identity lifecycle."),
@@ -86,7 +86,7 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("sr-2", "intersects-with", "high", "Supply chain risk management plan operationalizes supplier risk controls."),
     ]),
     ("A.5.20", "Security clauses in supplier contracts", [
-        ("sa-4", "equivalent-to", "high", "Acquisition process embeds security requirements into supplier contracts."),
+        ("sa-4", "intersects-with", "high", "Acquisition process embeds security requirements into supplier contracts."),
         ("sr-3", "intersects-with", "high", "Supply chain controls enforce contractual security obligations."),
     ]),
     ("A.5.21", "Managing risk across ICT supply chains", [
@@ -102,8 +102,8 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("cm-2", "intersects-with", "medium", "Baseline configuration governs secure cloud configuration and exit."),
     ]),
     ("A.5.24", "Incident response readiness and role assignment", [
-        ("ir-1", "equivalent-to", "high", "Incident response policy and procedures establish response governance."),
-        ("ir-8", "equivalent-to", "high", "Incident response plan defines roles, escalation, and procedures."),
+        ("ir-1", "intersects-with", "high", "Incident response policy and procedures establish response governance."),
+        ("ir-8", "intersects-with", "high", "Incident response plan defines roles, escalation, and procedures."),
     ]),
     ("A.5.25", "Triage and classification of security events", [
         ("ir-4", "subset-of", "high", "Incident handling includes event triage, analysis, and classification."),
@@ -137,7 +137,7 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
     ]),
     ("A.5.33", "Integrity and retention of business records", [
         ("au-11", "intersects-with", "high", "Audit record retention protects evidentiary logs."),
-        ("si-12", "equivalent-to", "high", "Information management and retention govern business record lifecycle."),
+        ("si-12", "intersects-with", "high", "Information management and retention govern business record lifecycle."),
     ]),
     ("A.5.34", "Personal data protection and privacy compliance", [
         ("pt-2", "equivalent-to", "high", "Authority to process PII enforces lawful personal data handling."),
@@ -159,11 +159,11 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("ps-3", "equivalent-to", "high", "Personnel screening directly maps to pre-employment background checks."),
     ]),
     ("A.6.2", "Security obligations in employment contracts", [
-        ("ps-6", "equivalent-to", "high", "Access agreements formalize employee security and confidentiality duties."),
+        ("ps-6", "intersects-with", "high", "Access agreements formalize employee security and confidentiality duties."),
     ]),
     ("A.6.3", "Ongoing security awareness and role training", [
-        ("at-2", "equivalent-to", "high", "Literacy training and awareness cover general workforce security education."),
-        ("at-3", "equivalent-to", "high", "Role-based training addresses specialized security responsibilities."),
+        ("at-2", "intersects-with", "high", "Literacy training and awareness cover general workforce security education."),
+        ("at-3", "intersects-with", "high", "Role-based training addresses specialized security responsibilities."),
     ]),
     ("A.6.4", "Sanctions process for security policy violations", [
         ("ps-8", "equivalent-to", "high", "Personnel sanctions directly implement disciplinary processes for violations."),
@@ -173,7 +173,7 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("ps-6", "intersects-with", "medium", "Access agreements define post-employment non-disclosure duties."),
     ]),
     ("A.6.6", "Non-disclosure and confidentiality agreements", [
-        ("ps-6", "equivalent-to", "high", "Access agreements directly cover NDAs and confidentiality commitments."),
+        ("ps-6", "intersects-with", "high", "Access agreements directly cover NDAs and confidentiality commitments."),
     ]),
     ("A.6.7", "Security controls for remote and hybrid work", [
         ("ac-17", "equivalent-to", "high", "Remote access controls govern telework and remote connections."),
@@ -184,22 +184,22 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
     ]),
     # Theme A.7: Physical (14 controls)
     ("A.7.1", "Physical boundary barriers and perimeter controls", [
-        ("pe-3", "equivalent-to", "high", "Physical access control establishes secure facility perimeters."),
+        ("pe-3", "intersects-with", "high", "Physical access control establishes secure facility perimeters."),
     ]),
     ("A.7.2", "Controlled physical entry and visitor management", [
-        ("pe-2", "equivalent-to", "high", "Physical access authorizations govern entry credentials."),
-        ("pe-3", "equivalent-to", "high", "Physical access control enforces badge entry and visitor escorting."),
+        ("pe-2", "intersects-with", "high", "Physical access authorizations govern entry credentials."),
+        ("pe-3", "intersects-with", "high", "Physical access control enforces badge entry and visitor escorting."),
     ]),
     ("A.7.3", "Physical security for offices and server rooms", [
-        ("pe-3", "equivalent-to", "high", "Physical access control protects restricted rooms and computing areas."),
+        ("pe-3", "intersects-with", "high", "Physical access control protects restricted rooms and computing areas."),
         ("pe-5", "intersects-with", "medium", "Access control for output devices protects sensitive areas."),
     ]),
     ("A.7.4", "Continuous physical intrusion monitoring", [
         ("pe-6", "equivalent-to", "high", "Monitoring physical access directly maps to surveillance and intrusion detection."),
     ]),
     ("A.7.5", "Protection against environmental and natural hazards", [
-        ("pe-13", "subset-of", "high", "Fire protection addresses a primary physical threat."),
-        ("pe-15", "subset-of", "high", "Water damage protection addresses environmental hazards."),
+        ("pe-13", "superset-of", "high", "Protection against environmental and natural hazards covers fire plus other hazards; fire protection (PE-13) addresses one of them."),
+        ("pe-15", "superset-of", "high", "Protection against environmental and natural hazards covers water damage plus other hazards; water damage protection (PE-15) addresses one of them."),
     ]),
     ("A.7.6", "Operating rules inside restricted physical areas", [
         ("pe-3", "intersects-with", "high", "Physical access controls govern behavior in restricted zones."),
@@ -217,35 +217,35 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("mp-5", "intersects-with", "high", "Media transport protects portable devices and storage outside facilities."),
     ]),
     ("A.7.10", "Lifecycle handling and disposal of storage media", [
-        ("mp-2", "subset-of", "high", "Media access restricts handling of removable storage."),
-        ("mp-6", "equivalent-to", "high", "Media sanitization governs secure disposal and reuse of storage media."),
+        ("mp-2", "intersects-with", "medium", "Media access restrictions overlap with lifecycle handling of storage media, which also covers transport, reuse, and disposal."),
+        ("mp-6", "intersects-with", "high", "Media sanitization governs secure disposal and reuse of storage media."),
     ]),
     ("A.7.11", "Resilient power, HVAC, and facility utilities", [
-        ("pe-9", "subset-of", "high", "Power equipment and cabling protect electrical utilities."),
-        ("pe-11", "subset-of", "high", "Emergency power provides continuity during outages."),
-        ("pe-14", "subset-of", "high", "Environmental controls regulate temperature and humidity."),
+        ("pe-9", "superset-of", "high", "Resilient facility utilities span power, HVAC, and other services; power equipment and cabling (PE-9) covers the power portion."),
+        ("pe-11", "superset-of", "high", "Resilient facility utilities span power, HVAC, and other services; emergency power (PE-11) covers continuity of power during outages."),
+        ("pe-14", "superset-of", "high", "Resilient facility utilities span power, HVAC, and other services; environmental controls (PE-14) cover temperature and humidity."),
     ]),
     ("A.7.12", "Physical protection of power and network cabling", [
-        ("pe-4", "equivalent-to", "high", "Access control for transmission directly protects network cabling."),
-        ("pe-9", "equivalent-to", "high", "Power equipment and cabling protect power distribution lines."),
+        ("pe-4", "intersects-with", "high", "Access control for transmission directly protects network cabling."),
+        ("pe-9", "intersects-with", "high", "Power equipment and cabling protect power distribution lines."),
     ]),
     ("A.7.13", "Preventive and controlled hardware maintenance", [
         ("ma-2", "equivalent-to", "high", "Controlled maintenance governs authorized hardware servicing."),
         ("ma-5", "intersects-with", "medium", "Maintenance personnel controls vet and supervise technicians."),
     ]),
     ("A.7.14", "Sanitization prior to equipment disposal or reuse", [
-        ("mp-6", "equivalent-to", "high", "Media sanitization ensures data cannot be recovered before disposal or reuse."),
+        ("mp-6", "intersects-with", "high", "Media sanitization ensures data cannot be recovered before disposal or reuse."),
     ]),
     # Theme A.8: Technological (34 controls)
     ("A.8.1", "Hardening and protection of user endpoints", [
         ("ac-19", "intersects-with", "high", "Mobile device access control governs endpoint protection."),
-        ("cm-6", "equivalent-to", "high", "Configuration settings harden user endpoint devices."),
+        ("cm-6", "intersects-with", "high", "Configuration settings harden user endpoint devices."),
     ]),
     ("A.8.2", "Restricted allocation and oversight of admin privileges", [
         ("ac-6", "equivalent-to", "high", "Least privilege directly restricts and audits privileged access."),
     ]),
     ("A.8.3", "Enforcement of logical data access restrictions", [
-        ("ac-3", "equivalent-to", "high", "Access enforcement restricts information access per policy."),
+        ("ac-3", "intersects-with", "high", "Access enforcement restricts information access per policy."),
     ]),
     ("A.8.4", "Access control for source code repositories", [
         ("cm-5", "equivalent-to", "high", "Access restrictions for change protect source code and build artifacts."),
@@ -261,15 +261,15 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("si-3", "equivalent-to", "high", "Malicious code protection directly implements anti-malware controls."),
     ]),
     ("A.8.8", "Vulnerability scanning and timely patch remediation", [
-        ("ra-5", "equivalent-to", "high", "Vulnerability monitoring and scanning identifies technical flaws."),
-        ("si-2", "equivalent-to", "high", "Flaw remediation ensures timely patching of identified vulnerabilities."),
+        ("ra-5", "intersects-with", "high", "Vulnerability monitoring and scanning identifies technical flaws."),
+        ("si-2", "intersects-with", "high", "Flaw remediation ensures timely patching of identified vulnerabilities."),
     ]),
     ("A.8.9", "Baseline configuration management and drift control", [
-        ("cm-2", "equivalent-to", "high", "Baseline configuration establishes standard secure builds."),
-        ("cm-6", "equivalent-to", "high", "Configuration settings enforce hardened parameters."),
+        ("cm-2", "intersects-with", "high", "Baseline configuration establishes standard secure builds."),
+        ("cm-6", "intersects-with", "high", "Configuration settings enforce hardened parameters."),
     ]),
     ("A.8.10", "Timely deletion of unneeded personal and business data", [
-        ("si-12", "equivalent-to", "high", "Information management and retention enforce secure deletion when no longer needed."),
+        ("si-12", "intersects-with", "high", "Information management and retention enforce secure deletion when no longer needed."),
         ("mp-6", "intersects-with", "medium", "Media sanitization destroys residual data on storage."),
     ]),
     ("A.8.11", "Data anonymization, pseudonymization, and masking", [
@@ -289,9 +289,9 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("cp-10", "intersects-with", "medium", "Recovery mechanisms rely on redundant infrastructure."),
     ]),
     ("A.8.15", "Security event logging and log integrity", [
-        ("au-2", "equivalent-to", "high", "Event logging defines auditable security events."),
-        ("au-3", "equivalent-to", "high", "Content of audit records specifies required log fields."),
-        ("au-9", "equivalent-to", "high", "Protection of audit information preserves log integrity."),
+        ("au-2", "intersects-with", "high", "Event logging defines auditable security events."),
+        ("au-3", "intersects-with", "high", "Content of audit records specifies required log fields."),
+        ("au-9", "intersects-with", "high", "Protection of audit information preserves log integrity."),
     ]),
     ("A.8.16", "Continuous security monitoring and anomaly detection", [
         ("si-4", "equivalent-to", "high", "System monitoring directly covers anomalous behavior detection and alerting."),
@@ -305,33 +305,33 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("cm-7", "intersects-with", "high", "Least functionality disables or restricts unnecessary system tools."),
     ]),
     ("A.8.19", "Controlled software installation on production hosts", [
-        ("cm-7", "equivalent-to", "high", "Least functionality and allowlisting control installed software."),
-        ("cm-11", "equivalent-to", "high", "User-installed software controls govern unauthorized installations."),
+        ("cm-7", "intersects-with", "high", "Least functionality and allowlisting control installed software."),
+        ("cm-11", "intersects-with", "high", "User-installed software controls govern unauthorized installations."),
     ]),
     ("A.8.20", "Network perimeter defense and traffic control", [
-        ("sc-7", "equivalent-to", "high", "Boundary protection directly secures network perimeters and traffic flows."),
+        ("sc-7", "intersects-with", "high", "Boundary protection directly secures network perimeters and traffic flows."),
     ]),
     ("A.8.21", "Security requirements for network transport services", [
         ("sc-7", "intersects-with", "high", "Boundary protection enforces security on network services."),
         ("sa-9", "intersects-with", "medium", "External system services govern managed network service SLAs."),
     ]),
     ("A.8.22", "Network segmentation and zone isolation", [
-        ("sc-7", "equivalent-to", "high", "Boundary protection implements subnetworks and zone isolation."),
+        ("sc-7", "intersects-with", "high", "Boundary protection implements subnetworks and zone isolation."),
         ("ac-4", "intersects-with", "high", "Information flow enforcement controls inter-segment traffic."),
     ]),
     ("A.8.23", "Outbound web content filtering and DNS protection", [
         ("sc-7", "subset-of", "high", "Boundary protection includes outbound proxy and web filtering."),
     ]),
     ("A.8.24", "Cryptographic policy and key lifecycle management", [
-        ("sc-12", "equivalent-to", "high", "Cryptographic key establishment and management govern key lifecycle."),
-        ("sc-13", "equivalent-to", "high", "Cryptographic protection mandates validated cryptographic algorithms."),
+        ("sc-12", "intersects-with", "high", "Cryptographic key establishment and management govern key lifecycle."),
+        ("sc-13", "intersects-with", "high", "Cryptographic protection mandates validated cryptographic algorithms."),
     ]),
     ("A.8.25", "Secure software development lifecycle governance", [
-        ("sa-3", "equivalent-to", "high", "System development life cycle integrates security into engineering."),
-        ("sa-15", "equivalent-to", "high", "Development process, standards, and tools enforce secure SDLC."),
+        ("sa-3", "intersects-with", "high", "System development life cycle integrates security into engineering."),
+        ("sa-15", "intersects-with", "high", "Development process, standards, and tools enforce secure SDLC."),
     ]),
     ("A.8.26", "Security requirements for custom and acquired apps", [
-        ("sa-4", "equivalent-to", "high", "Acquisition process defines explicit application security requirements."),
+        ("sa-4", "intersects-with", "high", "Acquisition process defines explicit application security requirements."),
         ("sa-8", "intersects-with", "high", "Security and privacy engineering principles guide app requirements."),
     ]),
     ("A.8.27", "Secure system architecture and design principles", [
@@ -339,11 +339,11 @@ ISO_27001_2022_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("pl-8", "intersects-with", "high", "Security and privacy architectures align enterprise design."),
     ]),
     ("A.8.28", "Secure coding standards and static code review", [
-        ("sa-11", "equivalent-to", "high", "Developer testing and evaluation include SAST and code review."),
+        ("sa-11", "intersects-with", "high", "Developer testing and evaluation include SAST and code review."),
         ("sa-15", "subset-of", "high", "Development standards require secure coding practices."),
     ]),
     ("A.8.29", "Security testing prior to production release", [
-        ("sa-11", "equivalent-to", "high", "Developer testing and evaluation mandate pre-release security testing."),
+        ("sa-11", "intersects-with", "high", "Developer testing and evaluation mandate pre-release security testing."),
         ("ca-8", "intersects-with", "medium", "Penetration testing validates security posture of high-risk releases."),
     ]),
     ("A.8.30", "Oversight of outsourced software development", [
@@ -435,7 +435,7 @@ ISO_42001_2023_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("sa-4", "equivalent-to", "high", "Acquisition and requirements specification capture AI safety/security needs."),
     ]),
     ("A.6.2.3", "Documentation of AI architecture and model design", [
-        ("sa-5", "equivalent-to", "high", "System documentation records AI design, interfaces, and limitations."),
+        ("sa-5", "intersects-with", "high", "System documentation records AI design, interfaces, and limitations."),
         ("pl-8", "intersects-with", "medium", "Security architecture documents AI system boundaries."),
     ]),
     ("A.6.2.4", "Verification and validation testing of AI models", [
@@ -450,7 +450,7 @@ ISO_42001_2023_MAPPINGS: list[tuple[str, str, list[tuple[str, str, str, str]]]] 
         ("si-4", "intersects-with", "high", "System monitoring detects adversarial inputs and anomalous behavior."),
     ]),
     ("A.6.2.7", "Technical documentation for AI operators and auditors", [
-        ("sa-5", "equivalent-to", "high", "System documentation provides operational and technical reference material."),
+        ("sa-5", "intersects-with", "high", "System documentation provides operational and technical reference material."),
     ]),
     ("A.6.2.8", "Audit logging of AI decisions and runtime events", [
         ("au-2", "equivalent-to", "high", "Event logging captures auditable AI inference and administrative events."),
@@ -591,5 +591,38 @@ AI_RMF_1_0_CATEGORY_DEFAULTS: dict[str, list[tuple[str, str, str, str]]] = {
     "MANAGE_4": [
         ("ca-7", "intersects-with", "high", "Post-deployment risk treatment and feedback loops align with continuous monitoring."),
         ("ir-8", "intersects-with", "medium", "Incident response plans govern communication and recovery from AI harms."),
+    ],
+}
+
+# Subcategory-level overrides where the category default does not fit the subcategory outcome.
+# Format: subcategory id -> [(sp800_53_id, relationship, confidence, rationale), ...]
+AI_RMF_1_0_SUBCATEGORY_OVERRIDES: dict[str, list[tuple[str, str, str, str]]] = {
+    "GOVERN_1.6": [
+        ("cm-8", "intersects-with", "high", "Inventorying AI systems aligns with maintaining a system component inventory."),
+        ("pm-5", "intersects-with", "medium", "An organization-wide system inventory supports the AI system inventory."),
+    ],
+    "GOVERN_1.7": [
+        ("mp-6", "intersects-with", "medium", "Safe decommissioning includes sanitizing media and data held by retired AI systems."),
+        ("sa-22", "intersects-with", "medium", "Managing unsupported components addresses risks when AI systems or components are phased out."),
+    ],
+    "GOVERN_2.2": [
+        ("at-2", "intersects-with", "high", "AI risk management training for personnel aligns with literacy training and awareness."),
+        ("at-3", "intersects-with", "high", "Role-based training equips personnel and partners for AI risk duties."),
+    ],
+    "GOVERN_6.2": [
+        ("cp-2", "intersects-with", "medium", "Contingency planning covers fallback processes for failures in third-party AI systems."),
+        ("sa-9", "intersects-with", "medium", "External system services govern reliance on third-party AI providers."),
+    ],
+    "MANAGE_2.4": [
+        ("ir-4", "intersects-with", "medium", "Incident handling includes mechanisms to contain or stop systems that behave unexpectedly."),
+        ("cp-2", "intersects-with", "low", "Contingency planning defines fallback operation when an AI system is disengaged."),
+    ],
+    "MEASURE_2.10": [
+        ("ra-8", "intersects-with", "high", "Privacy impact assessments examine privacy risks of systems, including AI systems."),
+        ("pt-3", "intersects-with", "medium", "Processing purposes constrain how AI systems use personally identifiable information."),
+    ],
+    "MEASURE_3.3": [
+        ("ir-6", "intersects-with", "medium", "Feedback and appeal channels overlap with reporting mechanisms for problems and incidents."),
+        ("pm-15", "intersects-with", "low", "External contact channels support feedback from users and impacted communities."),
     ],
 }

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import csv
 import json
 from dataclasses import dataclass, field
 
@@ -12,7 +13,7 @@ from .models import (
     VALID_PROVENANCE_CLASSES,
     VALID_RELATIONSHIPS,
 )
-from .oscal import validate_oscal_mapping_document
+from .oscal import CUSTOM_PROP_NS, validate_oscal_mapping_document
 
 
 @dataclass
@@ -116,4 +117,92 @@ def run_integrity_checks(hub: MappingHub, validate_oscal_exports: bool = True) -
                 for e in errs:
                     report.errors.append(f"OSCAL schema error in {ofile.name}: {e}")
 
+    _check_equivalence_uniqueness(hub, report)
+    _check_export_consistency(hub, report)
     return report
+
+
+def _check_equivalence_uniqueness(hub: MappingHub, report: IntegrityReport) -> None:
+    """A curated control cannot be equivalent to several distinct controls on the other side."""
+    by_source: dict[tuple[str, str], set[str]] = {}
+    by_target: dict[tuple[str, str], set[str]] = {}
+    for rec in hub.records:
+        if rec.provenance_class != "curated" or rec.relationship not in ("equivalent-to", "equal"):
+            continue
+        by_source.setdefault((rec.framework_id, rec.source_control_id), set()).add(rec.target_sp800_53_id)
+        by_target.setdefault((rec.framework_id, rec.target_sp800_53_id), set()).add(rec.source_control_id)
+    for (fw, sid), targets in sorted(by_source.items()):
+        if len(targets) > 1:
+            report.errors.append(
+                f"{fw} {sid}: marked equivalent-to multiple SP 800-53 controls ({', '.join(sorted(targets))})"
+            )
+    for (fw, tid), sources in sorted(by_target.items()):
+        if len(sources) > 1:
+            report.errors.append(
+                f"{fw} -> {tid}: multiple source controls marked equivalent-to it ({', '.join(sorted(sources))})"
+            )
+
+
+def _walk_props(node: object) -> list[dict]:
+    found: list[dict] = []
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if key == "props" and isinstance(value, list):
+                found.extend(p for p in value if isinstance(p, dict))
+            found.extend(_walk_props(value))
+    elif isinstance(node, list):
+        for item in node:
+            found.extend(_walk_props(item))
+    return found
+
+
+def _check_export_consistency(hub: MappingHub, report: IntegrityReport) -> None:
+    """Check that committed CSV and OSCAL exports match the canonical mapping records."""
+    expected = {r.mapping_id: r for r in hub.records}
+    csv_path = hub.data_dir / "exports" / "csv" / "all-mappings.csv"
+    if not csv_path.exists():
+        report.errors.append(f"Combined CSV export missing at {csv_path}")
+    else:
+        with csv_path.open('r', encoding='utf-8', newline='') as f:
+            rows = list(csv.DictReader(f))
+        seen = set()
+        for row in rows:
+            mid = row.get("mapping_id", "")
+            seen.add(mid)
+            rec = expected.get(mid)
+            if rec is None:
+                report.errors.append(f"CSV export contains unknown mapping_id '{mid}'")
+                continue
+            for col in ("source_control_id", "target_sp800_53_id", "relationship", "confidence", "rationale"):
+                if row.get(col) != getattr(rec, col):
+                    report.errors.append(f"CSV export out of date for {mid}: column '{col}' differs")
+        for mid in sorted(set(expected) - seen):
+            report.errors.append(f"CSV export missing mapping_id '{mid}'")
+
+    oscal_dir = hub.data_dir / "exports" / "oscal"
+    if not oscal_dir.is_dir():
+        return
+    oscal_ids: set[str] = set()
+    for ofile in sorted(oscal_dir.glob("*.json")):
+        with ofile.open('r', encoding='utf-8') as f:
+            mc = json.load(f).get("mapping-collection", {})
+        mappings = mc.get("mappings", [])
+        if isinstance(mappings, list) and len(mappings) == 1:
+            report.errors.append(
+                f"{ofile.name}: a one-item 'mappings' array is rejected by oscal-cli 3.2.0; emit the single mapping as an object"
+            )
+        entries = mappings if isinstance(mappings, list) else [mappings]
+        for prop in _walk_props(mc):
+            if prop.get("ns") != CUSTOM_PROP_NS:
+                report.errors.append(
+                    f"{ofile.name}: custom property '{prop.get('name')}' lacks the namespace {CUSTOM_PROP_NS}"
+                )
+                break
+        for entry in entries:
+            for m in entry.get("maps", []):
+                for src in m.get("sources", []):
+                    oscal_ids.add(src.get("id-ref", ""))
+    known_sources = {r.source_control_id for r in hub.records}
+    known_sources |= {"SP_800_171_" + s for s in known_sources}
+    for sid in sorted(oscal_ids - known_sources):
+        report.errors.append(f"OSCAL exports reference unknown source id '{sid}'")

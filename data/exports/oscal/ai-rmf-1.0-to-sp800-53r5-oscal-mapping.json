@@ -623,7 +623,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "pm-1",
+              "id-ref": "cm-8",
               "props": [
                 {
                   "name": "target-granularity",
@@ -660,7 +660,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+          "remarks": "Inventorying AI systems aligns with maintaining a system component inventory."
         },
         {
           "uuid": "6af53723-4f0f-5aa3-8236-39cfe39a190b",
@@ -675,7 +675,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "pl-1",
+              "id-ref": "pm-5",
               "props": [
                 {
                   "name": "target-granularity",
@@ -712,7 +712,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Formal policy and procedure governance supports AI risk management policies."
+          "remarks": "An organization-wide system inventory supports the AI system inventory."
         },
         {
           "uuid": "8c1b89fa-69b4-53fc-b89f-2769ef398128",
@@ -727,59 +727,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "pm-1",
-              "props": [
-                {
-                  "name": "target-granularity",
-                  "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-                  "value": "control"
-                }
-              ]
-            }
-          ],
-          "props": [
-            {
-              "name": "provenance-class",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "curated"
-            },
-            {
-              "name": "confidence",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "high"
-            },
-            {
-              "name": "source-document",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "Author-Curated NIST AI RMF 1.0 (using official NIST OSCAL catalog IDs) to NIST SP 800-53 Rev 5.2.0 Crosswalk"
-            },
-            {
-              "name": "source-version",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "1.0.0"
-            },
-            {
-              "name": "retrieved-date",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "2026-12-30"
-            }
-          ],
-          "remarks": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
-        },
-        {
-          "uuid": "641e126d-afd8-5662-b3fc-a52741ce39bb",
-          "relationship": "intersects-with",
-          "sources": [
-            {
-              "type": "control",
-              "id-ref": "GOVERN_1.7",
-              "remarks": "GOVERN 1.7: Processes and procedures are in place for decommissioning and phasing out of AI systems safely and in a manner that does not increase risks "
-            }
-          ],
-          "targets": [
-            {
-              "type": "control",
-              "id-ref": "pl-1",
+              "id-ref": "mp-6",
               "props": [
                 {
                   "name": "target-granularity",
@@ -816,7 +764,59 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Formal policy and procedure governance supports AI risk management policies."
+          "remarks": "Safe decommissioning includes sanitizing media and data held by retired AI systems."
+        },
+        {
+          "uuid": "641e126d-afd8-5662-b3fc-a52741ce39bb",
+          "relationship": "intersects-with",
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "GOVERN_1.7",
+              "remarks": "GOVERN 1.7: Processes and procedures are in place for decommissioning and phasing out of AI systems safely and in a manner that does not increase risks "
+            }
+          ],
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "sa-22",
+              "props": [
+                {
+                  "name": "target-granularity",
+                  "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+                  "value": "control"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "name": "provenance-class",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "curated"
+            },
+            {
+              "name": "confidence",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "medium"
+            },
+            {
+              "name": "source-document",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "Author-Curated NIST AI RMF 1.0 (using official NIST OSCAL catalog IDs) to NIST SP 800-53 Rev 5.2.0 Crosswalk"
+            },
+            {
+              "name": "source-version",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "1.0.0"
+            },
+            {
+              "name": "retrieved-date",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "2026-12-30"
+            }
+          ],
+          "remarks": "Managing unsupported components addresses risks when AI systems or components are phased out."
         },
         {
           "uuid": "e7724e87-8ecf-5843-9b67-e5d32ad99c17",
@@ -935,7 +935,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "pm-2",
+              "id-ref": "at-2",
               "props": [
                 {
                   "name": "target-granularity",
@@ -972,7 +972,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Accountability structures for AI risk parallel senior security leadership roles."
+          "remarks": "AI risk management training for personnel aligns with literacy training and awareness."
         },
         {
           "uuid": "7c589a15-b97d-5dcc-9855-f3f034de22fd",
@@ -1006,7 +1006,7 @@
             {
               "name": "confidence",
               "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "medium"
+              "value": "high"
             },
             {
               "name": "source-document",
@@ -1024,7 +1024,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Role-based training equips personnel for AI governance duties."
+          "remarks": "Role-based training equips personnel and partners for AI risk duties."
         },
         {
           "uuid": "7a617438-cec7-53f3-bead-9cc2642c755d",
@@ -1975,7 +1975,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "sr-1",
+              "id-ref": "cp-2",
               "props": [
                 {
                   "name": "target-granularity",
@@ -1994,7 +1994,7 @@
             {
               "name": "confidence",
               "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "high"
+              "value": "medium"
             },
             {
               "name": "source-document",
@@ -2012,7 +2012,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Third-party AI software and data risk policies align with supply chain risk management."
+          "remarks": "Contingency planning covers fallback processes for failures in third-party AI systems."
         },
         {
           "uuid": "e8067590-fcec-5285-9800-aafecbb83ccd",
@@ -2046,7 +2046,7 @@
             {
               "name": "confidence",
               "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "high"
+              "value": "medium"
             },
             {
               "name": "source-document",
@@ -2064,7 +2064,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "External system services govern third-party AI providers."
+          "remarks": "External system services govern reliance on third-party AI providers."
         },
         {
           "uuid": "d85ef491-f7d7-594a-a6ab-18893187ae77",
@@ -2807,58 +2807,6 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "ra-7",
-              "props": [
-                {
-                  "name": "target-granularity",
-                  "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-                  "value": "control"
-                }
-              ]
-            }
-          ],
-          "props": [
-            {
-              "name": "provenance-class",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "curated"
-            },
-            {
-              "name": "confidence",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "high"
-            },
-            {
-              "name": "source-document",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "Author-Curated NIST AI RMF 1.0 (using official NIST OSCAL catalog IDs) to NIST SP 800-53 Rev 5.2.0 Crosswalk"
-            },
-            {
-              "name": "source-version",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "1.0.0"
-            },
-            {
-              "name": "retrieved-date",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "2026-12-30"
-            }
-          ],
-          "remarks": "Planning and executing risk mitigations aligns with risk response."
-        },
-        {
-          "uuid": "eca3d40f-8bf9-5ad7-88cb-559f4b556462",
-          "relationship": "intersects-with",
-          "sources": [
-            {
-              "type": "control",
-              "id-ref": "MANAGE_2.4",
-              "remarks": "MANAGE 2.4: Mechanisms are in place and applied, responsibilities are assigned and understood to supersede, disengage, or deactivate AI systems that dem"
-            }
-          ],
-          "targets": [
-            {
-              "type": "control",
               "id-ref": "ir-4",
               "props": [
                 {
@@ -2896,7 +2844,59 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Incident handling provides mechanisms to suspend or remediate failing AI systems."
+          "remarks": "Incident handling includes mechanisms to contain or stop systems that behave unexpectedly."
+        },
+        {
+          "uuid": "eca3d40f-8bf9-5ad7-88cb-559f4b556462",
+          "relationship": "intersects-with",
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "MANAGE_2.4",
+              "remarks": "MANAGE 2.4: Mechanisms are in place and applied, responsibilities are assigned and understood to supersede, disengage, or deactivate AI systems that dem"
+            }
+          ],
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "cp-2",
+              "props": [
+                {
+                  "name": "target-granularity",
+                  "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+                  "value": "control"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "name": "provenance-class",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "curated"
+            },
+            {
+              "name": "confidence",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "low"
+            },
+            {
+              "name": "source-document",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "Author-Curated NIST AI RMF 1.0 (using official NIST OSCAL catalog IDs) to NIST SP 800-53 Rev 5.2.0 Crosswalk"
+            },
+            {
+              "name": "source-version",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "1.0.0"
+            },
+            {
+              "name": "retrieved-date",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "2026-12-30"
+            }
+          ],
+          "remarks": "Contingency planning defines fallback operation when an AI system is disengaged."
         },
         {
           "uuid": "7efbcd24-63d7-5837-955e-8719eb12c126",
@@ -6551,7 +6551,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "sa-11",
+              "id-ref": "ra-8",
               "props": [
                 {
                   "name": "target-granularity",
@@ -6588,7 +6588,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+          "remarks": "Privacy impact assessments examine privacy risks of systems, including AI systems."
         },
         {
           "uuid": "2bc1e9a1-643c-51d9-9faf-1389fed80345",
@@ -6603,7 +6603,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "ca-2",
+              "id-ref": "pt-3",
               "props": [
                 {
                   "name": "target-granularity",
@@ -6622,7 +6622,7 @@
             {
               "name": "confidence",
               "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "high"
+              "value": "medium"
             },
             {
               "name": "source-document",
@@ -6640,7 +6640,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Independent control assessments validate trustworthiness claims."
+          "remarks": "Processing purposes constrain how AI systems use personally identifiable information."
         },
         {
           "uuid": "b6ee2e9d-5ac2-572c-92a1-5cdb004ee581",
@@ -7175,59 +7175,7 @@
           "targets": [
             {
               "type": "control",
-              "id-ref": "si-4",
-              "props": [
-                {
-                  "name": "target-granularity",
-                  "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-                  "value": "control"
-                }
-              ]
-            }
-          ],
-          "props": [
-            {
-              "name": "provenance-class",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "curated"
-            },
-            {
-              "name": "confidence",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "high"
-            },
-            {
-              "name": "source-document",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "Author-Curated NIST AI RMF 1.0 (using official NIST OSCAL catalog IDs) to NIST SP 800-53 Rev 5.2.0 Crosswalk"
-            },
-            {
-              "name": "source-version",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "1.0.0"
-            },
-            {
-              "name": "retrieved-date",
-              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "2026-12-30"
-            }
-          ],
-          "remarks": "Tracking emerging and post-deployment AI risks aligns with system monitoring."
-        },
-        {
-          "uuid": "72e26dbb-1939-5928-87ee-89d932e42583",
-          "relationship": "intersects-with",
-          "sources": [
-            {
-              "type": "control",
-              "id-ref": "MEASURE_3.3",
-              "remarks": "MEASURE 3.3: Feedback processes for end users and impacted communities to report problems and appeal system outcomes are established and integrated into "
-            }
-          ],
-          "targets": [
-            {
-              "type": "control",
-              "id-ref": "ra-5",
+              "id-ref": "ir-6",
               "props": [
                 {
                   "name": "target-granularity",
@@ -7264,7 +7212,59 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Ongoing vulnerability monitoring detects newly emerging flaws."
+          "remarks": "Feedback and appeal channels overlap with reporting mechanisms for problems and incidents."
+        },
+        {
+          "uuid": "72e26dbb-1939-5928-87ee-89d932e42583",
+          "relationship": "intersects-with",
+          "sources": [
+            {
+              "type": "control",
+              "id-ref": "MEASURE_3.3",
+              "remarks": "MEASURE 3.3: Feedback processes for end users and impacted communities to report problems and appeal system outcomes are established and integrated into "
+            }
+          ],
+          "targets": [
+            {
+              "type": "control",
+              "id-ref": "pm-15",
+              "props": [
+                {
+                  "name": "target-granularity",
+                  "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+                  "value": "control"
+                }
+              ]
+            }
+          ],
+          "props": [
+            {
+              "name": "provenance-class",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "curated"
+            },
+            {
+              "name": "confidence",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "low"
+            },
+            {
+              "name": "source-document",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "Author-Curated NIST AI RMF 1.0 (using official NIST OSCAL catalog IDs) to NIST SP 800-53 Rev 5.2.0 Crosswalk"
+            },
+            {
+              "name": "source-version",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "1.0.0"
+            },
+            {
+              "name": "retrieved-date",
+              "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
+              "value": "2026-12-30"
+            }
+          ],
+          "remarks": "External contact channels support feedback from users and impacted communities."
         },
         {
           "uuid": "8f74f1b9-6839-58d5-a1ac-94f1495c99f0",

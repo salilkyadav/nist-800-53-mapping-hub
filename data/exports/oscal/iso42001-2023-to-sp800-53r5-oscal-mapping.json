@@ -1600,7 +1600,7 @@
         },
         {
           "uuid": "aeaae77d-dfeb-5b6a-b219-6ae6db37b745",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -1964,7 +1964,7 @@
         },
         {
           "uuid": "ebeb83cf-9599-56b3-a4ac-2e9dbb1a1521",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",

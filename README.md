@@ -51,6 +51,7 @@ git clone https://github.com/salilkyadav/nist-800-53-mapping-hub.git
 cd nist-800-53-mapping-hub
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
+# Wheels and sdists bundle data/ and schemas/, so an installed nist-map works outside the checkout.
 
 # Show catalog & framework summary
 nist-map info
@@ -60,6 +61,9 @@ nist-map lookup AC-2
 
 # Reverse lookup: ISO 27001 -> SP 800-53 Rev 5
 nist-map lookup A.5.18 --reverse -f iso27001-2022
+
+# Reverse prefix lookup: every ISO 27001 A.5.x control (trailing * is required)
+nist-map lookup 'A.5.*' --reverse -f iso27001-2022
 
 # Official-only lookup (excludes curated mappings)
 nist-map lookup AC-2 --official-only

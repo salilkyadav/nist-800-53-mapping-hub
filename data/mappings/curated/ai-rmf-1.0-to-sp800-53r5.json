@@ -121,41 +121,41 @@
       "mapping_id": "airmf-0011",
       "source_control_id": "GOVERN_1.6",
       "source_control_title": "GOVERN 1.6: Mechanisms are in place to inventory AI systems and are resourced according to organizational risk priorities.",
-      "target_sp800_53_id": "pm-1",
+      "target_sp800_53_id": "cm-8",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "high",
-      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+      "rationale": "Inventorying AI systems aligns with maintaining a system component inventory."
     },
     {
       "mapping_id": "airmf-0012",
       "source_control_id": "GOVERN_1.6",
       "source_control_title": "GOVERN 1.6: Mechanisms are in place to inventory AI systems and are resourced according to organizational risk priorities.",
-      "target_sp800_53_id": "pl-1",
+      "target_sp800_53_id": "pm-5",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "medium",
-      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+      "rationale": "An organization-wide system inventory supports the AI system inventory."
     },
     {
       "mapping_id": "airmf-0013",
       "source_control_id": "GOVERN_1.7",
       "source_control_title": "GOVERN 1.7: Processes and procedures are in place for decommissioning and phasing out of AI systems safely and in a manner that does not increase risks ",
-      "target_sp800_53_id": "pm-1",
+      "target_sp800_53_id": "mp-6",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "high",
-      "rationale": "AI legal, regulatory, and policy governance aligns with enterprise security program planning."
+      "confidence": "medium",
+      "rationale": "Safe decommissioning includes sanitizing media and data held by retired AI systems."
     },
     {
       "mapping_id": "airmf-0014",
       "source_control_id": "GOVERN_1.7",
       "source_control_title": "GOVERN 1.7: Processes and procedures are in place for decommissioning and phasing out of AI systems safely and in a manner that does not increase risks ",
-      "target_sp800_53_id": "pl-1",
+      "target_sp800_53_id": "sa-22",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "medium",
-      "rationale": "Formal policy and procedure governance supports AI risk management policies."
+      "rationale": "Managing unsupported components addresses risks when AI systems or components are phased out."
     },
     {
       "mapping_id": "airmf-0015",
@@ -181,11 +181,11 @@
       "mapping_id": "airmf-0017",
       "source_control_id": "GOVERN_2.2",
       "source_control_title": "GOVERN 2.2: The organization\u2019s personnel and partners receive AI risk management training to enable them to perform their duties and responsibilities co",
-      "target_sp800_53_id": "pm-2",
+      "target_sp800_53_id": "at-2",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "high",
-      "rationale": "Accountability structures for AI risk parallel senior security leadership roles."
+      "rationale": "AI risk management training for personnel aligns with literacy training and awareness."
     },
     {
       "mapping_id": "airmf-0018",
@@ -194,8 +194,8 @@
       "target_sp800_53_id": "at-3",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "medium",
-      "rationale": "Role-based training equips personnel for AI governance duties."
+      "confidence": "high",
+      "rationale": "Role-based training equips personnel and partners for AI risk duties."
     },
     {
       "mapping_id": "airmf-0019",
@@ -381,11 +381,11 @@
       "mapping_id": "airmf-0037",
       "source_control_id": "GOVERN_6.2",
       "source_control_title": "GOVERN 6.2: Contingency processes are in place to handle failures or incidents in third-party data or AI systems deemed to be high-risk.",
-      "target_sp800_53_id": "sr-1",
+      "target_sp800_53_id": "cp-2",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "high",
-      "rationale": "Third-party AI software and data risk policies align with supply chain risk management."
+      "confidence": "medium",
+      "rationale": "Contingency planning covers fallback processes for failures in third-party AI systems."
     },
     {
       "mapping_id": "airmf-0038",
@@ -394,8 +394,8 @@
       "target_sp800_53_id": "sa-9",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "high",
-      "rationale": "External system services govern third-party AI providers."
+      "confidence": "medium",
+      "rationale": "External system services govern reliance on third-party AI providers."
     },
     {
       "mapping_id": "airmf-0039",
@@ -541,21 +541,21 @@
       "mapping_id": "airmf-0053",
       "source_control_id": "MANAGE_2.4",
       "source_control_title": "MANAGE 2.4: Mechanisms are in place and applied, responsibilities are assigned and understood to supersede, disengage, or deactivate AI systems that dem",
-      "target_sp800_53_id": "ra-7",
+      "target_sp800_53_id": "ir-4",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "high",
-      "rationale": "Planning and executing risk mitigations aligns with risk response."
+      "confidence": "medium",
+      "rationale": "Incident handling includes mechanisms to contain or stop systems that behave unexpectedly."
     },
     {
       "mapping_id": "airmf-0054",
       "source_control_id": "MANAGE_2.4",
       "source_control_title": "MANAGE 2.4: Mechanisms are in place and applied, responsibilities are assigned and understood to supersede, disengage, or deactivate AI systems that dem",
-      "target_sp800_53_id": "ir-4",
+      "target_sp800_53_id": "cp-2",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "medium",
-      "rationale": "Incident handling provides mechanisms to suspend or remediate failing AI systems."
+      "confidence": "low",
+      "rationale": "Contingency planning defines fallback operation when an AI system is disengaged."
     },
     {
       "mapping_id": "airmf-0055",
@@ -1261,21 +1261,21 @@
       "mapping_id": "airmf-0125",
       "source_control_id": "MEASURE_2.10",
       "source_control_title": "MEASURE 2.10: Privacy risk of the AI system \u2013 as identified in the MAP function \u2013 is examined and documented.",
-      "target_sp800_53_id": "sa-11",
+      "target_sp800_53_id": "ra-8",
       "target_granularity": "control",
       "relationship": "intersects-with",
       "confidence": "high",
-      "rationale": "Evaluating AI trustworthiness, security, and robustness aligns with developer testing."
+      "rationale": "Privacy impact assessments examine privacy risks of systems, including AI systems."
     },
     {
       "mapping_id": "airmf-0126",
       "source_control_id": "MEASURE_2.10",
       "source_control_title": "MEASURE 2.10: Privacy risk of the AI system \u2013 as identified in the MAP function \u2013 is examined and documented.",
-      "target_sp800_53_id": "ca-2",
+      "target_sp800_53_id": "pt-3",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "high",
-      "rationale": "Independent control assessments validate trustworthiness claims."
+      "confidence": "medium",
+      "rationale": "Processing purposes constrain how AI systems use personally identifiable information."
     },
     {
       "mapping_id": "airmf-0127",
@@ -1381,21 +1381,21 @@
       "mapping_id": "airmf-0137",
       "source_control_id": "MEASURE_3.3",
       "source_control_title": "MEASURE 3.3: Feedback processes for end users and impacted communities to report problems and appeal system outcomes are established and integrated into ",
-      "target_sp800_53_id": "si-4",
+      "target_sp800_53_id": "ir-6",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "high",
-      "rationale": "Tracking emerging and post-deployment AI risks aligns with system monitoring."
+      "confidence": "medium",
+      "rationale": "Feedback and appeal channels overlap with reporting mechanisms for problems and incidents."
     },
     {
       "mapping_id": "airmf-0138",
       "source_control_id": "MEASURE_3.3",
       "source_control_title": "MEASURE 3.3: Feedback processes for end users and impacted communities to report problems and appeal system outcomes are established and integrated into ",
-      "target_sp800_53_id": "ra-5",
+      "target_sp800_53_id": "pm-15",
       "target_granularity": "control",
       "relationship": "intersects-with",
-      "confidence": "medium",
-      "rationale": "Ongoing vulnerability monitoring detects newly emerging flaws."
+      "confidence": "low",
+      "rationale": "External contact channels support feedback from users and impacted communities."
     },
     {
       "mapping_id": "airmf-0139",

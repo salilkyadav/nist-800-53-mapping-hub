@@ -3,7 +3,11 @@
 from __future__ import annotations
 
 import csv
+import datetime
+import io
 import json
+import re
+import zipfile
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -147,8 +151,35 @@ def export_xlsx(
         for rec in fw_recs:
             ws.append(_record_row(rec))
 
+    wb.properties.created = FIXED_XLSX_TIMESTAMP
+    wb.properties.modified = FIXED_XLSX_TIMESTAMP
     wb.save(out_path)
+    normalize_xlsx_archive(out_path)
     return out_path
+
+
+# Fixed timestamp so rebuilding the workbook from identical data yields identical bytes.
+FIXED_XLSX_TIMESTAMP = datetime.datetime(2026, 12, 30, 0, 0, 0)
+_FIXED_ZIP_DATE = (2026, 12, 30, 0, 0, 0)
+
+
+def normalize_xlsx_archive(path: Path) -> None:
+    """Rewrite an .xlsx archive with sorted entries and fixed timestamps for reproducibility."""
+    with zipfile.ZipFile(path, 'r') as src:
+        entries = [(info, src.read(info.filename)) for info in src.infolist()]
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, 'w', compression=zipfile.ZIP_DEFLATED) as dst:
+        for info, data in sorted(entries, key=lambda item: item[0].filename):
+            if info.filename == 'docProps/core.xml':
+                stamp = FIXED_XLSX_TIMESTAMP.strftime('%Y-%m-%dT%H:%M:%SZ').encode()
+                data = re.sub(rb'(<dcterms:(?:created|modified)[^>]*>)[^<]*(</dcterms:(?:created|modified)>)',
+                              lambda m: m.group(1) + stamp + m.group(2), data)
+            zi = zipfile.ZipInfo(info.filename, date_time=_FIXED_ZIP_DATE)
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            zi.external_attr = info.external_attr
+            zi.create_system = 3
+            dst.writestr(zi, data)
+    path.write_bytes(buf.getvalue())
 
 
 def export_markdown(

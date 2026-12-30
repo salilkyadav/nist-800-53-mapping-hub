@@ -13,7 +13,7 @@ from rich.table import Table
 from .engine import MappingHub
 from .exporters import export_csv, export_markdown, export_oscal, export_xlsx
 from .integrity import run_integrity_checks
-from .loader import format_display_sp800_53_id
+from .loader import DataNotFoundError, format_display_sp800_53_id
 
 console = Console()
 
@@ -29,7 +29,10 @@ console = Console()
 def main(ctx: click.Context, repo_root: Path | None) -> None:
     """Institution-grade NIST SP 800-53 Rev 5 control mapping CLI."""
     ctx.ensure_object(dict)
-    ctx.obj["hub"] = MappingHub(repo_root=repo_root)
+    try:
+        ctx.obj["hub"] = MappingHub(repo_root=repo_root)
+    except (DataNotFoundError, FileNotFoundError) as exc:
+        raise click.ClickException(str(exc)) from exc
 
 
 @main.command()
@@ -105,12 +108,15 @@ def lookup(
             include_family_matches=not no_family,
         )
 
+    if not results:
+        if as_json:
+            click.echo("[]")
+        else:
+            console.print(f"[yellow]No mappings found for '{control_id}'.[/yellow]")
+        ctx.exit(1)
+
     if as_json:
         click.echo(json.dumps([r.to_dict() for r in results], indent=2))
-        return
-
-    if not results:
-        console.print(f"[yellow]No mappings found for '{control_id}'.[/yellow]")
         return
 
     t = Table(title=f"Mappings for {control_id} ({len(results)} found)")
@@ -151,6 +157,12 @@ def transitive(
 ) -> None:
     """Derive two-hop transitive mappings via SP 800-53 Rev 5 (flagged derived & lower confidence)."""
     hub: MappingHub = ctx.obj["hub"]
+    known = {k.lower() for k in hub.frameworks}
+    for fw in (source_fw, target_fw):
+        if fw.strip().lower() not in known:
+            raise click.UsageError(
+                f"Unknown framework '{fw}'. Available: {', '.join(sorted(hub.frameworks))}"
+            )
     results = hub.transitive_map(
         source_framework=source_fw,
         target_framework=target_fw,
@@ -201,11 +213,14 @@ def coverage(
 ) -> None:
     """Compute baseline coverage and gap analysis for a framework."""
     hub: MappingHub = ctx.obj["hub"]
-    report = hub.baseline_coverage(
-        baseline_name=baseline,
-        framework_id=framework,
-        include_curated=not official_only,
-    )
+    try:
+        report = hub.baseline_coverage(
+            baseline_name=baseline,
+            framework_id=framework,
+            include_curated=not official_only,
+        )
+    except ValueError as exc:
+        raise click.UsageError(str(exc)) from exc
     if as_json:
         click.echo(json.dumps(report.to_dict(), indent=2))
         return
@@ -290,11 +305,14 @@ def evidence_reuse(
 ) -> None:
     """Generate an evidence-reuse matrix across frameworks."""
     hub: MappingHub = ctx.obj["hub"]
-    rows = hub.evidence_reuse_matrix(
-        baseline_name=baseline,
-        min_frameworks=min_frameworks,
-        include_curated=not official_only,
-    )
+    try:
+        rows = hub.evidence_reuse_matrix(
+            baseline_name=baseline,
+            min_frameworks=min_frameworks,
+            include_curated=not official_only,
+        )
+    except ValueError as exc:
+        raise click.UsageError(str(exc)) from exc
     if as_json:
         click.echo(json.dumps([r.to_dict() for r in rows], indent=2))
         return

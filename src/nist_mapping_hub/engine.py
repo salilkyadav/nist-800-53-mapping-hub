@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from .loader import (
+    DataNotFoundError,
     default_repo_root,
     load_baselines,
     load_catalog_index,
@@ -81,6 +82,11 @@ class MappingHub:
         include_curated: bool = True,
     ) -> None:
         self.repo_root = Path(repo_root) if repo_root else default_repo_root()
+        if not (self.repo_root / "data" / "catalog").is_dir():
+            raise DataNotFoundError(
+                f"No mapping hub data found under '{self.repo_root}'. "
+                "Pass --repo-root pointing at a repository checkout."
+            )
         self.data_dir = self.repo_root / "data"
         self.schema_path = self.repo_root / "schemas" / "v1.2.3" / "oscal_mapping_schema.json"
 
@@ -152,8 +158,9 @@ class MappingHub:
         """Look up all SP 800-53 Rev 5 controls mapped from an external framework control."""
         key = (framework_id.strip().lower(), control_id.strip().lower())
         results = list(self._by_fw_control.get(key, []))
-        if not results:
-            prefix = key[1]
+        # Prefix matching is opt-in via a trailing '*', e.g. 'A.5.*' lists every A.5.x control.
+        if not results and key[1].endswith("*"):
+            prefix = key[1][:-1]
             results = [
                 r
                 for r in self._by_framework.get(framework_id.strip().lower(), [])

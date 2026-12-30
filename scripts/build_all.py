@@ -17,6 +17,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from curated_definitions import (  # noqa: E402
     AI_RMF_1_0_CATEGORY_DEFAULTS,
+    AI_RMF_1_0_SUBCATEGORY_OVERRIDES,
     ISO_27001_2022_MAPPINGS,
     ISO_42001_2023_MAPPINGS,
 )
@@ -594,7 +595,7 @@ def build_curated_mappings(controls_by_id: dict[str, dict[str, Any]]) -> None:
                         prose = " ".join(str(part["prose"]).split())
                         break
                 title = f"{sub['title']}: {prose[:140]}" if prose else sub["title"]
-                ai_defs.append((sub_id, title, targets))
+                ai_defs.append((sub_id, title, AI_RMF_1_0_SUBCATEGORY_OVERRIDES.get(sub_id, targets)))
 
     write_json(
         DATA / "mappings" / "curated" / "ai-rmf-1.0-to-sp800-53r5.json",

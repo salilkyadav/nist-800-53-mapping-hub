@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 from typing import Any
@@ -10,13 +11,33 @@ from typing import Any
 from .models import ControlInfo, MappingRecord, Provenance, VersionDiffEntry
 
 
+class DataNotFoundError(FileNotFoundError):
+    """Raised when the hub data directory cannot be located."""
+
+
 def default_repo_root() -> Path:
-    """Locate the repository root containing the data/ directory."""
+    """Locate the repository root containing the data/ directory.
+
+    Search order: the ``NIST_MAP_ROOT`` environment variable, the source checkout that
+    contains this package, the data bundled inside an installed wheel, then the current
+    working directory.
+    """
+    env_root = os.environ.get("NIST_MAP_ROOT")
+    if env_root:
+        return Path(env_root)
     here = Path(__file__).resolve()
     for parent in [here.parent, *here.parents]:
         if (parent / "data" / "catalog").is_dir():
             return parent
-    return Path.cwd()
+    bundled = here.parent / "_bundle"
+    if (bundled / "data" / "catalog").is_dir():
+        return bundled
+    if (Path.cwd() / "data" / "catalog").is_dir():
+        return Path.cwd()
+    raise DataNotFoundError(
+        "Could not locate the mapping hub data. Run from a repository checkout, set "
+        "NIST_MAP_ROOT, or pass --repo-root."
+    )
 
 
 def normalize_sp800_53_id(raw_id: str) -> str:

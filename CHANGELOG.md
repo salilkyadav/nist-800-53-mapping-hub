@@ -7,6 +7,18 @@ This project follows [Semantic Versioning 2.0.0](https://semver.org/) as detaile
 ## [Unreleased]
 
 ### Fixed
+- **Curated relationships:** ISO/IEC 27001 and ISO/IEC 42001 mappings that marked one control `equivalent-to` several distinct controls were changed to `intersects-with` (42 mappings). Inverted `subset-of` relationships were corrected: A.5.2 -> PM-2, A.7.5 -> PE-13/PE-15 and A.7.11 -> PE-9/PE-11/PE-14 are now `superset-of`; A.5.5 -> IR-6 and A.7.10 -> MP-2 are now `intersects-with`.
+- **AI RMF subcategories:** GOVERN 1.6, GOVERN 1.7, GOVERN 2.2, GOVERN 6.2, MANAGE 2.4, MEASURE 2.10 and MEASURE 3.3 now have subcategory-specific targets instead of category defaults.
+- **Packaging:** Wheels and source distributions now bundle `data/` and `schemas/`; previously an installed `nist-map` failed with `FileNotFoundError`.
+- **CLI:** Unknown baselines, frameworks, and missing data directories now produce clean error messages. `lookup` exits with status 1 when nothing matches, and reverse prefix lookup now requires a trailing `*`.
+
+### Added
+- Integrity checks that the CSV export matches the canonical mappings, that OSCAL exports satisfy the oscal-cli 3.2.0 constraints checked here (namespaced custom properties, no one-item `mappings` array) and reference known source ids, and that curated `equivalent-to` mappings are one-to-one.
+- `docs/source-checksums.sha256` and checksum verification in `scripts/fetch_sources.sh`.
+- Deterministic XLSX export (fixed archive timestamps and document dates).
+
+### Removed
+- Unused `pyyaml` dependency.
 - **OSCAL exports:** All 7 `mapping-collection` files now pass NIST oscal-cli 3.2.0. Custom properties carry a namespace, and the single `mapping` is emitted as an object because oscal-cli rejects a one-item `mappings` array. SP 800-171 Rev 3 source `id-ref` values now use the NIST OSCAL catalog ids (`SP_800_171_03.01.01`).
 - **Transitive relationships:** The second hop is now inverted before composition, so `A equivalent-to H` with `B subset-of H` yields `A superset-of B` instead of `subset-of`.
 - **Rev 4 -> Rev 5 diff:** Entries whose Changed Elements column is `N` are now `unchanged` (221 entries) instead of `editorial`, matching the NIST workbook legend.

@@ -196,7 +196,7 @@
         },
         {
           "uuid": "4b16e34e-755e-534e-a0fc-be9ef1a2e7b8",
-          "relationship": "subset-of",
+          "relationship": "superset-of",
           "sources": [
             {
               "type": "control",
@@ -244,7 +244,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Assigning senior security leadership is a core element of defined security roles."
+          "remarks": "Defined security roles and accountability span the organization; appointing senior security leadership (PM-2) is one element of them."
         },
         {
           "uuid": "c917fb6b-f0c5-52cb-bd93-6bf7f8be4656",
@@ -508,7 +508,7 @@
         },
         {
           "uuid": "a8770917-1919-595a-939e-39237bcfffbd",
-          "relationship": "subset-of",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -556,7 +556,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Incident reporting to external authorities operationalizes authority contact."
+          "remarks": "Incident reporting to external authorities overlaps with liaison with authorities, but liaison also covers ongoing regulatory contact outside incidents."
         },
         {
           "uuid": "5e972fba-ee3f-58fd-8b13-808374022aa2",
@@ -716,7 +716,7 @@
         },
         {
           "uuid": "6060cceb-6bd7-5a7e-9ea8-594a5261e1da",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -1392,7 +1392,7 @@
         },
         {
           "uuid": "f202a22d-9514-5e80-a7ec-2a8cdb8d8846",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -1444,7 +1444,7 @@
         },
         {
           "uuid": "0975c4e9-c02e-5a20-9f30-e61c31d4a535",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -1808,7 +1808,7 @@
         },
         {
           "uuid": "49cddaa4-fb79-5f80-8d75-6ae5b655022b",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -2224,7 +2224,7 @@
         },
         {
           "uuid": "6c1fd916-8f09-53d6-95e9-09b02e4d5c68",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -2276,7 +2276,7 @@
         },
         {
           "uuid": "8d909c82-994d-5c88-94db-187b2cf667ac",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -3108,7 +3108,7 @@
         },
         {
           "uuid": "faec13f1-d57e-5405-a388-8bf5e72aec52",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -3576,7 +3576,7 @@
         },
         {
           "uuid": "d1d2cb2b-d5ec-5308-a8f7-c4a76ea2890d",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -3628,7 +3628,7 @@
         },
         {
           "uuid": "e524eecf-8d3d-507c-bfda-f2b7d7827eae",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -3680,7 +3680,7 @@
         },
         {
           "uuid": "b3260b9e-972b-5687-a551-85c019576176",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -3888,7 +3888,7 @@
         },
         {
           "uuid": "b3e336b5-2c35-5f89-805b-ca834e336952",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -4096,7 +4096,7 @@
         },
         {
           "uuid": "bedf08cc-ada9-53af-8c37-ba292823ed8d",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -4148,7 +4148,7 @@
         },
         {
           "uuid": "4a2a9388-12a3-590e-afc7-a87fa9e94ff7",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -4200,7 +4200,7 @@
         },
         {
           "uuid": "fb52321d-82d7-5063-aa2b-e47369c81c8e",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -4252,7 +4252,7 @@
         },
         {
           "uuid": "b65873f1-66f0-5bec-86a5-49fa7548cf61",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -4408,7 +4408,7 @@
         },
         {
           "uuid": "fd365d60-6984-5db5-a6ed-ca176d0d2035",
-          "relationship": "subset-of",
+          "relationship": "superset-of",
           "sources": [
             {
               "type": "control",
@@ -4456,11 +4456,11 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Fire protection addresses a primary physical threat."
+          "remarks": "Protection against environmental and natural hazards covers fire plus other hazards; fire protection (PE-13) addresses one of them."
         },
         {
           "uuid": "3f773b6b-85a8-5b7e-b64d-8490c1c2a190",
-          "relationship": "subset-of",
+          "relationship": "superset-of",
           "sources": [
             {
               "type": "control",
@@ -4508,7 +4508,7 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Water damage protection addresses environmental hazards."
+          "remarks": "Protection against environmental and natural hazards covers water damage plus other hazards; water damage protection (PE-15) addresses one of them."
         },
         {
           "uuid": "3ec21588-6e86-5501-a07d-30128872aca5",
@@ -4876,7 +4876,7 @@
         },
         {
           "uuid": "0aadd8e8-62c2-5eb8-9f76-cb7dca9763d1",
-          "relationship": "subset-of",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -4906,7 +4906,7 @@
             {
               "name": "confidence",
               "ns": "https://github.com/salilkyadav/nist-800-53-mapping-hub/ns",
-              "value": "high"
+              "value": "medium"
             },
             {
               "name": "source-document",
@@ -4924,11 +4924,11 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Media access restricts handling of removable storage."
+          "remarks": "Media access restrictions overlap with lifecycle handling of storage media, which also covers transport, reuse, and disposal."
         },
         {
           "uuid": "9ed46e96-3f83-5496-9351-ae02fdcd2047",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -4980,7 +4980,7 @@
         },
         {
           "uuid": "35f2ab01-e5b7-57cb-93f5-3687eb0893c8",
-          "relationship": "subset-of",
+          "relationship": "superset-of",
           "sources": [
             {
               "type": "control",
@@ -5028,11 +5028,11 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Power equipment and cabling protect electrical utilities."
+          "remarks": "Resilient facility utilities span power, HVAC, and other services; power equipment and cabling (PE-9) covers the power portion."
         },
         {
           "uuid": "42fb6435-70ee-5a3a-83c0-ce5254a80907",
-          "relationship": "subset-of",
+          "relationship": "superset-of",
           "sources": [
             {
               "type": "control",
@@ -5080,11 +5080,11 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Emergency power provides continuity during outages."
+          "remarks": "Resilient facility utilities span power, HVAC, and other services; emergency power (PE-11) covers continuity of power during outages."
         },
         {
           "uuid": "7affcf88-9119-50fc-8d2e-b4a6e23c9d6c",
-          "relationship": "subset-of",
+          "relationship": "superset-of",
           "sources": [
             {
               "type": "control",
@@ -5132,11 +5132,11 @@
               "value": "2026-12-30"
             }
           ],
-          "remarks": "Environmental controls regulate temperature and humidity."
+          "remarks": "Resilient facility utilities span power, HVAC, and other services; environmental controls (PE-14) cover temperature and humidity."
         },
         {
           "uuid": "08ac4f87-9cde-5a2f-94f9-88314ba48c18",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -5188,7 +5188,7 @@
         },
         {
           "uuid": "df8536c7-5679-5db8-8c72-af645b21248f",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -5344,7 +5344,7 @@
         },
         {
           "uuid": "6283abee-539c-5fbe-b420-cb90a3f07868",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -5448,7 +5448,7 @@
         },
         {
           "uuid": "f2957b9e-9d92-5de9-afe0-5cc51be25296",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -5552,7 +5552,7 @@
         },
         {
           "uuid": "cdec596d-6583-5a17-b159-6cb02aeace99",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -5864,7 +5864,7 @@
         },
         {
           "uuid": "78769533-4b2f-5f0c-b575-af44cba05c20",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -5916,7 +5916,7 @@
         },
         {
           "uuid": "454a541d-7a83-589f-b032-50823cbd8d61",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -5968,7 +5968,7 @@
         },
         {
           "uuid": "d9ceac07-1c58-5129-ada3-7db6189c842c",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -6020,7 +6020,7 @@
         },
         {
           "uuid": "65ac675a-1c00-540c-b379-38f5a051c77a",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -6072,7 +6072,7 @@
         },
         {
           "uuid": "86f699dd-89ba-5bd9-831e-425516e5e214",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -6592,7 +6592,7 @@
         },
         {
           "uuid": "e77a4936-3764-5a63-b7fc-f803cc48213c",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -6644,7 +6644,7 @@
         },
         {
           "uuid": "7e7beb46-2daf-5b58-b43f-cfa5499a2e78",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -6696,7 +6696,7 @@
         },
         {
           "uuid": "542a5e13-1e8e-585a-9118-22b942b3b12c",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7008,7 +7008,7 @@
         },
         {
           "uuid": "d3e9227e-5832-5be7-9778-3dd3af57439d",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7060,7 +7060,7 @@
         },
         {
           "uuid": "f04cfc9f-ebb9-52ae-93ea-3631628b5607",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7112,7 +7112,7 @@
         },
         {
           "uuid": "db253fd9-bb7b-56d4-9df9-d02487606c06",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7268,7 +7268,7 @@
         },
         {
           "uuid": "8ebc434c-d174-50a4-a788-a5875eb14a5a",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7424,7 +7424,7 @@
         },
         {
           "uuid": "ec9eca4c-68b1-5f3a-8536-478b6d133140",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7476,7 +7476,7 @@
         },
         {
           "uuid": "c18393eb-eb1c-56b7-81ab-3821cedaeaba",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7528,7 +7528,7 @@
         },
         {
           "uuid": "ba82c31c-c947-5de9-8076-9a6d65d7edfb",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7580,7 +7580,7 @@
         },
         {
           "uuid": "ad8ed99d-276b-5c30-84a9-63e4a4250e97",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7632,7 +7632,7 @@
         },
         {
           "uuid": "5a8360be-a9b1-577a-bbea-639aaf050c3f",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7840,7 +7840,7 @@
         },
         {
           "uuid": "00a799a1-d39f-5040-ac26-dfc05d7c6dc8",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",
@@ -7944,7 +7944,7 @@
         },
         {
           "uuid": "1f8d2eaa-0792-5c30-87bd-81bddbc4db6e",
-          "relationship": "equivalent-to",
+          "relationship": "intersects-with",
           "sources": [
             {
               "type": "control",

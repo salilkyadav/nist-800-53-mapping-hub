@@ -33,6 +33,11 @@ Direction is always from the source framework control to the SP 800-53 Rev 5 con
 - `subset-of`: The source control's scope is narrower than the target SP 800-53 control (e.g., SP 800-171 Rev 3 CUI requirements derived from SP 800-53).
 - `superset-of`: The source control encompasses the target SP 800-53 control plus additional requirements.
 - `intersects-with`: Meaningful functional overlap exists, but neither control fully subsumes the other.
+
+Curated relationship rules:
+- `equivalent-to` is used only when the pairing is one-to-one within a framework: a curated source control is equivalent to at most one SP 800-53 control, and an SP 800-53 control is equivalent to at most one source control. Where one control combines several controls on the other side, the mappings use `intersects-with` (or `superset-of`/`subset-of` when one scope contains the other). `nist-map validate --strict` enforces this.
+- `subset-of` and `superset-of` are directional. If the rationale describes the SP 800-53 control as one part of a broader source control, the relationship is `superset-of`.
+- AI RMF 1.0 mappings start from category-level defaults. Subcategories whose outcome does not fit the category default have subcategory-specific targets (see `AI_RMF_1_0_SUBCATEGORY_OVERRIDES` in `scripts/curated_definitions.py`).
 - `no-relationship`: Explicitly recorded absence of functional overlap (used when resolving disputes).
 
 ## 4. Transitive Mapping Rules

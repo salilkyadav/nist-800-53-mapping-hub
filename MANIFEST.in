@@ -1,0 +1,4 @@
+include setup.py
+include LICENSE LICENSE-DATA
+graft data
+graft schemas
